@@ -1,0 +1,7 @@
+2026-12-05 09:49:02 source failed: Apple Books GB top-free: TimeoutError: The read operation timed out
+2026-12-05 09:49:02 source failed: Apple Books DE top-free: TimeoutError: The read operation timed out
+2026-12-05 09:49:02 PC was off or asleep for 8.2h -> 'while you were away' summary
+2026-12-05 09:49:38 season superbowl failed: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-05 09:49:53 season valentine failed: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-05 09:50:03 notified 9: 🌙 While you slept: 3 alerts | ⚠️ USA: Blizzard Warning | 🌍 EARTHQUAKE M6.1 · southern East Pacific Rise | 📥 While you were away (8h): top trends | 🏆 Results while you were away (7) | ⭐ Watchlist while you were away | 📚 PREPARE NOW: Ramadan | 🎮 GAME RISING: Sandy Bus: Masterpiece | 🏆 TODAY'S TOP 3 VIDEOS
+2026-12-05 09:50:03 check done in 121.6s: 4966 signals, 458 topics, 249/252 sources ok, 9 notifications

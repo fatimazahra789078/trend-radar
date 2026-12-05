@@ -1,0 +1,4383 @@
+{
+ "generated": "2026-12-05T09:48:01.800048+00:00",
+ "trends": [
+  {
+   "name": "Bitcoin",
+   "category": "Business",
+   "tier": 2,
+   "score": 52.7,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT",
+    "CH"
+   ],
+   "summary": "DE US GB ES FR · Business · Google 5K+ (US) · X #1 for 24h · stock BTC-USD trending · 13 news sites · since 19h",
+   "context": "Elon Musk just perfectly explained why bitcoin prices have plunged",
+   "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html",
+   "first_pub_h": 18.9,
+   "last_pub_h": 8.03,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 30,
+   "days_seen": 13,
+   "watch": "elon musk",
+   "related": [
+    "Bitcoin Price Elon Musk"
+   ],
+   "video": {
+    "phase": "peak",
+    "window": "about 3-6h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 52.7
+   },
+   "id": "20c64ccf7325",
+   "news": [
+    {
+     "t": "Il Bitcoin affonda sotto i colpi dell'allarme crittografia: banche e big tech si mettono al riparo",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVBjZ3IxY3JOY0xGUmhWaDZpblVFcUk0UjlHS1R0cktiVE0yaDI0RWZkaW9HaWtwMzc4U09CeWx6c2MxRVRPaVBEc19XQjVhMHVyMExrN29ZNUhLRXBTVXRrTUtDVk1TRWhvQjJjRUk2Z2pjVktYZjFUeEJRcTNuam5zdE5zX1JwVUpmVEdDY0N2dEFGMWdNQmtiS3Y1ZFI0Vnd1WS1kcTRMdnRnV0ItbjJnUG1OUdIBaEFVX3lxTE8tTmRlQjd4T2syMnRyYXpuMkVOSXVpRzUzblMtbG9zaFNVbkpfNDAwVnROQ1QzYkY2aXRKVTJHVXhFOHdiQno1bHE4R200NmtGTFpJUHo3R1VsZ3UxbHp3QnkxZGdEaU81?oc=5",
+     "s": "Tgcom24",
+     "c": "IT",
+     "r": false,
+     "a": 14.561611124444443
+    },
+    {
+     "t": "Bitcoin à 40 000 dollars : cette fois-ci, c'est vraiment fini !",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yN1VSTmVSRWNqb1FxME5ySVV4d1lQM1duRllXWmRhdGp6RFJJVDdiUFFTRXJrUkViUkU0a255d3lrd3ZHRWlPeEc1dFZ4cVJUcXZZaTZSNWp0TnMyaEtXZndVbGl6aVBDZ3BmZVJXQjQ1OVBnOEQwbERVeWxaZw?oc=5",
+     "s": "Cryptoast",
+     "c": "FR",
+     "r": false,
+     "a": 11.396611124444444
+    },
+    {
+     "t": "Bitcoin crolla sotto $50.000, il FUD quantistico è stato ora superato?",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSmNxM1owRGQ4QktPUkJwTjdhUTlyODQ5QlE0enpHZWpSV3VwRUwxcmJWSTVNQVpwQzl2blpxWEwxSHptYWhrQ05JX19rZmtQS1RmcGllSG5ObU04ZWxNWTN6Qlg3WXZjMFdLaE1mTVJ5S0FXYkNKbVFhT1F6QUNkcWl3dm9zZw?oc=5",
+     "s": "Yahoo Finanza",
+     "c": "IT",
+     "r": false,
+     "a": 15.616611124444443
+    },
+    {
+     "t": "Droht dem Bitcoin jetzt der Crash?",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVng5QllsaWZuRWF3WDF6Tko4WnZhRlJycmN2TTdDdU5FRmp0V2FzdnA1TmFLSldiajNSeS1KTXFpbU0yRU80Q1NSVGxJeThKQVo4c2VhT21kQWxwRC1CZGdQRUxreEgxcTlESlEwYW1zV3B5aDJLSUhNQlZlUE1lcUsxNFMtUlh6N2w1QjRUaWpnUVBseTgtblk4b1Y4UEY2Z1E?oc=5",
+     "s": "tagesschau.de",
+     "c": "DE",
+     "r": false,
+     "a": 18.90494445777778
+    },
+    {
+     "t": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHphYTdxQll2VDEzR2dSV1FGcnd6bzdSQkhVdHJVc1ljNVZxc0tPXzRmZ21kR0NmTy1pLXAybUN0MTZGMnpaYmRmMl9ndTQwenRZREdKRXhtNFFKTHEyREstRzd5SzUtaC1vTFNHRllhY2phVVp0SmEwc1hyYjY2TUc5cGJVcjkyYko0TVN2RDl2RGVQekE?oc=5",
+     "s": "Yahoo Finance",
+     "c": "US",
+     "r": false,
+     "a": 13.984944457777777
+    }
+   ],
+   "query": "Bitcoin"
+  },
+  {
+   "name": "Michael Caine",
+   "category": "Movies & TV",
+   "tier": 2,
+   "score": 43.5,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "summary": "DE US GB ES FR · Movies & TV · Google 1K+ (GB) · X #15 for 6h · Wiki 208K views · #7 chart DE · 18 news sites · since 45h",
+   "context": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+   "url": "https://www.bbc.com/news/articles/c6894k714nelo",
+   "first_pub_h": 45.1,
+   "last_pub_h": 2.27,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 37,
+   "days_seen": 15,
+   "watch": null,
+   "related": [
+    "Michael Waltz",
+    "Michael Bublé",
+    "Mike Waltz",
+    "White House Press Secretary"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 51.0
+   },
+   "id": "0146992f9f8c",
+   "news": [
+    {
+     "t": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVRDWlJFOXRxR3lFT2JPNXRTeDkwMHJfWFJKS3YwQnY1SVFDeFFKZkllUXllbmVDeUF0LWNHRUNoalZJOTdfN0Z4OXdNNHdMZS1lTTNSZ1NPRXlyeUJTemNjWEhqQWlMMEdacjBUNHFtME1IRndGUVRYYVFxRFR6cHNvcUdKOWRXRnAxRUFlZTc2d1pZbElVeE1zSFRzM0Ut?oc=5",
+     "s": "The New York Times",
+     "c": "US",
+     "r": false,
+     "a": 4.048000013333333
+    },
+    {
+     "t": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+     "u": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+     "s": "NPR",
+     "c": "US",
+     "r": false,
+     "a": 4.243277791111111
+    },
+    {
+     "t": "Michael Caine Movies Ranked by Tomatometer",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JVGJjQUlnVDlrZXNYdmJ4NkJCbDZkdVBNOUs3QzA3NENTZHhJSDM1Smtwd3kxNDdJNXdaMXphRVYxbU1aRjJHQjZ6MjRhb0JKXzdjY3dnTzlVb3RORUpWakxMcWlwbUE3aDkzb2hpY2NuS0VveFB6LUNzcw?oc=5",
+     "s": "Rotten Tomatoes",
+     "c": "US",
+     "r": false,
+     "a": 10.992444457777777
+    },
+    {
+     "t": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+     "u": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+     "s": "Fox News",
+     "c": "US",
+     "r": false,
+     "a": 5.189944457777778
+    },
+    {
+     "t": "Trump picks Mike Waltz as next White House press secretary",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmNkdXkySjR1eXctbUhSUDZpZGYxNlY1V1NndmJZVWVHZTgwLXU2eVpDSUdUMTJkT2U2ZFlsUEdkaWNYRENCTWxTb2pnd3E0V1lyTWd1NUxES0JuY1A0RzVEd1hlRkpxZFlnN2xrMWdGWVFGaW9yZU1sYnJfYmtpYW96Z2RuSDViZEREbEZkTGV3bHNjdnBNYWZNZWxKbF9FcVRwV3o5QTMyZw?oc=5",
+     "s": "The Guardian",
+     "c": "GB",
+     "r": false,
+     "a": 4.900500013333334
+    }
+   ],
+   "query": "Michael Caine"
+  },
+  {
+   "name": "F-16",
+   "category": "World & conflicts",
+   "tier": 2,
+   "score": 29.3,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "FR",
+    "IT",
+    "CH",
+    "EU"
+   ],
+   "summary": "DE US GB FR IT · World & conflicts · Google 200+ (CH) · X #17 for 7h · 16 news sites · 4 new in 2h · since 34h",
+   "context": "Iran claims another US F-16 shot down US jet near Strait of Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+   "first_pub_h": 33.78,
+   "last_pub_h": 1.12,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 2,
+   "days_seen": 1,
+   "watch": null,
+   "related": [
+    "General Dynamics F-16 Fighting Falcon",
+    "US F-16",
+    "Strait of Hormuz"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 18.7
+   },
+   "id": "f2142fc2ec5b",
+   "news": [
+    {
+     "t": "F-16 downed near Strait of Hormuz, pilot rescued",
+     "u": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+     "s": "CBS News",
+     "c": "US",
+     "r": true,
+     "a": 1.67466668
+    },
+    {
+     "t": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5",
+     "s": "CBS News",
+     "c": "US",
+     "r": true,
+     "a": 1.67466668
+    },
+    {
+     "t": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "u": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "s": "BBC World",
+     "c": "GB",
+     "r": true,
+     "a": 1.1230000133333333
+    },
+    {
+     "t": "Nahe der Straße von Hormus ist ein US-Kampfflugzeug vom Typ F-16 abgestürzt",
+     "u": "https://www.tagesschau.de/video/video-1695538.html",
+     "s": "Tagesschau",
+     "c": "DE",
+     "r": true,
+     "a": 1.6238333466666668
+    },
+    {
+     "t": "Iran, F-16 americano cade a Hormuz. Pilota in salvo",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53N0lzMFBPclFoS3NVVm5mdUVwREFTTTlERDc2VTN5dEpRcnFXTl9NZG9uNFcteHpZN3FFMjJmTFo3dFNtUlZ5SzZBR0dBZUlDN2RIRDVnMUE5TnVmSlVkZXVtYlNfeE1xanBKMllyYm9DcF9qOWo0MzJjeFU?oc=5",
+     "s": "Sky TG24",
+     "c": "IT",
+     "r": false,
+     "a": 3.626611124444444
+    }
+   ],
+   "query": "F-16"
+  },
+  {
+   "name": "John Bolton",
+   "category": "Music",
+   "tier": 2,
+   "score": 28.6,
+   "story": false,
+   "countries": [
+    "US",
+    "GB",
+    "FR"
+   ],
+   "summary": "US GB FR · Music · X #17 for 17h · Wiki 106K views · #4 chart GB · 7 news sites · since 21h",
+   "context": "President Trump renames San Bernardino National Forest after John Wayne",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVZES3VwRlUyeTk5dG80cUFyVGdJMWtBdkVfVHZSUVpzTzNsWEhuWWVjZk1PZ2RFbkcxYWxZaWpjd2ZBYUt5cFFWR0RKUTBnYlg2SlEzWUI3bWdoYzRnTWpZeTRVRmRMLXJEaUNORFJlbmV2TUF2czVCUWpfQVlBdGM5eFVxUFRFY182TEFkTDJVUWtmME1pVXJLSWxWNzB5Y1NEczRVbUJma1NkM3QyLS1LMnJsS09BZHZaanZVLVk?oc=5",
+   "first_pub_h": 20.63,
+   "last_pub_h": 6.0,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 32,
+   "days_seen": 15,
+   "watch": null,
+   "related": [
+    "John Wayne National Forest",
+    "John Kennedy",
+    "Elton John"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 42.9
+   },
+   "id": "2926a2050d23",
+   "news": [
+    {
+     "t": "President Trump renames San Bernardino National Forest after John Wayne",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVZES3VwRlUyeTk5dG80cUFyVGdJMWtBdkVfVHZSUVpzTzNsWEhuWWVjZk1PZ2RFbkcxYWxZaWpjd2ZBYUt5cFFWR0RKUTBnYlg2SlEzWUI3bWdoYzRnTWpZeTRVRmRMLXJEaUNORFJlbmV2TUF2czVCUWpfQVlBdGM5eFVxUFRFY182TEFkTDJVUWtmME1pVXJLSWxWNzB5Y1NEczRVbUJma1NkM3QyLS1LMnJsS09BZHZaanZVLVk?oc=5",
+     "s": "Los Angeles Times",
+     "c": "US",
+     "r": false,
+     "a": 6.250500013333333
+    },
+    {
+     "t": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+     "u": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+     "s": "NPR",
+     "c": "US",
+     "r": false,
+     "a": 14.236333346666665
+    },
+    {
+     "t": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "u": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "s": "BBC World",
+     "c": "GB",
+     "r": false,
+     "a": 5.998277791111112
+    },
+    {
+     "t": "John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFBYdjJHc3o4VHV5cTc5cjlITlBIZ2pQanAxV1J2Z2F2QUR0Z0RfYl9XWnlYVFcyS1E5ZllRNXpPU2tsd0tkdUxYUFlQU01xV1ZvN2VORGc5djdTelRQVWprLW9wRU8wWlBvSHZMelV2ajRTeF8zNEtGSXVONl8tMG9sX1pnSTZiVTMwWW02NU1NZHVZYlFRRXRwOG4ySTB5X0JTTUFmX1NqME5tb1FVaDZZLUd0YnBCbUVlUVNDNWNlVXplMUJOUQ?oc=5",
+     "s": "NPR",
+     "c": "US",
+     "r": false,
+     "a": 11.080222235555555
+    },
+    {
+     "t": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
+     "u": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
+     "s": "Fox News",
+     "c": "US",
+     "r": false,
+     "a": 8.394111124444445
+    }
+   ],
+   "query": "John Bolton"
+  },
+  {
+   "name": "Warren Buffett",
+   "category": "Business",
+   "tier": 2,
+   "score": 23.7,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "summary": "DE US GB ES FR · Business · Wiki 208K views · 5 news sites · since 11h",
+   "context": "Warren Buffett laisse 326 milliards d'euros hors de la Bourse : pourquoi celui qui déconseillait d'attendre gardait autant",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVpkWGU5aEJRYVVmdTA3NW84T0xKSnRkalFYM3ZESzhYREZiVkctclFrU1ZkdmRZandUZDFTV09xOFQyNUptNmRDMC0yMlZIbEFLU2RIS05HVWQ0bjg4VmwzVFJYTndUSzRNMEJYYnBrdnZvU09jWGNRY1c2VFpMQkdJN2xIbmk5c05RbVY4Umk1SkJWYktPRGdZb2Ryc0JCaTZfa1dQUi1lMFFqQndMLTZVMA?oc=5",
+   "first_pub_h": 11.43,
+   "last_pub_h": 1.98,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 6,
+   "days_seen": 4,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 25.2
+   },
+   "id": "3216c7be00df",
+   "news": [
+    {
+     "t": "Warren Buffett laisse 326 milliards d'euros hors de la Bourse : pourquoi celui qui déconseillait d'attendre gardait autant",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVpkWGU5aEJRYVVmdTA3NW84T0xKSnRkalFYM3ZESzhYREZiVkctclFrU1ZkdmRZandUZDFTV09xOFQyNUptNmRDMC0yMlZIbEFLU2RIS05HVWQ0bjg4VmwzVFJYTndUSzRNMEJYYnBrdnZvU09jWGNRY1c2VFpMQkdJN2xIbmk5c05RbVY4Umk1SkJWYktPRGdZb2Ryc0JCaTZfa1dQUi1lMFFqQndMLTZVMA?oc=5",
+     "s": "JeChange",
+     "c": "FR",
+     "r": true,
+     "a": 1.9838333466666667
+    },
+    {
+     "t": "Warren Buffett buried in small family ceremony days after his death at 96, his son tells AP",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWZOZlRsWUlHMUk4Zm5MdXJST0J2bDllcVZJcXFNMHFjbXZUYS1JRGRpblVfT1JZdVVaSVVSdEU2Q2VOOVo0YllpVjFjbmtCTU9TTlpyQVdfRU5PdkJKWmpCa2J4U2UxOFFtcmVWTVdmRGlSZElHRERTYV9ZQXFDUkc2WlotNC1VTWl3?oc=5",
+     "s": "KETV",
+     "c": "US",
+     "r": false,
+     "a": 4.167166679999999
+    },
+    {
+     "t": "Warren Buffett made billions - here's what you can learn from his approach to money",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJYmhMZm5LVHZjRVllSE9KWHRlNmp1Nzl2VHQ3am9JSVM1a0NjOUpXQ0c5eXZXUkEtR0lPbkhIOG9rRWFxWXozSDdlekZ4RWhPX2VReUZvbVBCTjQ?oc=5",
+     "s": "BBC",
+     "c": "GB",
+     "r": false,
+     "a": 8.259388902222222
+    },
+    {
+     "t": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever.",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGlBd0Y0Y1ZNT0hoTkFJaHh1TG9kUVl1X2gyZ29Xai1pWGNLMzVUX3o4RTh6U2JNalozZWdDbDkzU1JqV0pVMkhLUGRWdHdlRHVnVzJOSkFPM3BmcnZESUdnZlhYWUtDbENiT25rczJNbDdPTEt3anp6WXYtUUNHZVlsNXVZWXliX0ZvSTFybXhRcmZPT0VJR3ZfTjRrRkxyRUlDSzd0c29idUFCRm1uY1pDSWR2b3NJNFIyOUF0SGZTN1ZYeTFz?oc=5",
+     "s": "The Motley Fool",
+     "c": "US",
+     "r": false,
+     "a": 11.428000013333332
+    },
+    {
+     "t": "Warren Buffett was buried in a small ceremony, his son tells the AP",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVzT3JNQ2xsTExiOTJRSjQzcTFWZ09nXzlvN0pKb192enFrcUtpUThqSTAySmpKWEhiNHpVOWNJbUpaamlRNnlmUGlXVTJOTTU4Q0FrTHV6YVZyWVpPaW5PWmMxb1IwUTFyclFWellfU2NnekVHbVlfTmJIVlExZ1h5ZEpjNFB5OURncmk3TVo?oc=5",
+     "s": "AP News",
+     "c": "US",
+     "r": false,
+     "a": 3.86716668
+    }
+   ],
+   "query": "Warren Buffett"
+  },
+  {
+   "name": "Nvidia",
+   "category": "Business",
+   "tier": 2,
+   "score": 23.1,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT",
+    "EU"
+   ],
+   "summary": "DE US GB ES FR · Business · X #27 for 21h · Wiki 175K views · 33 news sites · 5 new in 2h · since 42h",
+   "context": "Nvidia verzögert Quartalsbericht nach Affären des Konzernchefs",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbktlWDJQTVRpRklBNEItbW1OdXpWcjlUQ3FlVGhDVGtLc0tqSElzQzBLWmtPa2hrWEF0Tm5xWHh2UDBGMi1COE1wcmpBWUh6bDlHWS1qVkZkY3MzTzY2MEVjOG9BVEJPa3ZyNXkyaU1seVdleTh3U3NBWWtlUVFyVnZtb0VMNnNrR1VGc3QxdkplalA2YkZGNXdVbDFDNjdBX1dla2hleHk0SzRkRlEtTDlvQXBidjlpaFE2LXpPbm5qVWoza2xkQkdtLW5oUXM0NkFB?oc=5",
+   "first_pub_h": 42.0,
+   "last_pub_h": 1.18,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 4,
+   "days_seen": 2,
+   "watch": null,
+   "related": [
+    "Jensen Huang",
+    "Alice Huang"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 21.7
+   },
+   "id": "748c516291ac",
+   "news": [
+    {
+     "t": "Nvidia verzögert Quartalsbericht nach Affären des Konzernchefs",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbktlWDJQTVRpRklBNEItbW1OdXpWcjlUQ3FlVGhDVGtLc0tqSElzQzBLWmtPa2hrWEF0Tm5xWHh2UDBGMi1COE1wcmpBWUh6bDlHWS1qVkZkY3MzTzY2MEVjOG9BVEJPa3ZyNXkyaU1seVdleTh3U3NBWWtlUVFyVnZtb0VMNnNrR1VGc3QxdkplalA2YkZGNXdVbDFDNjdBX1dla2hleHk0SzRkRlEtTDlvQXBidjlpaFE2LXpPbm5qVWoza2xkQkdtLW5oUXM0NkFB?oc=5",
+     "s": "Spiegel",
+     "c": "DE",
+     "r": true,
+     "a": 1.1838333466666666
+    },
+    {
+     "t": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcU9aREw2djllaksxSkFlZXRJMTY5UUhpdDBrd3YxTnJvNmx2MlV0QjU1QngyUlU0V2tFR2JKRXpsSzVtSEp6NjAwbzZDSFgxR3dobEI4elF4Y3BHZ3ZBOUZFMzI0TGVMY1J0VU9MQTg3eFFHdC1lLTZfc3VkNTVaNGFNVjM0REJLRHc?oc=5",
+     "s": "The New York Times",
+     "c": "US",
+     "r": true,
+     "a": 1.423555568888889
+    },
+    {
+     "t": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkVEpveUpRaThvRDdrY3ZRdWVJLUppX2hla2wzcjFqbVVCMzRxQmVoM1JLMmFzTWNMSmxwLXdkNzNGN05zODI2dGVnMjE2aXNUVXZXSWN1cGotTU9PWmZOWFZvYllZNXZjdXhYbU5GV3RnbnRY?oc=5",
+     "s": "tagesschau.de",
+     "c": "DE",
+     "r": false,
+     "a": 2.3338333466666663
+    },
+    {
+     "t": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+     "u": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+     "s": "NYT",
+     "c": "US",
+     "r": false,
+     "a": 6.172444457777778
+    },
+    {
+     "t": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "u": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "s": "TechCrunch AI",
+     "c": "US",
+     "r": false,
+     "a": 8.314944457777779
+    }
+   ],
+   "query": "Nvidia"
+  },
+  {
+   "name": "Noël",
+   "category": "Tech & AI",
+   "tier": 2,
+   "score": 20.0,
+   "story": false,
+   "countries": [
+    "FR"
+   ],
+   "summary": "FR · Tech & AI · Google 200+ (FR) · X #7 for 21h · 7 news sites · since 4h",
+   "context": "Un grand feu d'artifice pour inaugurer les Fééries de Noël à Aniane, ce samedi près de Montpellier",
+   "url": "https://actu.fr/occitanie/aniane_34010/un-grand-feu-d-artifice-pour-inaugurer-les-feeries-de-noel-a-aniane-ce-samedi-pres-de-montpellier_65142570.html",
+   "first_pub_h": 3.78,
+   "last_pub_h": 3.78,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 12,
+   "days_seen": 8,
+   "watch": null,
+   "related": [
+    "Feu D'artifice",
+    "13 Décembre"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 33.0
+   },
+   "id": "caf832033d67",
+   "news": [
+    {
+     "t": "SaferKids d'Orange : une montre et un forfait bloqué enfant dès 4,99 € par mois, à offrir à Noël",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcV9OZDZLRHhiZ1R2OEhPakRTWlF5MFV3VWNWMkxXTEZRRG9FWmc0dVNzUHE1cnB4SG56dno0bDN2RFFqRDhtc2pvaDJFMmo3aVBaNUVYdWVCNFdyVF8yeUNXNENIZWpNX0Fnd0pyY0dRQjFsZU1kWmNKWEcxbWVRdmV5a1I?oc=5",
+     "s": "Livebox-News",
+     "c": "FR",
+     "r": false,
+     "a": 3.7813333466666665
+    },
+    {
+     "t": "Un grand feu d'artifice pour inaugurer les Fééries de Noël à Aniane, ce samedi près de Montpellier",
+     "u": "https://actu.fr/occitanie/aniane_34010/un-grand-feu-d-artifice-pour-inaugurer-les-feeries-de-noel-a-aniane-ce-samedi-pres-de-montpellier_65142570.html",
+     "s": "Actu.fr",
+     "c": "FR",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "ANIANE : Noël se vit grandeur nature du 5 décembre 2026 au 2 janvier",
+     "u": "https://34infos.fr/2026/12/02/aniane-noel-se-vit-grandeur-nature-du-5-decembre-2026-au-2-janvier/",
+     "s": "34 INFOS",
+     "c": "FR",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Aniane, Les Angles, Cadenet... 4 villages à visiter pendant les fêtes",
+     "u": "https://www.rtsfm.com/aniane-les-angles-cadenet-4-villages-a-visiter-pendant-les-fetes",
+     "s": "RTS FM",
+     "c": "FR",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Bages/ 12 & 13 décembre : Noël s’invite dans un lieu inédit",
+     "u": "https://ouillade.eu/agenda/bages-12-13-decembre-noel-sinvite-dans-un-lieu-inedit/447023",
+     "s": "Ouillade",
+     "c": "FR",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Noël"
+  },
+  {
+   "name": "Scene",
+   "category": "Crime & accidents",
+   "tier": 2,
+   "score": 19.6,
+   "story": false,
+   "countries": [
+    "US",
+    "IT",
+    "EU"
+   ],
+   "summary": "US IT EU · Crime & accidents · Google 200+ (IT) · Wiki 87K views · 5 news sites",
+   "context": "Avengers: Doomsday Scene Reveals What Happened To Three Missing Marvel Heroes",
+   "url": "https://www.slashfilm.com/2334077/avengers-doomsday-scene-what-happened-doctor-strange-wong-captain-marvel/",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 31,
+   "watch": "avengers",
+   "related": [
+    "X-men"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 15.6
+   },
+   "id": "07cd0bea16d1",
+   "news": [
+    {
+     "t": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+     "u": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+     "s": "BBC Europe",
+     "c": "EU",
+     "r": false,
+     "a": 79.89383334666667
+    },
+    {
+     "t": "Avengers: Doomsday Scene Reveals What Happened To Three Missing Marvel Heroes",
+     "u": "https://www.slashfilm.com/2334077/avengers-doomsday-scene-what-happened-doctor-strange-wong-captain-marvel/",
+     "s": "SlashFilm",
+     "c": "IT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "SPIDER-MAN: BRAND NEW DAY Mid-Credits Scene Sets Up X-MEN",
+     "u": "https://nerdist.com/article/spider-man-brand-new-day-rerelease-mid-credits-scene-xmen-setup/",
+     "s": "Nerdist",
+     "c": "IT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Sony to debut Beyond the Spider-Verse trailer in Brand New Day screenings",
+     "u": "https://www.a90skid.com/sony-to-debut-beyond-the-spider-verse-trailer-in-brand-new-day-screenings/",
+     "s": "A 90s Kid",
+     "c": "IT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Invincible VS Is Adding a Spider-Man Parody, Complete With a Riff on Gwen Stacy's Brutal Death Scene",
+     "u": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+     "s": "IGN",
+     "c": "US",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Scene"
+  },
+  {
+   "name": "Vannes",
+   "category": "General",
+   "tier": 1,
+   "score": 16.7,
+   "story": false,
+   "countries": [
+    "FR"
+   ],
+   "summary": "FR · X #19 for 24h · Wiki 36K views · 1 news sites · since 2h",
+   "context": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\"",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSnVPXzQ5UVhmNXkxNElNeVFVYTJtYzhKV2JETEMtWGFtMVVWakF1azFGWUFEZzJTc1lFSTVYUWFodk5RcWI3bFR3OWxDQUpsa0k4UHpNU0Jjc2NtTFlhd0FCOFNxRGRBb3UyQnRrR1BKOFdOMk9PcjA4c3JqY094XzNCWVZwdUlYamd2alZieFhNMFNORWlIRUJMTGZJM1VxWFpnX2tZYkF1ZEhvTVE0Sl9XRDZ5VE54UFdaby1FR2lFajVtRzU2ZURBOVNhQ1hMQzdhYzQyeEYxVWduR05NS3VuRWRTQkxRUndGY1QyOTVRQzBkX0ZaRkItNm9vNF9SWm93eE5LV2FRd2lSQS0ySlRoX0NpZw?oc=5",
+   "first_pub_h": 2.48,
+   "last_pub_h": 2.48,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 14,
+   "days_seen": 8,
+   "watch": null,
+   "related": [
+    "Le Canon français"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 29.2
+   },
+   "id": "8d800ce3ec95",
+   "news": [
+    {
+     "t": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\"",
+     "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSnVPXzQ5UVhmNXkxNElNeVFVYTJtYzhKV2JETEMtWGFtMVVWakF1azFGWUFEZzJTc1lFSTVYUWFodk5RcWI3bFR3OWxDQUpsa0k4UHpNU0Jjc2NtTFlhd0FCOFNxRGRBb3UyQnRrR1BKOFdOMk9PcjA4c3JqY094XzNCWVZwdUlYamd2alZieFhNMFNORWlIRUJMTGZJM1VxWFpnX2tZYkF1ZEhvTVE0Sl9XRDZ5VE54UFdaby1FR2lFajVtRzU2ZURBOVNhQ1hMQzdhYzQyeEYxVWduR05NS3VuRWRTQkxRUndGY1QyOTVRQzBkX0ZaRkItNm9vNF9SWm93eE5LV2FRd2lSQS0ySlRoX0NpZw?oc=5",
+     "s": "franceinfo",
+     "c": "FR",
+     "r": false,
+     "a": 2.481888902222222
+    }
+   ],
+   "query": "Vannes"
+  },
+  {
+   "name": "Raphaël Arnault",
+   "category": "Celebs & viral",
+   "tier": 1,
+   "score": 15.6,
+   "story": false,
+   "countries": [
+    "FR"
+   ],
+   "summary": "FR · Celebs & viral · Google 200+ (FR) · X #16 for 24h · 3 news sites",
+   "context": "«C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : nos révélations sur les messages de Raphaël Arnault après le lynchage de Quentin Deranque",
+   "url": "https://www.lefigaro.fr/faits-divers/c-est-sympa-l-assemblee-mais-bordel-c-est-quand-meme-plus-concret-la-rue-nos-revelations-sur-les-messages-de-raphael-arnault-apres-le-lynchage-de-quentin-deranque-20261204",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 3,
+   "days_seen": 2,
+   "watch": null,
+   "related": [
+    "Raphael Arnault",
+    "Quentin Deranque"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 21.5
+   },
+   "id": "3437f7187fe3",
+   "news": [
+    {
+     "t": "«C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : nos révélations sur les messages de Raphaël Arnault après le lynchage de Quentin Deranque",
+     "u": "https://www.lefigaro.fr/faits-divers/c-est-sympa-l-assemblee-mais-bordel-c-est-quand-meme-plus-concret-la-rue-nos-revelations-sur-les-messages-de-raphael-arnault-apres-le-lynchage-de-quentin-deranque-20261204",
+     "s": "Le Figaro",
+     "c": "FR",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Mort de Quentin Deranque : crâne fracassé, lésions irréversibles… ce que révèle le rapport d’autopsie",
+     "u": "https://www.lejdd.fr/politique/mort-de-quentin-deranque-crane-fracasse-lesions-irreversibles-ce-que-revele-le-rapport-dautopsie-190452",
+     "s": "lejdd.fr",
+     "c": "FR",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "« Force en vrai » : ce que disent les messages de Raphaël Arnault quelques heures après la mort de Quentin Deranque",
+     "u": "https://www.leprogres.fr/faits-divers-justice/2026/12/04/affaire-quentin-deranque-ce-que-disent-les-messages-de-raphael-arnault-quelques-heures-apres-sa-mort",
+     "s": "Le Progrès",
+     "c": "FR",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Raphaël Arnault"
+  },
+  {
+   "name": "Helene Fischer",
+   "category": "Sports",
+   "tier": 1,
+   "score": 15.5,
+   "story": false,
+   "countries": [
+    "DE",
+    "AT",
+    "CH"
+   ],
+   "summary": "DE AT CH · Sports · Google 2K+ (AT) · Wiki 12K views · 5 news sites",
+   "context": "The Voice of Germany: Helene Fischer glänzt, vier Talente im Finale",
+   "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/the-voice-of-germany-helene-fischer-glaenzt-vier-talente-im-finale-6b134eb8d08af517bfabe8cb",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 1,
+   "days_seen": 1,
+   "watch": null,
+   "related": [
+    "The Voice Of Germany 2026 Halbfinale"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 22.3
+   },
+   "id": "e8bd754b8429",
+   "news": [
+    {
+     "t": "The Voice of Germany: Helene Fischer glänzt, vier Talente im Finale",
+     "u": "https://www.bild.de/unterhaltung/tv-fernsehformate/the-voice-of-germany-helene-fischer-glaenzt-vier-talente-im-finale-6b134eb8d08af517bfabe8cb",
+     "s": "BILD",
+     "c": "AT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "„The Voice“-Hammer: Zum ersten Mal steht ein Coach ohne Talent im Finale!",
+     "u": "https://www.tvdigital.de/aktuelles/the-voice-hammer-zum-ersten-mal-steht-ein-coach-ohne-talent-im-finale/",
+     "s": "TV Digital",
+     "c": "AT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "„The Voice of Germany“: Traum vom Halbfinale für zwei Nürnberger geplatzt",
+     "u": "https://www.nn.de/nuernberg/the-voice-of-germany-traum-vom-halbfinale-fur-zwei-nurnberger-geplatzt-1.15377524",
+     "s": "NN.de",
+     "c": "AT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Bei «The Voice of Germany» abstimmen: So funktioniert's",
+     "u": "https://www.suedostschweiz.ch/unterhaltung/the-voice-of-germany-so-koennt-ihr-fuer-euren-favoriten-abstimmen-2257673",
+     "s": "Südostschweiz",
+     "c": "CH",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "The Voice 2026 - Allstar Lara Trautmann verzaubert im Halbfinale mit Leona Lewis‘ \"Run\"",
+     "u": "https://www.joyn.de/play/clip/allstar-lara-trautmann-verzaubert-im-halbfinale-mit-leona-lewis-run",
+     "s": "Joyn",
+     "c": "CH",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Helene Fischer"
+  },
+  {
+   "name": "Nidal Hasan",
+   "category": "World & conflicts",
+   "tier": 1,
+   "score": 15.3,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "summary": "DE US GB ES FR · World & conflicts · Wiki 83K views · 8 news sites · since 14h",
+   "context": "Nidal Hasan soll durch militärisches Erschießungskommando hingerichtet werden",
+   "url": "https://www.tagesschau.de/video/video-1695540.html",
+   "first_pub_h": 14.08,
+   "last_pub_h": 0.29,
+   "recent1": 1,
+   "just_in": false,
+   "hours_seen": 5,
+   "days_seen": 3,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 13.0
+   },
+   "id": "d6d47b9d010d",
+   "news": [
+    {
+     "t": "Nidal Hasan soll durch militärisches Erschießungskommando hingerichtet werden",
+     "u": "https://www.tagesschau.de/video/video-1695540.html",
+     "s": "Tagesschau",
+     "c": "DE",
+     "r": true,
+     "a": 1.4468889022222222
+    },
+    {
+     "t": "Human Rights Watch denuncia la \"barbarie\" de la ejecución por fusilamiento de Nidal Hasan en EEUU",
+     "u": "https://www.20minutos.es/internacional/human-rights-watch-denuncia-barbarie-ejecucion-por-fusilamiento-nidal-hasan-eeuu_7070102_0.html",
+     "s": "20minutos",
+     "c": "ES",
+     "r": true,
+     "a": 0.2885555688888889
+    },
+    {
+     "t": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+     "u": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+     "s": "NPR",
+     "c": "US",
+     "r": false,
+     "a": 14.079111124444443
+    },
+    {
+     "t": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+     "s": "Reuters",
+     "c": "GB",
+     "r": false,
+     "a": 2.7802222355555553
+    },
+    {
+     "t": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+     "u": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+     "s": "NYT",
+     "c": "US",
+     "r": false,
+     "a": 8.37966668
+    }
+   ],
+   "query": "Nidal Hasan"
+  },
+  {
+   "name": "You Can See Everything",
+   "category": "Movies & TV",
+   "tier": 1,
+   "score": 15.2,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB"
+   ],
+   "summary": "DE US GB · Movies & TV · Wiki 66K views · 2 news sites · since 16h",
+   "context": "Good doc, bad doc: what Huw Edwards – Guilty and You Can See Everything tell us about blurred lines between access, truth and entertainment",
+   "url": "https://www.theguardian.com/news/2026/dec/05/documentaries-huw-edwards-you-can-see-everything-truth-access-entertainment",
+   "first_pub_h": 15.83,
+   "last_pub_h": 3.8,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 31,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "peak",
+    "window": "about 3-6h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 19.0
+   },
+   "id": "f3bebcb210aa",
+   "news": [
+    {
+     "t": "Good doc, bad doc: what Huw Edwards – Guilty and You Can See Everything tell us about blurred lines between access, truth and entertainment",
+     "u": "https://www.theguardian.com/news/2026/dec/05/documentaries-huw-edwards-you-can-see-everything-truth-access-entertainment",
+     "s": "The Guardian",
+     "c": "GB",
+     "r": false,
+     "a": 3.795500013333333
+    },
+    {
+     "t": "'You Can See Everything,' 'The Odyssey' AP film critics' top movies of 2026",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1QyLVRPX2NFakRjMENaMUxwaVF0YkhBSG9jMWFJSmkwM0V4elhFVTljVS0xYVRuc2ZwM1pBQ1BXZ2VNMEw5RUdpbGp5MFY3X2tDR3oyR2ZURFdvQzZKeXNCSjM2ak54V0RQWFBfeXJVZGhISDVPaVdPOWRLV1RiblFEeXVSZFZ4RkZELXBiQVhIaXpCM3NUSWZLejhtbGJJeEQtUmItNnkwRDZ6akduTWF0RXM1RVpyckJjTFRJUQ?oc=5",
+     "s": "Scripps News",
+     "c": "US",
+     "r": false,
+     "a": 15.834388902222221
+    }
+   ],
+   "query": "You Can See Everything"
+  },
+  {
+   "name": "David Jason",
+   "category": "Movies & TV",
+   "tier": 1,
+   "score": 15.0,
+   "story": false,
+   "countries": [
+    "US",
+    "GB"
+   ],
+   "summary": "US GB · Movies & TV · X #1 for 21h · Wiki 66K views · 1 news sites · since 10h",
+   "context": "Ex-police call handler behind Sir David Jason ‘witch hunt’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONlo5cVFTTU1kZGEwRTVYbldhbnhzOUJjNV9iQzRhdEJLbDNoNGRycGYzcHFXaFFlR05DeVJ5U2p6dkRzRnVLOC02Y0hqdmRCVEhNZjZHV09NTEtTUHJJSVdsMEV5WHB6dlF3TktENFBEemF2UXA4NGw3eWJ4Q3BzQnA5UU1uSDhJNlJvV2xweG5YSHRYemxIeUp6MU5FQQ?oc=5",
+   "first_pub_h": 9.83,
+   "last_pub_h": 9.83,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 5,
+   "days_seen": 3,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": {
+     "from": [
+      "US",
+      "GB"
+     ],
+     "missing": [
+      "DE",
+      "FR",
+      "IT",
+      "ES"
+     ],
+     "since_h": 39.4
+    },
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 12.9
+   },
+   "id": "7665eeb1d283",
+   "news": [
+    {
+     "t": "Ex-police call handler behind Sir David Jason ‘witch hunt’",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxONlo5cVFTTU1kZGEwRTVYbldhbnhzOUJjNV9iQzRhdEJLbDNoNGRycGYzcHFXaFFlR05DeVJ5U2p6dkRzRnVLOC02Y0hqdmRCVEhNZjZHV09NTEtTUHJJSVdsMEV5WHB6dlF3TktENFBEemF2UXA4NGw3eWJ4Q3BzQnA5UU1uSDhJNlJvV2xweG5YSHRYemxIeUp6MU5FQQ?oc=5",
+     "s": "The Telegraph",
+     "c": "GB",
+     "r": false,
+     "a": 9.833833346666665
+    }
+   ],
+   "query": "David Jason"
+  },
+  {
+   "name": "Fantasy Football Scout",
+   "category": "Sports",
+   "tier": 1,
+   "score": 14.6,
+   "story": false,
+   "countries": [
+    "GB",
+    "ES",
+    "FR"
+   ],
+   "summary": "GB ES FR · Sports · Google 200+ (GB) · 8 news sites",
+   "context": "Who is the best FPL captain for Gameweek 14?",
+   "url": "https://www.premierleague.com/en/news/4783212/who-is-the-best-fpl-captain-for-gameweek-14",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 1,
+   "days_seen": 1,
+   "watch": null,
+   "related": [
+    "Vendée Les Herbiers Football",
+    "Manchester United Football Club"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 21.0
+   },
+   "id": "0117b95f5edc",
+   "news": [
+    {
+     "t": "Who is the best FPL captain for Gameweek 14?",
+     "u": "https://www.premierleague.com/en/news/4783212/who-is-the-best-fpl-captain-for-gameweek-14",
+     "s": "Premier League",
+     "c": "GB",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "FPL in 5 minutes: All you need before the Gameweek 14 deadline",
+     "u": "https://www.fantasyfootballscout.co.uk/2026/12/05/fpl-in-5-minutes-all-you-need-before-the-gameweek-14-deadline/",
+     "s": "Fantasy Football Scout",
+     "c": "GB",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "FPL tips: Is it time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko",
+     "s": "BBC",
+     "c": "GB",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "National 1. Étincelant, le Vendée Les Herbiers Football ne fait qu’une bouchée de l’US Granville, humiliée dans un match à dix buts",
+     "u": "https://www.ouest-france.fr/sport/football/les-herbiers-football/national-1-etincelant-le-vendee-les-herbiers-football-ne-fait-quune-bouchee-de-lus-granville-humiliee-dans-un-match-a-dix-buts-4910e23c-efcc-11f1-bc2f-c3f38f7e51a5",
+     "s": "Ouest-France",
+     "c": "FR",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "N1 : le Stade Briochin s’incline en première période",
+     "u": "https://footamateur.letelegramme.fr/clubs/stade-briochin/n1-le-stade-briochin-sincline-en-premiere-periode-7172692.php",
+     "s": "Foot Amateur Bretagne",
+     "c": "FR",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Fantasy Football Scout"
+  },
+  {
+   "name": "Robert Habeck",
+   "category": "Tech & AI",
+   "tier": 1,
+   "score": 14.6,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "NL"
+   ],
+   "summary": "DE US GB NL · Tech & AI · Google 200+ (DE) · 14 news sites · 3 new in 2h · since 46h",
+   "context": "Habeck spricht über mutmaßliche Einschüchterung in China und geheime US-Warnungen vor Russlands Angriffskrieg",
+   "url": "https://www.spiegel.de/politik/deutschland/robert-habeck-spricht-ueber-mutmassliche-einschuechterung-in-china-und-geheime-us-warnungen-vor-russlands-angriffskrieg-a-e9ffb2c8-033b-4746-9255-15e32272511e",
+   "first_pub_h": 46.17,
+   "last_pub_h": 1.35,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 1,
+   "days_seen": 1,
+   "watch": null,
+   "related": [
+    "China"
+   ],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 7.2
+   },
+   "id": "5cc72e13f8c6",
+   "news": [
+    {
+     "t": "China: 26 Menschen sterben bei Brand in Autobahntunnel",
+     "u": "https://www.spiegel.de/panorama/china-26-menschen-sterben-bei-brand-in-autobahntunnel-a-e1fe027d-78e3-4400-9661-1f7687c7b5df#ref=rss",
+     "s": "SPIEGEL",
+     "c": "DE",
+     "r": true,
+     "a": 1.3505000133333334
+    },
+    {
+     "t": "Robert Habeck spricht über mutmaßliche Einschüchterung in China und geheime US-Warnungen vor Russlands Angriffskrieg",
+     "u": "https://www.spiegel.de/politik/deutschland/robert-habeck-spricht-ueber-mutmassliche-einschuechterung-in-china-und-geheime-us-warnungen-vor-russlands-angriffskrieg-a-e9ffb2c8-033b-4746-9255-15e32272511e#ref=rss",
+     "s": "SPIEGEL",
+     "c": "DE",
+     "r": true,
+     "a": 1.51716668
+    },
+    {
+     "t": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
+     "s": "Al Jazeera",
+     "c": "US",
+     "r": true,
+     "a": 1.9841111244444445
+    },
+    {
+     "t": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+     "u": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+     "s": "NYT",
+     "c": "US",
+     "r": false,
+     "a": 6.172444457777778
+    },
+    {
+     "t": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+     "u": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+     "s": "NYT",
+     "c": "US",
+     "r": false,
+     "a": 4.391055568888889
+    }
+   ],
+   "query": "Robert Habeck"
+  },
+  {
+   "name": "Santa Bárbara",
+   "category": "General",
+   "tier": 1,
+   "score": 14.3,
+   "story": false,
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "summary": "ES IT · X #11 for 24h · Wiki 17K views",
+   "context": "",
+   "url": "https://x.com/search?q=Santa%20B%C3%A1rbara&f=live",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 4,
+   "days_seen": 2,
+   "watch": null,
+   "related": [
+    "Santa Barbara"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 17.9
+   },
+   "id": "8159c4215592",
+   "news": [],
+   "query": "Santa Bárbara"
+  },
+  {
+   "name": "Trappes",
+   "category": "Crime & accidents",
+   "tier": 1,
+   "score": 13.9,
+   "story": false,
+   "countries": [
+    "FR"
+   ],
+   "summary": "FR · Crime & accidents · X #2 for 24h · 3 news sites · since 23h",
+   "context": "EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : la cérémonie aux Invalides est terminée, une « marche contre le racisme et en hommage à Pengo Bossio Wangi » prévue à 14 heures à Paris",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdXpCV1pkenFtQldpRHJHb1VlNk1nMGhjd2lsWE8tLXNNcS14ZThhZUdSVWc1T2FHMGVOLTBidVBpV2NTRUI4UW1wQzFneW1CWGIzRjVDTnZMMnZ0a0gweGJrbDd2Y2VhSGhWSmZrMW9HZjdOZEdaMDhSQ3Bjdk1RZzhkZWFReEpRNGNwOUNiOXMwVGRwSGN2aE9udVM1alVZQ2JoaXFOWllyX3B6YWo4WENWeHdmaFVreEpEOUJLM1BaLVJIQzJ3YzFYOFc1YnRzN1p5bzhGQ09XVFlHM3ZnMXBsVHNxZ1BQb05JMlBqdmRRVVhOVkljbXpUWkFzejNSWW1SX2loa0NKNnF1TzMydkRKazhHQnoyc2swTnVyZkFieVE?oc=5",
+   "first_pub_h": 22.91,
+   "last_pub_h": 16.03,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 4,
+   "days_seen": 2,
+   "watch": null,
+   "related": [
+    "Pengo Bossio Wangi"
+   ],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 6.3
+   },
+   "id": "66f3ec757928",
+   "news": [
+    {
+     "t": "EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : la cérémonie aux Invalides est terminée, une « marche contre le racisme et en hommage à Pengo Bossio Wangi » prévue à 14 heures à Paris",
+     "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdXpCV1pkenFtQldpRHJHb1VlNk1nMGhjd2lsWE8tLXNNcS14ZThhZUdSVWc1T2FHMGVOLTBidVBpV2NTRUI4UW1wQzFneW1CWGIzRjVDTnZMMnZ0a0gweGJrbDd2Y2VhSGhWSmZrMW9HZjdOZEdaMDhSQ3Bjdk1RZzhkZWFReEpRNGNwOUNiOXMwVGRwSGN2aE9udVM1alVZQ2JoaXFOWllyX3B6YWo4WENWeHdmaFVreEpEOUJLM1BaLVJIQzJ3YzFYOFc1YnRzN1p5bzhGQ09XVFlHM3ZnMXBsVHNxZ1BQb05JMlBqdmRRVVhOVkljbXpUWkFzejNSWW1SX2loa0NKNnF1TzMydkRKazhHQnoyc2swTnVyZkFieVE?oc=5",
+     "s": "Le Monde.fr",
+     "c": "FR",
+     "r": false,
+     "a": 22.906055568888892
+    },
+    {
+     "t": "L'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l'hommage aux victimes de l'attentat raciste de Trappes et La Verrière",
+     "u": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-[lestitres]",
+     "s": "franceinfo",
+     "c": "FR",
+     "r": false,
+     "a": 17.218833346666667
+    },
+    {
+     "t": "Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261204-dernier-souvenir-situation-en-france-soeur-pengo-bossio-wangi-prend-parole-france-24",
+     "s": "France24",
+     "c": "FR",
+     "r": false,
+     "a": 16.026611124444443
+    },
+    {
+     "t": "Attentat raciste à Trappes : la soeur de Pengo Bossio Wangi témoigne",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-%C3%A0-trappes-la-soeur-de-pengo-bossio-wangi-t%C3%A9moigne",
+     "s": "France24",
+     "c": "FR",
+     "r": false,
+     "a": 17.26327779111111
+    }
+   ],
+   "query": "Trappes"
+  },
+  {
+   "name": "Justice",
+   "category": "Music",
+   "tier": 1,
+   "score": 13.7,
+   "story": false,
+   "countries": [
+    "DE",
+    "GB",
+    "FR"
+   ],
+   "summary": "DE GB FR · Music · #8 chart DE · 1 news sites · since 3h",
+   "context": "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
+   "url": "https://www.theguardian.com/news/2026/dec/05/manchester-council-colonialism-slavery-reparation",
+   "first_pub_h": 2.8,
+   "last_pub_h": 2.8,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 29,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 28.8
+   },
+   "id": "187bda847b70",
+   "news": [
+    {
+     "t": "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
+     "u": "https://www.theguardian.com/news/2026/dec/05/manchester-council-colonialism-slavery-reparation",
+     "s": "The Guardian",
+     "c": "GB",
+     "r": false,
+     "a": 2.7952222355555554
+    }
+   ],
+   "query": "Justice"
+  },
+  {
+   "name": "Mariah Carey",
+   "category": "Music",
+   "tier": 1,
+   "score": 13.6,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "GB"
+   ],
+   "summary": "DE US GB · Music · #1 chart US",
+   "context": "",
+   "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 22,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 9.8
+   },
+   "id": "8ef9d7e2ec25",
+   "news": [],
+   "query": "Mariah Carey"
+  },
+  {
+   "name": "Cristiano Ronaldo Jr",
+   "category": "Sports",
+   "tier": 1,
+   "score": 13.4,
+   "story": false,
+   "countries": [
+    "IT",
+    "AT"
+   ],
+   "summary": "IT AT · Sports · Google 1K+ (IT) · 6 news sites",
+   "context": "'A benchmark for the rest!' - Al-Qadsiah boss Brendan Rodgers hails 41-year-old Cristiano Ronaldo after brilliant header seals 1-0 Al-Nassr win",
+   "url": "https://www.goal.com/en-ca/news/brendan-rodgers-hails-cristiano-ronaldo-benchmark-al-nassr-beat-al-qadsiah/blte5a5dfb7b43f366c",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 2,
+   "days_seen": 2,
+   "watch": null,
+   "related": [
+    "Cristiano Ronaldo"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 19.3
+   },
+   "id": "de7f2003dffd",
+   "news": [
+    {
+     "t": "'A benchmark for the rest!' - Al-Qadsiah boss Brendan Rodgers hails 41-year-old Cristiano Ronaldo after brilliant header seals 1-0 Al-Nassr win",
+     "u": "https://www.goal.com/en-ca/news/brendan-rodgers-hails-cristiano-ronaldo-benchmark-al-nassr-beat-al-qadsiah/blte5a5dfb7b43f366c",
+     "s": "Goal.com",
+     "c": "AT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "SPL: Ronaldo reacts as he scores again, now 12 goals to hit 1,000 record",
+     "u": "https://dailypost.ng/2026/12/04/spl-ronaldo-reacts-as-he-scores-again-now-12-goals-to-hit-1000-record/",
+     "s": "Daily Post Nigeria",
+     "c": "AT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Cristiano Ronaldo Chases 1,000 Career Goals After Scoring 988th Milestone",
+     "u": "https://ng.headtopics.com/news/cristiano-ronaldo-chases-1-000-career-goals-after-scoring-90461116",
+     "s": "Head Topics",
+     "c": "AT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "El golazo de Cristiano Ronaldo Jr. con el que alucina el fútbol mundial... ¡en una tarde de doblete!",
+     "u": "https://www.marca.com/futbol/liga-arabia-saudi/2026/12/04/golazo-cristiano-ronaldo-jr-alucina-futbol-mundial-tarde-doblete.html",
+     "s": "MARCA",
+     "c": "IT",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Cristiano, \"nervioso\" cuando hijo entrenó con Al Nassr, según DT",
+     "u": "https://espndeportes.espn.com/futbol/nota/_/id/17599636/cristiano-nervioso-hijo-entreno-al-nassr-postecoglou",
+     "s": "ESPN Deportes",
+     "c": "IT",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Cristiano Ronaldo Jr"
+  },
+  {
+   "name": "Disney",
+   "category": "Movies & TV",
+   "tier": 1,
+   "score": 13.3,
+   "story": false,
+   "countries": [
+    "DE",
+    "US",
+    "FR",
+    "NL"
+   ],
+   "summary": "DE US FR NL · Movies & TV · stock DIS trending · 3 news sites · since 4h",
+   "context": "‘The Hunger Games’ Eyes Third Weekend at No. 1 as ‘Violent Night 2’ Takes On Disney’s ‘Hexed’",
+   "url": "https://www.jubileecast.com/articles/41590/20261204/the-hunger-games-eyes-third-weekend-at-no-1-as-violent-night-2-takes-on-disney-s-hexed.htm",
+   "first_pub_h": 3.88,
+   "last_pub_h": 3.24,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 28,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 12.0
+   },
+   "id": "13661cb81c2b",
+   "news": [
+    {
+     "t": "Droits TV de la Ligue 1: \"Il me semble inconsidéré de vouloir continuer Ligue 1+\", Riolo choisirait Disney comme nouveau diffuseur",
+     "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSURKdGxReVVwWDZzeGVpNEI4TGFnb0QzX2RianJkdDhGZTdERGtXSGhQMkZwbFd6U0txLURDU2VrTU5hM05faG1HN0RzZ29pMThxUVc5aXlTQ194TFhRaEl3RFB0Z3Z5OHM4UDlVRjZzbEN1enBJUjY1TzZEV3ZlSHB5S05YNHJodjl5M1pfVVVYZlJLYWFxVEpLRVVkLTAyTjMxVm9HOWJOaWMxbFEzenJGRXVzYTZQV1g2N1k5T0JVckZIUEE1YUJwVkVrN3VWYm52NVlDZmtwTi1qcGtDc1pIVGJBb3JpNDZDcDVEcXJ2Vm1YYVlMMEViTjd6TVFCZ2FIaG8wTzNSMzZuY09FajVfanF3SlFhNEE?oc=5",
+     "s": "RMC Sport",
+     "c": "FR",
+     "r": false,
+     "a": 3.244388902222222
+    },
+    {
+     "t": "Der Traum vom ewigen Leben: Was Walt Disney damit zu tun hat",
+     "u": "https://www.dw.com/de/der-traum-vom-ewigen-leben-was-walt-disney-damit-zu-tun-hat/a-80132860?maca=de-rss-de-all-1119-xml-mrss",
+     "s": "DW Deutsch",
+     "c": "DE",
+     "r": false,
+     "a": 3.8838333466666666
+    },
+    {
+     "t": "‘The Hunger Games’ Eyes Third Weekend at No. 1 as ‘Violent Night 2’ Takes On Disney’s ‘Hexed’",
+     "u": "https://www.jubileecast.com/articles/41590/20261204/the-hunger-games-eyes-third-weekend-at-no-1-as-violent-night-2-takes-on-disney-s-hexed.htm",
+     "s": "JubileeCast",
+     "c": "NL",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Disney"
+  },
+  {
+   "name": "Atreju",
+   "category": "Movies & TV",
+   "tier": 1,
+   "score": 12.9,
+   "story": false,
+   "countries": [
+    "IT"
+   ],
+   "summary": "IT · Movies & TV · X #13 for 24h · Wiki 5K views · 1 news sites · since 22h",
+   "context": "Atreju e Più libri Più liberi, altro che scontro frontale: c’è sempre convergenza quando si parla del potere",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUp3OWhodHQyRnFVQ3phZHpmenFTVFNTN1VKX2M5MENTOURYOGVfSHZ4X01CbFN6cHk1X0xnTXNzZHV2Yi12Y1c3aF9YZ2NEVWxhYU9CYnFJcF9pcURHRGx4M3BwZy1yRk5GMjZoNFNERXhnOVBRSFdER0czSWR1dFVzaEZwSFNWT0w2Z1VCMlhPRHA0MThvTldpSWk?oc=5",
+   "first_pub_h": 22.24,
+   "last_pub_h": 22.24,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 7,
+   "days_seen": 5,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 20.2
+   },
+   "id": "c4bb5792610f",
+   "news": [
+    {
+     "t": "Atreju e Più libri Più liberi, altro che scontro frontale: c’è sempre convergenza quando si parla del potere",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUp3OWhodHQyRnFVQ3phZHpmenFTVFNTN1VKX2M5MENTOURYOGVfSHZ4X01CbFN6cHk1X0xnTXNzZHV2Yi12Y1c3aF9YZ2NEVWxhYU9CYnFJcF9pcURHRGx4M3BwZy1yRk5GMjZoNFNERXhnOVBRSFdER0czSWR1dFVzaEZwSFNWT0w2Z1VCMlhPRHA0MThvTldpSWk?oc=5",
+     "s": "Il Fatto Quotidiano",
+     "c": "IT",
+     "r": false,
+     "a": 22.240500013333335
+    }
+   ],
+   "query": "Atreju"
+  },
+  {
+   "name": "Sarov",
+   "category": "Crime & accidents",
+   "tier": 1,
+   "score": 12.4,
+   "story": false,
+   "countries": [
+    "IT"
+   ],
+   "summary": "IT · Crime & accidents · X #16 for 24h · Wiki 5K views · 1 news sites · since 23h",
+   "context": "Cos’è Sarov, la città dell’incidente nucleare in cui è nata la bomba atomica sovietica",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnhrTktPRmtLTXZOWExqcTdEdExZS3BURmNOMWxoRWxNRWVWczlmODNoaGxoWjdVNUN0TEo1cUVSTHJ3SkYzWkhwd0c2UHFGN0hNQmNHYVRlZjZ1aEM0dzBxY09ibzJKdi1Fd0Nwc3ktVEV6YTVmSFNlRGhIZGk1aGcyNDhvVTB6TjkwcUI2U0ZwN0k4Y0FDLWVxalg5YTdPNUVsQndyQnVXdE4tWGVPTXN5TDRQb1ZX?oc=5",
+   "first_pub_h": 23.09,
+   "last_pub_h": 23.09,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 4,
+   "days_seen": 2,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 4.7
+   },
+   "id": "964f19bdc3eb",
+   "news": [
+    {
+     "t": "Cos’è Sarov, la città dell’incidente nucleare in cui è nata la bomba atomica sovietica",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnhrTktPRmtLTXZOWExqcTdEdExZS3BURmNOMWxoRWxNRWVWczlmODNoaGxoWjdVNUN0TEo1cUVSTHJ3SkYzWkhwd0c2UHFGN0hNQmNHYVRlZjZ1aEM0dzBxY09ibzJKdi1Fd0Nwc3ktVEV6YTVmSFNlRGhIZGk1aGcyNDhvVTB6TjkwcUI2U0ZwN0k4Y0FDLWVxalg5YTdPNUVsQndyQnVXdE4tWGVPTXN5TDRQb1ZX?oc=5",
+     "s": "Il Sole 24 ORE",
+     "c": "IT",
+     "r": false,
+     "a": 23.093555568888892
+    }
+   ],
+   "query": "Sarov"
+  },
+  {
+   "name": "Andreas Malm",
+   "category": "General",
+   "tier": 1,
+   "score": 12.3,
+   "story": false,
+   "countries": [
+    "FR"
+   ],
+   "summary": "FR · X #5 for 24h · Wiki 21K views · 2 news sites · since 15h",
+   "context": "Écologie radicale, Palestine : qui est Andreas Malm, l’intellectuel suédois expulsé de France",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHlOX3VlU1VEbUlvWVJfYTd0LUM4R2N3V3FCal9qZ2plMEkwWHJCanVDZmY4RjBhUjZwZXpCUlRDbWZ6NlFRLWwwX0ZGR3JKZlAyNWozMjVCQ09LOGZ5VU9mNGtOczlad0ctenRWWTZzRnk3QV8wQWtKZnBXVWdvVVhORzZZanpSQ0VVbk5sNEVqcDRXU1BpUHVwT19maDdnZzluNWNqcENud2RUQWZrdTl3?oc=5",
+   "first_pub_h": 14.99,
+   "last_pub_h": 14.93,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 4,
+   "days_seen": 2,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 15.4
+   },
+   "id": "f003a62d10d9",
+   "news": [
+    {
+     "t": "Écologie radicale, Palestine : qui est Andreas Malm, l’intellectuel suédois expulsé de France",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHlOX3VlU1VEbUlvWVJfYTd0LUM4R2N3V3FCal9qZ2plMEkwWHJCanVDZmY4RjBhUjZwZXpCUlRDbWZ6NlFRLWwwX0ZGR3JKZlAyNWozMjVCQ09LOGZ5VU9mNGtOczlad0ctenRWWTZzRnk3QV8wQWtKZnBXVWdvVVhORzZZanpSQ0VVbk5sNEVqcDRXU1BpUHVwT19maDdnZzluNWNqcENud2RUQWZrdTl3?oc=5",
+     "s": "Reporterre, le média de l'écologie",
+     "c": "FR",
+     "r": false,
+     "a": 14.933833346666665
+    },
+    {
+     "t": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+     "u": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
+     "s": "France24",
+     "c": "FR",
+     "r": false,
+     "a": 14.988000013333332
+    }
+   ],
+   "query": "Andreas Malm"
+  },
+  {
+   "name": "Copa",
+   "category": "Sports",
+   "tier": 1,
+   "score": 12.2,
+   "story": false,
+   "countries": [
+    "ES"
+   ],
+   "summary": "ES · Sports · X #21 for 19h · 1 news sites · since 23h",
+   "context": "Premio para Ávila y Zaragoza que recibirán a Real Madrid y FC Barcelona en los dieciseisavos de Copa",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPakJSV1RmTVNGSm0tVEdFTFNodnlNUWlHSHZPckVIQ1NnNjg0Z0ppR3dRbnoyNGpjQktpZUtKb1RfOWRGU0Zua05yc2ZLNlR5bndVdk1wajROeU5waXltZ2RtTE9aalFZSFBpZVZWVHU0UDVXcFpPWHBzT2g1NnNMX3dBS2s5VnctdkVVU19JR2xpMlcxeWpBdldGV1ByQlFnM0I5dkN3?oc=5",
+   "first_pub_h": 22.54,
+   "last_pub_h": 22.54,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 17,
+   "days_seen": 11,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 8.4
+   },
+   "id": "4b7fd2c2eefb",
+   "news": [
+    {
+     "t": "Premio para Ávila y Zaragoza que recibirán a Real Madrid y FC Barcelona en los dieciseisavos de Copa",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPakJSV1RmTVNGSm0tVEdFTFNodnlNUWlHSHZPckVIQ1NnNjg0Z0ppR3dRbnoyNGpjQktpZUtKb1RfOWRGU0Zua05yc2ZLNlR5bndVdk1wajROeU5waXltZ2RtTE9aalFZSFBpZVZWVHU0UDVXcFpPWHBzT2g1NnNMX3dBS2s5VnctdkVVU19JR2xpMlcxeWpBdldGV1ByQlFnM0I5dkN3?oc=5",
+     "s": "RTVE.es",
+     "c": "ES",
+     "r": false,
+     "a": 22.53633334666667
+    }
+   ],
+   "query": "Copa"
+  },
+  {
+   "name": "5 December",
+   "category": "Tech & AI",
+   "tier": 1,
+   "score": 11.8,
+   "story": false,
+   "countries": [
+    "US",
+    "GB",
+    "NL"
+   ],
+   "summary": "US GB NL · Tech & AI · Google 200+ (NL) · 7 news sites · since 35h",
+   "context": "Today’s Wordle Hints for December 5, 2026",
+   "url": "https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html",
+   "first_pub_h": 34.81,
+   "last_pub_h": 4.72,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 2,
+   "days_seen": 1,
+   "watch": null,
+   "related": [
+    "Today Wordle Hints"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": {
+     "from": [
+      "US",
+      "GB"
+     ],
+     "missing": [
+      "DE",
+      "FR",
+      "IT",
+      "ES"
+     ],
+     "since_h": 8.2
+    },
+    "sensitive": false,
+    "yt": null,
+    "social": {
+     "Instagram": 1
+    },
+    "score": 15.4
+   },
+   "id": "24381f558fa2",
+   "news": [
+    {
+     "t": "Today’s Wordle #1994 Hints, Clues And Answer For Friday, December 4",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUVVNnJscjFYUXhOMW1BckhhcVVoaWxVd0RacnVHaEU3Wlp5V2FBaUlLeVZXN0RlSjk2LXc5ckNYRGdTWHFUcEhiR1VXNTlJc1JsdGNLYXJWTWJ3VUkzX0FRMEFoWWNyZ01UNHBjZ0NCSFNkUFl1Z3kzbmFvZjJoa3dLTVhxUlhMc1k4THdZeEJrT3puaDJCRQ?oc=5",
+     "s": "Forbes",
+     "c": "GB",
+     "r": false,
+     "a": 34.81383334666667
+    },
+    {
+     "t": "APOD: 2026 December 5 - MESSENGER's First Day",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhENm5hSVFOLVA5TDFUYlhpdU83a2M0UnREazdjWXRIOGFJdjRrT0dXR2pfd2pjMnZUYkVHRkhWMDRLLVJCQjZtdDFud0xTWjZsWTl3eHVLQW9yMFlQTEFncDJkT2FnMFE3cFNpU1NyRzhpcTZkVGQ0ZXNnalVSTGRlZmJJaG5ub2c?oc=5",
+     "s": "NASA Science (.gov)",
+     "c": "US",
+     "r": false,
+     "a": 4.71716668
+    },
+    {
+     "t": "Today’s Wordle Hints for December 5, 2026",
+     "u": "https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html",
+     "s": "The New York Times",
+     "c": "US",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "NYT Wordle Today #1995: Hint and Answer for Saturday, December 5",
+     "u": "https://parade.com/living/wordle-today-hint-answer-1995-saturday-december-5-2026",
+     "s": "Parade Magazine",
+     "c": "US",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Today’s Wordle #1995 Hints, Clues And Answer For Saturday, December 5",
+     "u": "https://www.forbes.com/sites/erikkain/2026/12/04/wordle-hints-clues-answer-saturday-december-5/",
+     "s": "Forbes",
+     "c": "US",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "5 December"
+  },
+  {
+   "name": "David Lisnard",
+   "category": "General",
+   "tier": 1,
+   "score": 11.7,
+   "story": false,
+   "countries": [
+    "FR"
+   ],
+   "summary": "FR · Wiki 35K views · 1 news sites · since 4h",
+   "context": "\"Je reste déterminé\" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle",
+   "url": "https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html#xtor=RSS-3-[lestitres]",
+   "first_pub_h": 3.79,
+   "last_pub_h": 3.79,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 26,
+   "days_seen": 13,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 8.4
+   },
+   "id": "9e0dcf1c1fe6",
+   "news": [
+    {
+     "t": "\"Je reste déterminé\" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle",
+     "u": "https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html#xtor=RSS-3-[lestitres]",
+     "s": "franceinfo",
+     "c": "FR",
+     "r": false,
+     "a": 3.794388902222222
+    }
+   ],
+   "query": "David Lisnard"
+  },
+  {
+   "name": "Pedro Sánchez",
+   "category": "Politics",
+   "tier": 1,
+   "score": 11.4,
+   "story": false,
+   "countries": [
+    "ES"
+   ],
+   "summary": "ES · Politics · Wiki 7K views · 1 news sites · since 6h",
+   "context": "José María Olmo, periodista de investigación, sobre las cloacas del PSOE: \"Todo converge en una única persona: Pedro Sánchez\"",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGtMaTRVNHlKblZQMEVqLXdoOWNXLWgzR1FPUVl2dG1tVXFUam1PUkVtLWNNZmtmZUgzNjdKVzZKT3lZRl9iUWdhOEN3S1U2dHlQaUhNcDRfQlpMZFdFZWZwSTV6dE83cFBhVUFEV3NvUFdSTlc4SFg1ZnZDYjNNY2QzX2xCNjl4Rk5Kb2w0ZFZLNURJVWZZVGxQeXgwb01Dd1E?oc=5",
+   "first_pub_h": 5.8,
+   "last_pub_h": 5.8,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 22,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 7.0
+   },
+   "id": "57b4fb4f9c0f",
+   "news": [
+    {
+     "t": "José María Olmo, periodista de investigación, sobre las cloacas del PSOE: \"Todo converge en una única persona: Pedro Sánchez\"",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGtMaTRVNHlKblZQMEVqLXdoOWNXLWgzR1FPUVl2dG1tVXFUam1PUkVtLWNNZmtmZUgzNjdKVzZKT3lZRl9iUWdhOEN3S1U2dHlQaUhNcDRfQlpMZFdFZWZwSTV6dE83cFBhVUFEV3NvUFdSTlc4SFg1ZnZDYjNNY2QzX2xCNjl4Rk5Kb2w0ZFZLNURJVWZZVGxQeXgwb01Dd1E?oc=5",
+     "s": "El Confidencial",
+     "c": "ES",
+     "r": false,
+     "a": 5.800500013333334
+    }
+   ],
+   "query": "Pedro Sánchez"
+  },
+  {
+   "name": "Sergio",
+   "category": "General",
+   "tier": 1,
+   "score": 11.2,
+   "story": false,
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "summary": "ES IT · Google 200+ (ES) · X #12 for 3h · 3 news sites",
+   "context": "David mantiene su cota de AlaZ en 23 aciertos, pero da esperanzas a Sergio con un fallo",
+   "url": "https://www.atresplayer.com/antena3/programas/pasapalabra/clips/david-mantiene-su-cota-de-alaz-en-23-aciertos-pero-da-esperanzas-a-sergio-con-un-fallo_6b131ea42a9e6000075bea8a/",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 1,
+   "days_seen": 1,
+   "watch": null,
+   "related": [
+    "Sergio Pasapalabra"
+   ],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 14.0
+   },
+   "id": "cc9c16f68b4b",
+   "news": [
+    {
+     "t": "David mantiene su cota de AlaZ en 23 aciertos, pero da esperanzas a Sergio con un fallo",
+     "u": "https://www.atresplayer.com/antena3/programas/pasapalabra/clips/david-mantiene-su-cota-de-alaz-en-23-aciertos-pero-da-esperanzas-a-sergio-con-un-fallo_6b131ea42a9e6000075bea8a/",
+     "s": "atresplayer",
+     "c": "ES",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "La proeza de David en 'Pasapalabra' que pone contra las cuerdas al nuevo concursante, Sergio",
+     "u": "https://www.abc.es/play/television/noticias/proeza-david-pasapalabra-pone-cuerdas-nuevo-concursante-20261204200300-nt.html",
+     "s": "ABC",
+     "c": "ES",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "Sergio"
+  }
+ ],
+ "stories": [
+  {
+   "name": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+   "category": "World & conflicts",
+   "tier": 1,
+   "score": 10.8,
+   "story": true,
+   "countries": [
+    "ES"
+   ],
+   "summary": "ES · World & conflicts · Top news #2 (ES) · 1 news sites",
+   "context": "",
+   "url": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 29,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 4.4
+   },
+   "id": "2ef27d2f6ae5",
+   "news": [
+    {
+     "t": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+     "u": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
+     "s": "RTVE",
+     "c": "ES",
+     "r": false,
+     "a": null
+    },
+    {
+     "t": "Ucrania - Rusia, última hora de la guerra | Un tribunal prorruso de Donetsk condena a muerte a dos británicos y un marroquí por combatir con las tropas ucranianas",
+     "u": "http://www.rtve.es/noticias/20220609/ucrania-rusia-ultima-hora-guerra-tribunal-prorruso-donetsk-condena-muerte-dos-britanicos-marroqui-combatir-tropas-ucranianas/2370542.shtml",
+     "s": "RTVE",
+     "c": "ES",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "ucrania rusia hora guerra zelenski"
+  },
+  {
+   "name": "Livestream: Die Nachrichten auf tagesschau24",
+   "category": "General",
+   "tier": 1,
+   "score": 10.1,
+   "story": true,
+   "countries": [
+    "DE"
+   ],
+   "summary": "DE · Top news #2 (DE) · 1 news sites",
+   "context": "",
+   "url": "https://www.tagesschau.de/multimedia/livestreams/livestream-ts24-104.html",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 30,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 6.1
+   },
+   "id": "ed90fe002ef4",
+   "news": [
+    {
+     "t": "Livestream: Die Nachrichten auf tagesschau24",
+     "u": "https://www.tagesschau.de/multimedia/livestreams/livestream-ts24-104.html",
+     "s": "Tagesschau",
+     "c": "DE",
+     "r": false,
+     "a": 86.55133334666667
+    }
+   ],
+   "query": "livestream nachrichten tagesschau24"
+  },
+  {
+   "name": "Schlagzeilen",
+   "category": "General",
+   "tier": 1,
+   "score": 10.0,
+   "story": true,
+   "countries": [
+    "DE"
+   ],
+   "summary": "DE · Top news #4 (DE) · 1 news sites · since 16 min",
+   "context": "",
+   "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "first_pub_h": 0.27,
+   "last_pub_h": 0.27,
+   "recent1": 1,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 29,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "rising",
+    "window": "about 6-12h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 17.5
+   },
+   "id": "fc1cf25ef3ad",
+   "news": [
+    {
+     "t": "Schlagzeilen",
+     "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+     "s": "ZDFheute",
+     "c": "DE",
+     "r": true,
+     "a": 0.26716668
+    }
+   ],
+   "query": "schlagzeilen"
+  },
+  {
+   "name": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
+   "category": "Crime & accidents",
+   "tier": 1,
+   "score": 9.9,
+   "story": true,
+   "countries": [
+    "ES"
+   ],
+   "summary": "ES · Crime & accidents · Top news #1 (ES) · 1 news sites",
+   "context": "",
+   "url": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 32,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 4.5
+   },
+   "id": "0626845ebc76",
+   "news": [
+    {
+     "t": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
+     "u": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml",
+     "s": "RTVE",
+     "c": "ES",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "tres muerto tres herido nuevo"
+  },
+  {
+   "name": "Estados Unidos avisa a Irán de que sus actos hacen peligrar la vuelta al acuerdo nuclear",
+   "category": "World & conflicts",
+   "tier": 1,
+   "score": 9.5,
+   "story": true,
+   "countries": [
+    "ES"
+   ],
+   "summary": "ES · World & conflicts · Top news #3 (ES) · 1 news sites",
+   "context": "",
+   "url": "http://www.rtve.es/noticias/20220609/estados-unidos-avisa-iran-actos-hacen-peligrar-vuelta-acuerdo-nuclear/2372382.shtml",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 29,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 4.6
+   },
+   "id": "68eeeb054c75",
+   "news": [
+    {
+     "t": "Estados Unidos avisa a Irán de que sus actos hacen peligrar la vuelta al acuerdo nuclear",
+     "u": "http://www.rtve.es/noticias/20220609/estados-unidos-avisa-iran-actos-hacen-peligrar-vuelta-acuerdo-nuclear/2372382.shtml",
+     "s": "RTVE",
+     "c": "ES",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "estado unido avisa iran acto"
+  },
+  {
+   "name": "La NASA crea un equipo para el estudio de Fenómenos Aéreos no Identificados",
+   "category": "General",
+   "tier": 1,
+   "score": 9.3,
+   "story": true,
+   "countries": [
+    "ES"
+   ],
+   "summary": "ES · Top news #4 (ES) · 1 news sites",
+   "context": "",
+   "url": "http://www.rtve.es/noticias/20220609/nasa-crea-equipo-para-estudio-fenomenos-aereos-identificados/2372522.shtml",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 32,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 5.6
+   },
+   "id": "7941ccb5dd51",
+   "news": [
+    {
+     "t": "La NASA crea un equipo para el estudio de Fenómenos Aéreos no Identificados",
+     "u": "http://www.rtve.es/noticias/20220609/nasa-crea-equipo-para-estudio-fenomenos-aereos-identificados/2372522.shtml",
+     "s": "RTVE",
+     "c": "ES",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "nasa crea equipo estudio fenomeno"
+  },
+  {
+   "name": "Albares viaja este viernes a Bruselas para reunirse con el comisario de Comercio europeo en plena crisis con Argelia",
+   "category": "General",
+   "tier": 1,
+   "score": 9.1,
+   "story": true,
+   "countries": [
+    "ES"
+   ],
+   "summary": "ES · Top news #5 (ES) · 1 news sites",
+   "context": "",
+   "url": "http://www.rtve.es/noticias/20220609/albares-viaja-este-viernes-bruselas-para-reunirse-comisario-comercio-europeo-plena-crisis-argelia/2372462.shtml",
+   "first_pub_h": null,
+   "last_pub_h": null,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 100,
+   "days_seen": 32,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "falling",
+    "window": "late - only with a new angle",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 5.5
+   },
+   "id": "f67cc3d172c6",
+   "news": [
+    {
+     "t": "Albares viaja este viernes a Bruselas para reunirse con el comisario de Comercio europeo en plena crisis con Argelia",
+     "u": "http://www.rtve.es/noticias/20220609/albares-viaja-este-viernes-bruselas-para-reunirse-comisario-comercio-europeo-plena-crisis-argelia/2372462.shtml",
+     "s": "RTVE",
+     "c": "ES",
+     "r": false,
+     "a": null
+    }
+   ],
+   "query": "albare viaja vierne brusela reunirse"
+  },
+  {
+   "name": "Supreme Court clears way for first U.S. military execution in 65 years",
+   "category": "World & conflicts",
+   "tier": 0,
+   "score": 8.2,
+   "story": true,
+   "countries": [
+    "US",
+    "GB",
+    "EU"
+   ],
+   "summary": "US GB EU · World & conflicts · Top news #5 (US) · 4 news sites · since 12h",
+   "context": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
+   "first_pub_h": 12.29,
+   "last_pub_h": 7.79,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 1,
+   "days_seen": 1,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "peak",
+    "window": "about 3-6h left",
+    "travel": null,
+    "sensitive": true,
+    "yt": null,
+    "social": {},
+    "score": 5.6
+   },
+   "id": "0533240e007d",
+   "news": [
+    {
+     "t": "Supreme Court clears way for first U.S. military execution in 65 years",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
+     "s": "Axios",
+     "c": "US",
+     "r": false,
+     "a": 8.70966668
+    },
+    {
+     "t": "US Supreme Court refuses to halt execution of military base shooter",
+     "u": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+     "s": "Euronews",
+     "c": "EU",
+     "r": false,
+     "a": 12.292722235555555
+    },
+    {
+     "t": "US Supreme Court will not stop Fort Hood attacker's execution",
+     "u": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "s": "BBC World",
+     "c": "GB",
+     "r": false,
+     "a": 7.793833346666667
+    },
+    {
+     "t": "Supreme Court declines to stop execution of Fort Hood shooter",
+     "u": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/",
+     "s": "CBS News",
+     "c": "US",
+     "r": false,
+     "a": 7.903555568888889
+    }
+   ],
+   "query": "supreme court clear military execution"
+  },
+  {
+   "name": "De géant du foot anglais à avant-dernier de Premier League, la lente descente aux enfers de Manchester United",
+   "category": "Sports",
+   "tier": 0,
+   "score": 7.4,
+   "story": true,
+   "countries": [
+    "GB",
+    "FR"
+   ],
+   "summary": "GB FR · Sports · Top news #10 (FR) · 2 news sites · since 4h",
+   "context": "",
+   "url": "https://www.franceinfo.fr/sports/foot/premier-league/de-geant-du-foot-anglais-a-avant-dernier-de-premier-league-la-lente-descente-aux-enfers-de-manchester-united_8314920.html#xtor=RSS-3-[lestitres]",
+   "first_pub_h": 4.3,
+   "last_pub_h": 1.8,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 1,
+   "days_seen": 1,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "peak",
+    "window": "about 3-6h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 10.2
+   },
+   "id": "2d95e7f34b26",
+   "news": [
+    {
+     "t": "Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMjRVcEZXT3B6Y3BCT2R5NWJEbVp4YktHZnl4SE9PTWNRSXFkbURnbUpyNTk5ZmV6TjdWb3hYa0EteDRESkp2WHllNldPVWs1N25OSUhtWDMwd1Q0T3drQlV0OTkzMDBpZ3VxX1EtU0FZQ0R4aVBiUUJZajR1Ui13OTZXcnprOHVEREJDM2JwNEVkRHg3YVNheVhEenpXR016WDNockgyQUJFQy12UjNHYlRBbnd3OFZrYktDT1dEZ2Z4em1QbDc1WFBHTnpTVUlTdkw1X2tBYw?oc=5",
+     "s": "The Guardian",
+     "c": "GB",
+     "r": true,
+     "a": 1.8005000133333333
+    },
+    {
+     "t": "De géant du foot anglais à avant-dernier de Premier League, la lente descente aux enfers de Manchester United",
+     "u": "https://www.franceinfo.fr/sports/foot/premier-league/de-geant-du-foot-anglais-a-avant-dernier-de-premier-league-la-lente-descente-aux-enfers-de-manchester-united_8314920.html#xtor=RSS-3-[lestitres]",
+     "s": "franceinfo",
+     "c": "FR",
+     "r": false,
+     "a": 4.2999444577777775
+    }
+   ],
+   "query": "geant foot anglai dernier premier"
+  },
+  {
+   "name": "Une élue d'opposition PS de Clichy-la-Garenne hospitalisée après une agression",
+   "category": "General",
+   "tier": 0,
+   "score": 6.0,
+   "story": true,
+   "countries": [
+    "FR"
+   ],
+   "summary": "FR · Top news #4 (FR) · 3 news sites · since 6h",
+   "context": "",
+   "url": "https://www.franceinfo.fr/politique/ps/une-elue-d-opposition-ps-de-clichy-la-garenne-hospitalisee-apres-une-agression_8315904.html#xtor=RSS-3-[lestitres]",
+   "first_pub_h": 6.35,
+   "last_pub_h": 1.05,
+   "recent1": 0,
+   "just_in": false,
+   "hours_seen": 1,
+   "days_seen": 1,
+   "watch": null,
+   "related": [],
+   "video": {
+    "phase": "peak",
+    "window": "about 3-6h left",
+    "travel": null,
+    "sensitive": false,
+    "yt": null,
+    "social": {},
+    "score": 7.2
+   },
+   "id": "2e17b1d51fde",
+   "news": [
+    {
+     "t": "Une élue d'opposition PS de Clichy-la-Garenne hospitalisée après une agression",
+     "u": "https://www.franceinfo.fr/politique/ps/une-elue-d-opposition-ps-de-clichy-la-garenne-hospitalisee-apres-une-agression_8315904.html#xtor=RSS-3-[lestitres]",
+     "s": "franceinfo",
+     "c": "FR",
+     "r": true,
+     "a": 1.0518889022222222
+    },
+    {
+     "t": "Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée après une agression devant son domicile",
+     "u": "https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html",
+     "s": "Le Monde",
+     "c": "FR",
+     "r": false,
+     "a": 6.353833346666667
+    },
+    {
+     "t": "\"Une violence inouïe\": Julie Martinez, élue d'opposition PS de Clichy-la-Garenne, hospitalisée après une agression devant son domicile",
+     "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQY0NQQVREdERyRjMzeTdORGZic3ZFTVM5U0dIS2dTdDR6d2hFVU9pdUdDZ05EYl9DRWU3LWlRTTN2eVB4ejFJZWE4eTdsWXhUbVZITFc5Tk1kM0JoSUthZnV6dkMxenlnQnF0Z1hwZnJ0Z1dDQjhVMXYwczlKZzJvTS1XNWxwZWtlX0Q4MWsyeVFaT1VVTXM1REJKRGxuRGVXZHVSVTFBbDVsQWpJellZa3hHeFJlWmJNN0c2enpINXJCVEl4NkVTS2JDYXpOYVMyaTRybFZ3S2dqNlc5QXdXNFp3T2NZdXotQTVYNmVHSmNwQ1k0T0tDcXVucUx5TFB3aFVjRHppdVI0LWZoVW92SDVxemdjUQ?oc=5",
+     "s": "BFM",
+     "c": "FR",
+     "r": false,
+     "a": 3.35216668
+    }
+   ],
+   "query": "elue opposition clichy garenne hospitalisee"
+  }
+ ],
+ "headlines_by_country": {
+  "US": [
+   {
+    "t": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVRDWlJFOXRxR3lFT2JPNXRTeDkwMHJfWFJKS3YwQnY1SVFDeFFKZkllUXllbmVDeUF0LWNHRUNoalZJOTdfN0Z4OXdNNHdMZS1lTTNSZ1NPRXlyeUJTemNjWEhqQWlMMEdacjBUNHFtME1IRndGUVRYYVFxRFR6cHNvcUdKOWRXRnAxRUFlZTc2d1pZbElVeE1zSFRzM0Ut?oc=5",
+    "s": "The New York Times",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 1,
+    "cov": 5,
+    "trend": "Michael Caine",
+    "b": false,
+    "a": 4.048000013333333
+   },
+   {
+    "t": "President Trump renames San Bernardino National Forest after John Wayne",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVZES3VwRlUyeTk5dG80cUFyVGdJMWtBdkVfVHZSUVpzTzNsWEhuWWVjZk1PZ2RFbkcxYWxZaWpjd2ZBYUt5cFFWR0RKUTBnYlg2SlEzWUI3bWdoYzRnTWpZeTRVRmRMLXJEaUNORFJlbmV2TUF2czVCUWpfQVlBdGM5eFVxUFRFY182TEFkTDJVUWtmME1pVXJLSWxWNzB5Y1NEczRVbUJma1NkM3QyLS1LMnJsS09BZHZaanZVLVk?oc=5",
+    "s": "Los Angeles Times",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 2,
+    "cov": 5,
+    "trend": "John Bolton",
+    "b": false,
+    "a": 6.250500013333333
+   },
+   {
+    "t": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5",
+    "s": "CBS News",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 3,
+    "cov": 5,
+    "trend": "F-16",
+    "b": false,
+    "a": 1.67466668
+   },
+   {
+    "t": "New York City chef dies after being beaten by teens in subway station",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWZSaUJQZW9YTDdLVk1seEJYUjVLNzg3YmxUamI0eVdibHNjWjBualc3WmZBUFpPWVVfLWFQcER0NUlsYjdFYVJncXVTMTdxZUNycGFEb0ZtNnNJZ2NiREJuN0lrbzkxRV9BS082MENtaFlYTGExSjZ6QmhjcVhNdVd4ekVQdkxuV0RTLWoxZzdSYWlob1ZhTw?oc=5",
+    "s": "The Guardian",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 4,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 11.517166679999999
+   },
+   {
+    "t": "Supreme Court clears way for first U.S. military execution in 65 years",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
+    "s": "Axios",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 5,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 8.70966668
+   },
+   {
+    "t": "John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFBYdjJHc3o4VHV5cTc5cjlITlBIZ2pQanAxV1J2Z2F2QUR0Z0RfYl9XWnlYVFcyS1E5ZllRNXpPU2tsd0tkdUxYUFlQU01xV1ZvN2VORGc5djdTelRQVWprLW9wRU8wWlBvSHZMelV2ajRTeF8zNEtGSXVONl8tMG9sX1pnSTZiVTMwWW02NU1NZHVZYlFRRXRwOG4ySTB5X0JTTUFmX1NqME5tb1FVaDZZLUd0YnBCbUVlUVNDNWNlVXplMUJOUQ?oc=5",
+    "s": "NPR",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 6,
+    "cov": 5,
+    "trend": "John Bolton",
+    "b": false,
+    "a": 11.080222235555555
+   },
+   {
+    "t": "Man shot by ICE agent in San Antonio identified",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWE2QV94aDdVMGhXYWpGQ1g2cDZQZWpVOGJxakF2ak9VOTFabElUaTBKbzAxcHFUbXAxT3JZT290eWwtd2p6ZWZoRVJXOWppTDRNRkZuMjNDZ3ZOR0hPWmJBVVoyQ0lhS1pMYWtaZ0Y5OGgyQnNweGdzTmRzRTZKTTJEZlR5T05hNWo1ajV6UFU5TXpzSndqQ3NTclpQZGs?oc=5",
+    "s": "Texas Public Radio | TPR",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 7,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 7.668000013333334
+   },
+   {
+    "t": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5",
+    "s": "AP News",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 8,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 7.400500013333334
+   }
+  ],
+  "DE": [
+   {
+    "t": "Regierungskoalition: Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEJKeUlaQlJ1TGNNYjV4bzQ4NDBIQVhmNVBwdXFKY3lmTk5LZ0lhOU5Eb1pNZkdSMmJaUGZyXzQtcEpBZHVTSDRTZWZ2ak9lanE4QjN4Z09xWW9VMHZvRGFKRHRQSV9pZ20xR0hHb0hhWGxHM0s5eXdsVmVaU1RfR0p6a0h4WWVEQVFsM3djQ2tFbnNvS2hzQ3ZQeVE3MTJxa210VUZ2TDFfYmRjVjBkT0JZaVc?oc=5",
+    "s": "DIE ZEIT",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 1,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 7.071611124444445
+   },
+   {
+    "t": "„Kreml beruft sich auf gefälschtes Protokoll“ Wie Russland mit einem wohl erfundenen Macron-Burnham-Gespräch Europa spalten will",
+    "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPSnJyaGRMT0l2XzJ3YWZxSnBNVlE2cThGOWhuUTlEdmNOZTFYMzFxYm5rdEU0R0gzdFgzRWRvdjB6d3I1Z0RwdjBSZFZnTWZfVWVqbllQelRqdk9JdmptaFBQRFdRQUN1TzZoOGRVOW5kN3lmSHlaVS15eEd2YjZjaVJIdW1NNUVMY1JOZFo3TVlxWVd1a0Q3YTV0eW9SU2plZm9LMkU0emRNeDRTakwtUFIzV2hzWnY0aDlkV09PTHphdUFMLVdjZnVtREtCQlNfaE00aXZrY0tSeU9xb190OVFVVWpRXzVKVmRaeXFvWHh4anV1Nkt2UTdOdHJfbUFsMklPT1dqYlJTQ1dxcVdBRllJQ3hoZ1E?oc=5",
+    "s": "Tagesspiegel",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 2,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 19.467166680000002
+   },
+   {
+    "t": "Nuklear-Experte über Vorfall in Russland: \"Kein Tschernobyl 2.0\"",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1N3cmdPVnBoOE5pX25Yb0JHdjBZc0Z3amxLalZtSFhCalh0dTUxUWczUmlBeFNLcDdjaEhnNkhIZl9ONk5WLTBVTFdISF9nTFJ0RzZ4UnNtREtWaW5MeWZlWVlKa2kyd1RKNTdJR1MxRS1BRi0tRlZzMHk5RTJ2MU9BLWJBalZJbjlZdFMwWEZQUEZScXFKVEdDckJDa1B1T0ZFRTdpMGVoUWVBNlZzaHVvV2hxYVgx?oc=5",
+    "s": "BR",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 3,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 13.165222235555555
+   },
+   {
+    "t": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcjRqakhqelo3RDV1dUhrdXBsMmo0M1VkM2ZQNGU5eGMwMEhMRjJmbm1YdERCd2pyTjFvVTR1d0N0NjdwbkJqWXFvRnlxUmQ1a2FWcm9tUEdhZmpPdFNkWXdzeFVkaFpWSlFpQ3d3Z0JaTi04cEhhRjFMWTRuS2dZamg2VTEtUmszTWM1TmZ4bl9oUDVI?oc=5",
+    "s": "tagesschau.de",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 4,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 12.950500013333333
+   },
+   {
+    "t": "Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als \"gefährlichste Zeit\"",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkRsdEl5NVE2NHpURjI4X29UaUpXM0JJTXh6NjNuNlVvOFpjT0Itcy1DV1hfdkktOUxpSmpmS1o5cFhUMGJaWjhpcmlMellxU1FLdTd0Y1R6RjA4QW50SGIzeTNCQkpWc2pYVWpEY2RNVHRkMk12QmNhUXlxRW52OG1wM3BGQkE0MlAtelVpaDNWblZVb3d0UHlyWWVIU0ZiYnZaa1FiTkxSSEE0aTBwYzhJSQ?oc=5",
+    "s": "Deutschlandfunk",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 5,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 11.73716668
+   },
+   {
+    "t": "Brandmauer-Debatte: Zwei CDU-Abgeordnete in Sachsen-Anhalt wollen auch AfD-Anträgen zustimmen",
+    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQzlPSDJvTjJZNVJKNU9Yc2dKOFpqWVdDb0xsSkllV1ZpbDBxYlVqdk9vVWZ3OHAzY1hsRzRGVGdyRjFYMTlPblV5N1AwdWlRRVc2RExaR2F4cnpGOHNMWW5QbGxqRzV5QmJYYU1PMFJEcmttUnNHby1IWlpzbEZBUUNyVDBRRmN6bDlvWmxtZkhmNnFiekF2aGRNa19zS3JtaDhLQWFuTTZWMndJMXItTk9lbjRrb0ptaDMyaWdTbks3YkV5Q192blNrS0RKSGJHX2ZPZXFUSGJmdVQ0emhSVkh2ajAzeENMNjQ0RTFQRy1qclUtclpsdUZ4clFqblU?oc=5",
+    "s": "WELT",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 6,
+    "cov": 1,
+    "trend": null,
+    "b": false,
+    "a": 18.811611124444447
+   },
+   {
+    "t": "Grünen-Parteitag kippt Satzungsreform trotz Mitgliedervotum",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0NEdDY5ckM0d1hDNm1YOUxkYkd3eGRJT2UzRDdwVU4zamRYNnNnZTRzOU8zREFVUXJUdGpGM0FlVHRJVFV0OG52ck5Xd0d0VEVtbEZILUVNWUVsQUZHLVZXbkp1aEQ0NGx3MFRQYmh0WHFEQlVGUlNCRWV3Y1FFcWcwR0NmeHFuR3NiclRCbFV2T0NQdE1vU1lYYTc3T3E1bzFyMDFBUzhlYkV6a2ctZXEtWlZ5STFFWWU3Z0EtVlY?oc=5",
+    "s": "FAZ",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 7,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 1.5335555688888889
+   },
+   {
+    "t": "„Kein Team mit der AfD“ – Millionen-Spender verlassen Wagenknecht-Partei",
+    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV3hIc054bHF0Q0tRMW5CbHBHQzNaaFhtSDA1WnpsY0tSQ2VaWklFU2ZnbmhnV09idXg0dmtZYm1Sa1pwSm53dDdSZzc2Mnl1Y25URWdLTzBOUThNdjVaWThsQUdRdkZtcVl5OEg5UnA2SWtlbzFKV1ZTR1ctbmNEMVhZcWZ3dXAtX2RMZFp0VmdfYzVyem5FS1ZIZjZKMjM4OE80cGNqNTdtaThjX2RBQnVuZXl2eUJWTUNqWE1maGo2WFRveURtWHNRZWpZZTdVT0Q1Mjg5aDVVR2pTQ3JkMzdWdWF3WWdZRi1LeFg3T3M?oc=5",
+    "s": "WELT",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 8,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 4.409944457777778
+   }
+  ],
+  "GB": [
+   {
+    "t": "The pilot was rescued by a drone boat, US media report.",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
+    "s": "BBC",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 1,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 1.1230000133333333
+   },
+   {
+    "t": "'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sYzlnbjhkSU83eGR4VklYbTRVRWtRV0xleFBval8ySlJvRTQwangxUFVLc2I0UGpDd2hBb1J0N3VQYy1HUE1jMlBoZUx6MWdFSWJ5TldwaTM3anM?oc=5",
+    "s": "BBC",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 2,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 4.499111124444444
+   },
+   {
+    "t": "Trump picks Mike Waltz as next White House press secretary",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmNkdXkySjR1eXctbUhSUDZpZGYxNlY1V1NndmJZVWVHZTgwLXU2eVpDSUdUMTJkT2U2ZFlsUEdkaWNYRENCTWxTb2pnd3E0V1lyTWd1NUxES0JuY1A0RzVEd1hlRkpxZFlnN2xrMWdGWVFGaW9yZU1sYnJfYmtpYW96Z2RuSDViZEREbEZkTGV3bHNjdnBNYWZNZWxKbF9FcVRwV3o5QTMyZw?oc=5",
+    "s": "The Guardian",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 3,
+    "cov": 5,
+    "trend": "Michael Caine",
+    "b": false,
+    "a": 4.900500013333334
+   },
+   {
+    "t": "Hull mayor and Olympic hero Luke Campbell quits Reform over political ‘obstacles’",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZU9xU01FUlFjLVVFc1Z4VDhLYzZRUmFkZk5vTDVvcW02Y0FGS0Z1OGlHdFVmR2xzaGNxdjNsaFRGUUNuQVU5eWozSmdnNllsM05VcDh3TVdfWFVCbTl3aTNxOTFyUXhRQWFqajJnang2M3hWNVdvdmx2WW40SVNTUVNxR0lNZTdnR0ZsYmZseE9YZERRaE5qRWVJVVFZbDMxSVJGMmt4b3hiV3RVZlFV?oc=5",
+    "s": "The Independent",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 4,
+    "cov": 5,
+    "trend": "Luke Campbell",
+    "b": false,
+    "a": 11.200500013333333
+   },
+   {
+    "t": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+    "s": "Reuters",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 5,
+    "cov": 5,
+    "trend": "Nidal Hasan",
+    "b": false,
+    "a": 2.7802222355555553
+   },
+   {
+    "t": "Yousaf says government finding no reports on NHS Grampian meeting is 'unacceptable'",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LYkw3RUxpczgxNm0tMlJNMGZha25xdmk2U2VoaVZLenZlakptbmxmeS1QX2ZHeWhEUkxjc1hfUDljbk5RR2ptQVNlSEczcU9zMVVXYW1rQ0dGZU0?oc=5",
+    "s": "BBC",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 6,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 11.361055568888888
+   },
+   {
+    "t": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzlDU0h0SGVxRTZoVXhpVmY4djN0UVM5anNuTmNSeWNxSHhpR3prdnE2RTJyTXlJWFNOb2VncXRoMnNoei1BTVJoWTJTVzBPQk9aZEIwbFh2a3ZZU3VISlo1Z3ZjYWhRTmVWRGN3cFFxSDQ1d1lCMlc3R3dSMjFjUTNIcVhJUDVFOFBNZFlSTWhRejZiR1NjZmptNFEzWUs4dnZzWEtkbDViUGZpdGc?oc=5",
+    "s": "The Guardian",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 7,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 14.833833346666665
+   },
+   {
+    "t": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HSElRUm41YWQ3UTZZTm1STjF4Y2FkSEZ2bnNvajAxay1QVi1nM19kMk1hYVdCcmZJTTNRYjVGOF9IdEJlUjlFUExPTHFEU0t4amswWVFDcWtwLUU?oc=5",
+    "s": "BBC",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 8,
+    "cov": 5,
+    "trend": "Dexter",
+    "b": false,
+    "a": 18.255222235555557
+   }
+  ],
+  "FR": [
+   {
+    "t": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\"",
+    "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSnVPXzQ5UVhmNXkxNElNeVFVYTJtYzhKV2JETEMtWGFtMVVWakF1azFGWUFEZzJTc1lFSTVYUWFodk5RcWI3bFR3OWxDQUpsa0k4UHpNU0Jjc2NtTFlhd0FCOFNxRGRBb3UyQnRrR1BKOFdOMk9PcjA4c3JqY094XzNCWVZwdUlYamd2alZieFhNMFNORWlIRUJMTGZJM1VxWFpnX2tZYkF1ZEhvTVE0Sl9XRDZ5VE54UFdaby1FR2lFajVtRzU2ZURBOVNhQ1hMQzdhYzQyeEYxVWduR05NS3VuRWRTQkxRUndGY1QyOTVRQzBkX0ZaRkItNm9vNF9SWm93eE5LV2FRd2lSQS0ySlRoX0NpZw?oc=5",
+    "s": "franceinfo",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 1,
+    "cov": 5,
+    "trend": "Vannes",
+    "b": false,
+    "a": 2.481888902222222
+   },
+   {
+    "t": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObjVBbV9oTjNZaG8tZlBiSGFkQzdsem1CN3JybWRQWjFBd2FmUTdRX2ROTThvU0NWQy1jSHpsNlloVnlfZEVWSW44NGo3Nk1idXJuZHEyTEE4SHZxVk04TDVSb3IyTm10T0hnekZ1bGVhSXNpSXI5ck8xeGNSNUNtRXBXOUtvQnRPYVZfcnRPVDdfOHB2ZlJKbTloZjlyaVpYWWx2dU52UVNGR0wtOWQxYTRzRjEzRVY1czdZdWpSRkVMT0FUZmtzU1hBeWlCQTlIem1ZQ3NMb1k2Qk1VRTRHbmNyNVV5bzg2SHZrMEpmeFJCTU9KbW9nTEtlMkk?oc=5",
+    "s": "Le Monde.fr",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 2,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 4.791611124444445
+   },
+   {
+    "t": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbTJDUnZKOEhWZjVxaWlUT2xfUUhzWDMwcGFmSDAwemt0enBJWTJSYllBWUxIbnFYVHhXc0JWZDdsc3ZvNVM3MERyQVFHR2hObks3RWhmZVdTQnBTZVZFRmJ6Z2RmMkZkejUtWUZzLVFCcjh5RWx6RXU2d0dQd0FnNngwbmJvOUxLQ2QxaW54UmJ5Rk4ySVhLWnR5dU5HR3NWZ2gwdUZfSFVqc2s2SllUa0J6d2wzU2E1WkpGWDRXMlNRRVFGUDVZQUVMS3g5LWVXVkNqUjIxcHlTeXY0bHc?oc=5",
+    "s": "Le Monde.fr",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 3,
+    "cov": 5,
+    "trend": "Michael Caine",
+    "b": false,
+    "a": 4.99466668
+   },
+   {
+    "t": "Quatre jours après sa condamnation en appel, Sarkozy réagit pour la première fois",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcDdLeGZwTUJRWUprV05SYkllcmg3YkJ1MzYxcDZsTUlmOUlqM05GOThuWHdMT2dOZUMyVEtGb3dzSThzVDBQUFNQU3MzNzZzVWFwclFaX0tNeGo5cllUenFIbDB0V1h5X0VuLUdrTWU3ZEdPZlBPQXJSRTZpRjlLaUh6aFoxUnVuWUx1SU5CNzAwUlpaSXdXSnhTS3pBNzJVejBGYjNrQXB6V29ZQ3BqTU9mU1hReWVOU0FxR2F5cFk3Z0s2U29ZeW8zTmZRMGk1S0w3Mm1BQQ?oc=5",
+    "s": "Le HuffPost",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 4,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 18.025500013333332
+   },
+   {
+    "t": "Vive tension entre l’Elysée et le Kremlin, de nouvelles sanctions annoncées",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcDdqeVUxUGxTNFRhOE55ZGRCSVpLOE9ReHhQQ2lrc1F1TWo3TnZ2WnN5cUVWSWtlbjJ5N21SWnV1ejRZcUpxLWh4eG5oTnlPSjdQTzFMNm9KMlJnTzVTUnc3TDJnTUNBMDBaMmZIYUFIYjVUYXYzV2RlYWpLS1lhYjcxRGN2eTZ1TlBoQmZ0TjdDZUxOSFYzUTJLbms5VGVVbFJnM2w2UFZ4eW83T0VTU1I3d0tfUl9pQjh0QjlWeG9BRkNBQnhKVFpUMFkyajVVMm9OMFFWNHVyUXdVY2kw?oc=5",
+    "s": "20 Minutes",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 5,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 14.783833346666666
+   },
+   {
+    "t": "\"Une violence inouïe\": Julie Martinez, élue d'opposition PS de Clichy-la-Garenne, hospitalisée après une agression devant son domicile",
+    "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQY0NQQVREdERyRjMzeTdORGZic3ZFTVM5U0dIS2dTdDR6d2hFVU9pdUdDZ05EYl9DRWU3LWlRTTN2eVB4ejFJZWE4eTdsWXhUbVZITFc5Tk1kM0JoSUthZnV6dkMxenlnQnF0Z1hwZnJ0Z1dDQjhVMXYwczlKZzJvTS1XNWxwZWtlX0Q4MWsyeVFaT1VVTXM1REJKRGxuRGVXZHVSVTFBbDVsQWpJellZa3hHeFJlWmJNN0c2enpINXJCVEl4NkVTS2JDYXpOYVMyaTRybFZ3S2dqNlc5QXdXNFp3T2NZdXotQTVYNmVHSmNwQ1k0T0tDcXVucUx5TFB3aFVjRHppdVI0LWZoVW92SDVxemdjUQ?oc=5",
+    "s": "BFM",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 6,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 3.35216668
+   },
+   {
+    "t": "Affaire Marion Wagon : révélations sur les multiples pistes suivies par le pôle cold-case",
+    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTWNSVkRpbDRUZEZOZ3BzSzliZ0RaeTZpdUs1OGtkVGdTdlhjR0JSMlU4Wkl6UUN5RHFlQ2pUdTUxUUMtTWVmSFFpNXFTN3VVaDYwQmt3SEl2cGRVR3U5UzJGcFBnMUdqdlFMVkJuQkFPTGlWNXpET0J3QnN0LXoyWGZWRGhIN3pBRElBdnF1dE5JMTFDeE5wMGhyTGo3dm9seFFzQ1NVVXAza2FQaEJjUGlMcjhsZHgwRDRIV2dlUHpib0lYdTFQQlVwbWVBb05RZlo4SkhXcFVMcnNVbTlBbFdvRzNLQzlCbzVNelNhU2V4TTFVV0FwcjR2SFc?oc=5",
+    "s": "Le Parisien",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 7,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 15.890222235555555
+   },
+   {
+    "t": "Écologie radicale, Palestine : qui est Andreas Malm, l’intellectuel suédois expulsé de France",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHlOX3VlU1VEbUlvWVJfYTd0LUM4R2N3V3FCal9qZ2plMEkwWHJCanVDZmY4RjBhUjZwZXpCUlRDbWZ6NlFRLWwwX0ZGR3JKZlAyNWozMjVCQ09LOGZ5VU9mNGtOczlad0ctenRWWTZzRnk3QV8wQWtKZnBXVWdvVVhORzZZanpSQ0VVbk5sNEVqcDRXU1BpUHVwT19maDdnZzluNWNqcENud2RUQWZrdTl3?oc=5",
+    "s": "Reporterre, le média de l'écologie",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 8,
+    "cov": 5,
+    "trend": "Andreas Malm",
+    "b": false,
+    "a": 14.933833346666665
+   }
+  ],
+  "IT": [
+   {
+    "t": "Garlasco, indagato il colonnello del Ris dei Carabinieri Marino",
+    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVGUzRE14eUREMk5WRVBKbmdsLVFBT3pVZEV5Vlg3MU9YeHRPMU9nQ18wWktmOU9xZ29xeFVIYzVKYVVsczAwazJUUnFrUXhoUHM5VGZWamRuYkpRUnkyVzZRR2JtWjh0UFBselFJdVUtaXBLY1l3N2toeFVCejNMTTBUel9pa3Jnd1ZTcGliLTBJMVg3bE92Z1Z6bG5DbEE2dFc0Q0lfUUJaY2N4NGZCODBIck1MdjZCRXR4N0JXclVrWXQzckV1WXdnNXc4Y1RGZ002YXJ4XzFpWWRhXzByT05YWlRRc1lwTXR3QVdB0gHzAUFVX3lxTFBZczRoTWdiZmZmWXlIY0VHYXNhdEZsRldZeFE4Y21jdG1FU1FfQjl1aEZUS21EYnNHNkxfLXhaUkVVT3NWR3JwTHBrQUVyM1ZWWjFzX19jdUZpMnByZ2ZJUzlkZVdzYTJZbzhycVlUUGpDV2pabE41bHlYczFndzVuZXRPWXdsbXI1NVpNNm1jeEJLS19OTVg5Z0Nod3JLWW5aXzhBbXdjUDN0SG9JeE8xRWNXc2NfeUpQSmMzZERPNUpaZEJUalNjbDlBVURWcEdpN1hrdTB2RGItbko1eF9KVHhNeU1IaW1NN2owSXdEbWo5dw?oc=5",
+    "s": "ANSA",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 1,
+    "cov": 5,
+    "trend": "Marino",
+    "b": false,
+    "a": 13.000500013333333
+   },
+   {
+    "t": "Iran, F-16 americano cade a Hormuz. Pilota in salvo",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53N0lzMFBPclFoS3NVVm5mdUVwREFTTTlERDc2VTN5dEpRcnFXTl9NZG9uNFcteHpZN3FFMjJmTFo3dFNtUlZ5SzZBR0dBZUlDN2RIRDVnMUE5TnVmSlVkZXVtYlNfeE1xanBKMllyYm9DcF9qOWo0MzJjeFU?oc=5",
+    "s": "Sky TG24",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 2,
+    "cov": 5,
+    "trend": "F-16",
+    "b": false,
+    "a": 3.626611124444444
+   },
+   {
+    "t": "Cos’è Sarov, la città dell’incidente nucleare in cui è nata la bomba atomica sovietica",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnhrTktPRmtLTXZOWExqcTdEdExZS3BURmNOMWxoRWxNRWVWczlmODNoaGxoWjdVNUN0TEo1cUVSTHJ3SkYzWkhwd0c2UHFGN0hNQmNHYVRlZjZ1aEM0dzBxY09ibzJKdi1Fd0Nwc3ktVEV6YTVmSFNlRGhIZGk1aGcyNDhvVTB6TjkwcUI2U0ZwN0k4Y0FDLWVxalg5YTdPNUVsQndyQnVXdE4tWGVPTXN5TDRQb1ZX?oc=5",
+    "s": "Il Sole 24 ORE",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 3,
+    "cov": 5,
+    "trend": "Sarov",
+    "b": false,
+    "a": 23.093555568888892
+   },
+   {
+    "t": "Giovani sempre più soli, oltre il 35% soffre di ansia e depressione: «Ricchi di potenzialità e poveri di opportunità",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObWFlODMwVkQ5eDlXaFcxWDYxUHdoajJLM2NteUl6UTd2RGdsZ0EtcEp2ZFFOck1mUmJZMmZjMnJPTWpSUzJBcFB3T2xNQVhHVUlNTlZPMXpBVHBKTTVuZU5sX3RsdW1XRXJKbkZwT29ibWg0ckw1cmhNZFlMUnliaUhmUkx2WHZCZjFzRG9xamRJclNkMG1uaUdkUmo5Y1pCOFc3ZlEtRk0zaUdaT2c?oc=5",
+    "s": "Open",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 4,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 19.986888902222223
+   },
+   {
+    "t": "Israele, Eisenkot al bivio: accordo con gli ultraortodossi o governo di minoranza - Il parroco della chiesa bruciata dai coloni: “Da Israele non vogliamo neanche un centesimo”",
+    "u": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZFl5NTZESlctYl9UcGE2U0E0aTJHNThJdmt0SDZNWG44Z2ZvRjV1azYtaXl1eHVLc0d0N0JoTjJnSVc4S01UZFhCU25iTHgyYTR0QjQ5N21CSkgzeWlOQnpjdjE5Tk5oQTFIV2JQcTktQWVWNzhDUjF1RkxudWdUV2w1NEdqRFpTS2F2LWRvd2gwYThUNkVMWFI2VHlCT05Hb1pjV0VQWE1wTXd5Z0N6dDFWcWYtSXlkd3V1NldGeUJSWHZqWkZUVjhaNjNNRXY2MURmMnZ5XzBlUnNHMS0wSTdoZzl1djdWellZNVBES0ZEYU1QaTVGS2NQX2tXWXFjZjB3bXpHLWdpY29IQ3ZDUmtCQTNrYklqdFdXT0ZPV21Vd9IBpwJBVV95cUxPaldST0NWLTlHRmRwb0tmRjRSZUt2ZHFobnh6MDBZSUdBMDRINVFMdVJmcnhrYTNNTDUyaUM4R1M1OXV6UFZLVkxlZFV4M1FZQkQzak1IRll0M0diT0NqcjZ6SWFNT0dfcnNxXzBrbnUxWHFuNkpPWVpRTzhEeXg2Nkotam1sTTNNYWRzcDJrTFQ0MWpNZUdEa2VhZzRSR2l5eWQ5em5SNkxGM2tLbDh6Y2puZFNJLV9KdnA0MFR0cGtwYTkwVWowQzVNdzZUaHVVVTZnaWZDYUp6TmZZQjdRc0tYNW9McWpTcXpJTjVJZHVBY2VhVVlsQ2ZfWGxhTHJQdGdfQkxQU0pIQzBwOVF5S044R3F5QzZiN2NWMTMzR2NPQ1VBam1Z?oc=5",
+    "s": "RaiNews",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 5,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 11.500500013333333
+   },
+   {
+    "t": "“Nordio mi ha offeso: mio figlio, a 24 anni, in carcere me l’ha ucciso lo Stato”",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbnlmU2t2VlVpSmtuaWItZHlwdk12RW5vb1lrNXB6emRlQUljX042dUJleTZxOWV5eG9IWlFiSnNtRWRXLVViZVUtQUFfX2dsTVFiTEJTOV9Rb0RYY2g2aDBSSlJPSF91UHo0V3BtYW4zclFjckNrelNSRmRXdXVkc0Q0R0g4X1BkaHM4X3duNmRPRVNmMW9ISERpMkJvaUZUQzVLc3RsdXlkVjBhd21lZ3pTSW5pOEJIdHUzSzFPU0RyZ29hbXlzTWZYOTI2VER4UEE?oc=5",
+    "s": "la Repubblica",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 6,
+    "cov": 5,
+    "trend": "Carcere",
+    "b": false,
+    "a": 25.800500013333334
+   },
+   {
+    "t": "Dopo il venerdì nero degli scioperi, oggi in piazza la sanità: “Tutelare il servizio pubblico”",
+    "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOem5MMWVVczhzUzdCdHVUVk45TGQ5Y3ZZUG03ZThZdXBXcEZMbjQ2SXFKeVIzdnhIdTRQZWRGeWhfOFU5am1qWktmSlFVQnJpcGc1YWNiZnBmSzFzc2hsOG9DUnl5V2prOGcyOVlEVldpWndTenc4RHZJWlpVR0V5RmxRQzVITkR4akI4TGtsc1g1YnZuYlZ3aFRxM2tWYk1KRTdJS0JYTUV6UU0tVjUxYjVNQVhWdUR0OE9oSzl4bnFLVFBoUzg3U3BDTlMyOUtLeEY5THNuVlltakdyS2dpY3BwSVpCa2NzUEw5S3FfYWlxTlBTRE9HX0U5QUc3TnpuMmfSAYcCQVVfeXFMTWVzdWFyN1hBQmp4Y1BWZ0hFOTRZSVBmLWdJMkF0SUFBdEdKRjdMOE5SUGVudGhrZGRyVUxrUllmMkNmaGVvQUZXZDF2TnhtcHd6bHF5Q0s3bUt2bXhGNF9BT2kybzlNUmtpQkF0WVhCRTh1bmRKYjRZbVlMR28yYjNPY2xmQldzbnJmSU1QLWxUOXdrZmFSNEw5bFFqRVp3SkNKRGgxVnZqa2htakdMb0VjeDNWX1E4eFg5RXg3QUNqdDZFNlN0WG03SzBhY0pVa255NUJIZlZ4QmZncTVTTm0tU3pzdFZKLVY0MXg0UjBWVzdhUzJsTF9YbE5WekktWVE0Y3dKUmM?oc=5",
+    "s": "RaiNews",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 7,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 4.567166680000001
+   },
+   {
+    "t": "Cadavere di un imprenditore trovato nell'androne di un palazzo dopo un volo dal quinto piano, due ipotesi sulla tragedia",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjQ1dXA1TmREMlIwajJLOXdmVE14c2pESXpVUG55UUNsR0dDWEZCb2tEVnROamtmbVZpQ3FHSWVaT09KN0lmdEVVbjlCeFk2SkZabUoxY3YyZWNoVVlFLTVncUZyRmhIb3ZpaU10N2xqbDJTdFlLVFlvQkRlcnJ2WtIBgAFBVV95cUxNblp5Sm5XWXhWa25GaEhMMHJUS2E3c2JPZU95VlRwbnVfM3hSaHoxUW45SG1FbDdJRG83TDVmdWt4MkJQVmhuMGo2NEFpUXBCWjBRaUhWZ3FDSkdOUzU5WEw1TjBwSG1FTjJma2VSbmxIRFhhSFdwV2ZseXFlVlAxYQ?oc=5",
+    "s": "Today",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 8,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 3.744388902222222
+   }
+  ],
+  "ES": [
+   {
+    "t": "La gestora del PSOE queda constituida con Francina Armengol y Rebeca Torró al frente",
+    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMm56QjZCRm5yQWZtUHE4VWRYX29pbXNDcEFrcUJoMW5tdThnQzdxTGdpanFULTFnZWdWc3F3X3hpZHFzakNJZnMtb3JfVUprcEU1c3pQQXdIYkZMM2ZWOXFVR0F1aHdqUFRkM05Za0dDMjdtSk43WWhoaUxQMDBzV2hGVDRpTnNQUFgtVkMwb0haR3ZTQ3hYYS13c09WWFNWa3pyYWxxQmJpTDRWLWJfTG44QjBKRnBlMWxTejBSLWdXOFQyS0htNkhGZlhOTUtIcFAyNGVOTnpranRMazBobmtKMkM?oc=5",
+    "s": "El Economista",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 1,
+    "cov": 5,
+    "trend": "Francina Armengol",
+    "b": false,
+    "a": 21.19383334666667
+   },
+   {
+    "t": "El acuerdo imposible del PSOE obliga a posponer el debate sucesorio del sanchismo",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeC0tZlctY0hCanZNZW5fV1NQZXVxNDdGUjVoelNRVUlNY1lROTB1b0FZTWx0dU9DazE3TllLMUl2cFdrQzdGdzVJS2o0MVVqSk5Ka1ZGUndKamR0MW1WR2x6QzJtRmZpdkp5SUZRU09vUlN5ZHRWNzZxVVYtc0tSV0tNXzFGTXpSM3B0OEZlTk42anhyNUhNVTAtbi1vRzVjV3lSLVExcmtDWUp4QXFxZzQyRFlQNkxDQnM4WHlUSm9CMmQzNjFxX1BOVUhWdw?oc=5",
+    "s": "La Razón",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 2,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 7.07466668
+   },
+   {
+    "t": "José María Olmo, periodista de investigación, sobre las cloacas del PSOE: \"Todo converge en una única persona: Pedro Sánchez\"",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGtMaTRVNHlKblZQMEVqLXdoOWNXLWgzR1FPUVl2dG1tVXFUam1PUkVtLWNNZmtmZUgzNjdKVzZKT3lZRl9iUWdhOEN3S1U2dHlQaUhNcDRfQlpMZFdFZWZwSTV6dE83cFBhVUFEV3NvUFdSTlc4SFg1ZnZDYjNNY2QzX2xCNjl4Rk5Kb2w0ZFZLNURJVWZZVGxQeXgwb01Dd1E?oc=5",
+    "s": "El Confidencial",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 3,
+    "cov": 5,
+    "trend": "Pedro Sánchez",
+    "b": false,
+    "a": 5.800500013333334
+   },
+   {
+    "t": "Los últimos escaños en lucha por el voto CERA: un recuento muy ajustado que se disputa dentro de cada bloque",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHhyUVRLbnBkZHVpcS1MU3dlQVNPLUFzUVlsT29CVV84N3gwZlZjMFhNbDd1cE1LV2c4anhGTURpZ1FQSm10OFlUTTI1dHRYcG1EZU5EU0dfaUxrbHNTU2J2U3lnRUNoVnJ3WVZrYVltRFg0U0VSVVNDWXFRTFg0TDBlZ1FibU1ETFV3ZDRZVGRXMzF6ejdZWEQyWmk4U2dvTHBjdUs5Vm5VcFl3bExqQmRNZndDM0RTbTYxMnF4c2dwUHVIcTgxcEN6MGlrSlNkcDlKS1FRRmppNG1nMjJFTXhOdzFQRG9xWldnVlNHWThhVVVJM1Q3UElsMNIB-wFBVV95cUxOeHRzdU1FV3hSZXFtRHU1dzNLb1E2VklhQ1hFTTZSVHIwNGdMNFNOMklDOS12R1VqNzlZVUt4dGFESlUyc250c3ZWc3BTQWhzanEyMkZIdnFGZUhZN0hUa3N4cHdETWdMa01OSFdrUXRZOGprdzctZnU0Z2p5VFNKQVJaS1VvdFpkdk1rSnBlS2pOLVF1Yl9GRjFTaE1tcUgxSWItQ1lMTlpLVE8yNXhjbFByNE5tRnZ1aDJyX0o3djFPcWlyUFFjWWpPb1FhMlZZU0x2YUVKWkd1LXhUWWpMX2xvcFYtODJkb2xza0ZqZHFQVFNSejZqNGVFVQ?oc=5",
+    "s": "LaSexta",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 4,
+    "cov": 5,
+    "trend": "CERA",
+    "b": false,
+    "a": 13.294666679999999
+   },
+   {
+    "t": "Andy Burnham y Emmanuel Macron exigieron a Rusia poner fin a sus \"amenazas nucleares imprudentes\"",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZi1xcko5cHBrbzl1NFhlX1drN3E4OEpGSzE2SEdMWF9uUTB4Ukk3X2Zjc1JFYm1NQTQzcklFWmVvZWllenBLSVNiTEhkSmUyZGg2S0FHeU1vVE03eVhvSnQzOTNYa3hTSGlSZkRrNWVnMk1HbVlmS2xNWC1LRVQ0OENoMlJMakJMZEF4TTM5UnloNUd0MWJ1NmZkR2ZiVTdjbmJJeXNYLVFnNVNmMmx0V0w5ZkQzYjJSbjlZTXV4Mm51QnJxNl9ObVpFYTFhWVYyaEVYQVh3N0VkOTlDNUHSAfgBQVVfeXFMUFJIZmdsWlRTd0xpbFhDZVRfaUQwV21GNU12SXFGdWx2dlpVdVlSMDFaSklXaEpfdUs0WkZlNnBSbmF6ZGZhZWE2d1cyWTJ3SjFsNkFNZHJZcldTUng5MzZ3dk1kb1ltalRJSFpVdm1nNGU2UjRCdEtDeXpyNC1JeXgteGxQZ0JVZnZBRmtKQUVFMWxHd0M0Vmh5M3F4c2NaZElKejl5WG13U2pWTEhadGdNT3ZfclNscVh3WGpaMXZibTlnM2dyX1pURDdBMHFXZS1XSUJEVzRtWGU0VklFcW9Dd3E1MUJWOUFpQS1pMzRKYWIxZWlaekU?oc=5",
+    "s": "Infobae",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 5,
+    "cov": 5,
+    "trend": "Amenaza",
+    "b": false,
+    "a": 13.933833346666665
+   },
+   {
+    "t": "De profesión, funcionario: las plazas no han dejado de crecer desde 2018",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2JhM3gxdjRZYUpldWRkV2ktR2xHYTlQaHFqUlFtUEVBeHZIWFg4TW9CWTJUN3pmeTEyQ3hIMlhUTTJrOTd4TERWdjc4dUhoaFA1ZndaYUlEV0QzbmpGQlE0Mng4dzNFZWw4UlFnVUgyRTdHQU1fTEx5N1VwT29PRXk2RVA5b00xTkw0eFk0ZDY1WXJrdjd5d01FbklDZ3F5aVdZdU9nLUNlWE1kT0lYSHVuM0ZHOThYT1ktaXF4REE4QlkzX1E?oc=5",
+    "s": "ABC",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 6,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 9.190222235555554
+   },
+   {
+    "t": "La vicelehendakari Bengoetxea destaca el aumento del 57 % de las ayudas a los sectores culturales y reivindica el valor de Durangoko Azoka como expresión de la identidad vasca - Gobierno Vasco",
+    "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNMUZKLUNsZjFEbUxnTWwzVXlWb3V5SEc3aUxjejRrNTF6UlFuVXJqWTBqck05aUhXWHdNY3Bvb3dVU2N2NE9aWEpVZk9jNXB0c0Y0dnZzNkpjMGg3dDdQc1JwWFYwam1mRm1ucDBkRU4ta0JqZDhTa1hlcEhlRUJDSnBNMVZiQ1NjMnljRmxPSWVhMlN6QUJ3Y05uMGs5LTVKX1BCbF9idjJiQkdrMU9oNzk1UzYyV2h0Y3FfMUVkNmJYNnFvZDZpR01IQ1ctcndiTURQcHdJeklfZUEyYjFhVG40OG9TOERjM250cnd1RnFoX24tTUJQWExVX0FIWGc2aTByRE5HN2Q1T25LUW52Zy13dDBDOEw0SlhUZTRYTEUtbjM1cFFz?oc=5",
+    "s": "Euskadi.eus",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 7,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 14.241333346666666
+   },
+   {
+    "t": "Venezuela: regreso de González Urrutia \"refuerza carácter usurpador de la presidenta interina\"",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLUpEWElBZldaR1Q3eHRzTlpUNE1NWFYweGlLT2tXbU9aQ3JfbEM5MUI2c0M5c2FJSm1tRlJRZnR4SmFxNXZLdWxybjk5azhaa1JkQzRkendTS0NRTGI0NENlU3V5cjNMRjRCdjlZZ0xRaFk4eUQwWXBwRzc3MzQ0cW91cG00c3ozQldMQ3RDRGhES0xyNjdRbGx3eWpOTEV2UTVFRW9lUmMxQdIBqgFBVV95cUxOS2VyOXFoUWhjZ0N6N282U3VlTVRDbWR2WWdYeXpGM3lpZHl4T0pPaFd2TzBxRHRYLVJYaGg3MEtjbi1ZbE5xNGRYWG1WYVJvSmFkbEl6RDJzaXRQRTE3LVFTajBRSTFZUk5uNFkycEFTZzNEdVl4a3llU2pmMWlsczN5anc4ZUdTMWdFcngwNTRkeTNyM1VQMUNWSkdUZ3hKWmt1VmM1VzZNQQ?oc=5",
+    "s": "DW.com",
+    "src": "Google News",
+    "cat": "Top stories",
+    "r": 8,
+    "cov": 5,
+    "trend": null,
+    "b": false,
+    "a": 5.651611124444445
+   }
+  ]
+ },
+ "watchlist": {
+  "avengers": {
+   "today": 40,
+   "last_2h": 2,
+   "top": [
+    {
+     "t": "Hemsworth’s act after man rushes red carpet",
+     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPV19DMnViYTJ5dzVnZklKU09KSFVlWk12UzFibnVleFNYczFNMHVreGZCSWlmckxjQ0RoRUVoSkhYR2lDcFVwY2lsZWNCalBUUW5lNkdKQkFIOVQ3Q0s1QUhVV3JST25kX21ySHJhakVmTEpwdmp5Z2w5V2N0QjE4eV9YNTBkeE9ZbC02dERSTW9WVTJhWC1SVVU4WnBVWExTMGJoeGQtRXBYMFBqMTZLeTIwXzJGT1JRZ0pVYVNNZkFqZ0pDd0dsamU0c0VIZ2pZZkJDUVc0ZHZ1M3czdWtBaWdFZnktS3QzM0k0WW4ycmotQTh6aWNXMQ?oc=5",
+     "s": "The Courier Mail",
+     "p": "2026-12-05T09:45:38+00:00"
+    },
+    {
+     "t": "Chris Hemsworth lunged at by red carpet gatecrasher at Avengers Doomsday event",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSUt0ME91eUNZR0F1Nk5aU0ZpamdLbjYxQUY1cnlSM1kwbXlkd2ktQ3BaS1JJQTVuU1V0YWZxRVdmRVY0RDFuOFBLMG80S0NUby1DWXFwc3dGT0x3QXRuVGRIQWpYdEk3OHpIZE5ySUJmSzBjN0pVYmtBNzg1TW5rMEhsdGJtTmJ1YkUtVGhkM3RWN2ZLZ2FlNWtkWjFmQXlncDV6bjR1QWxsa2xMRG5DZVJwc3Z1UzM5b0s4UkZpbWtQYXNtdXVKRlRtSWNManFQRzFoRA?oc=5",
+     "s": "The Independent",
+     "p": "2026-12-05T08:11:00+00:00"
+    },
+    {
+     "t": "Doctor Doom’s throne is now up in Disneyland’s Avengers Campus",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xcVg2SkYzZE1NcUFMVkppS0R2ZGdBUjlNWjhCRHU5bkRzd0Z6YnBBMldWUGdGX0lPeTVrZU8xX2gtRTZVVDlSVUp4aEZGRFJNX3R0OVFXTE5XdTFPa2F3RXEyX3BvWVU?oc=5",
+     "s": "IMDb",
+     "p": "2026-12-05T07:14:08+00:00"
+    }
+   ]
+  },
+  "doomsday": {
+   "today": 39,
+   "last_2h": 4,
+   "top": [
+    {
+     "t": "Avengers Doomsday Opening Weekend Advance Bookings Cross 100 Crore Gross in India 12 Days Before Release",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93NjJoYXkxWUZCRkw3WHoyTnBLd25kNDhBOFVLcHpnRXNNWmRPcHlWWkJwMHNsMVFTQzRfUzVQci1XNkY2ZWVhZGF1aF85SG83ZXdsSkJjY19iMWtoMzFmbXBB?oc=5",
+     "s": "IMDb",
+     "p": "2026-12-05T09:14:07+00:00"
+    },
+    {
+     "t": "‘Avengers: Doomsday’ cast guide — Who is playing whom in the MCU movie",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGxWQ2NRSmlTalZfd18wcWxjd3c2cDg1a09pUnpIb19jNUxyN1Njby1DZWJyU3Y5aHNZQm93XzlVdlF3SmNjN24zQ1ctQThtTnBPUHVVUHlzQk5jSF8tc09ETnNVQlN4a1lYZWktb0JGTUxSRTJWVEdGTlpDdUhucHhDRlBuRzRSZVFYWEl2SHI2S2dWd2VpNFlSanpjdjhUcnlIX0ZJMGU4YjjSAbABQVVfeXFMTTJHX3dJR2tMMTA3ZEVWQVhPcXVmenBlaXpPa1NVbmtsUGNVbWhKd3F0UDZFMmZZMU1zOWZ1aU1SdllZYl9aVFVMRXJMLXpWSldrVy1Zb3JQRDE5cmViNVJIaTlLQXRaejZ5WHFwOHZrT0tkUV84aTRhWVVLbGh2cVdYVXU1cnR3UWJkWDhCclhZdnFHZkdDWVB0dndoZFpFVkxKbHFIbjhZS1Axbi11ZlI?oc=5",
+     "s": "AugustMan Singapore",
+     "p": "2026-12-05T08:26:15+00:00"
+    },
+    {
+     "t": "Doctor Doom has always been a bad Dad, so why is Avengers: Doomsday leaning into his parenting skills?",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWlQxOWd4WUJuTVJhRjViNFJ6TWNWWlJuSS1nWEJKUlIzMTl2WEpJbkVPa2puVkhmNElnX0xkNDNvSldSVVptOU9xQy1HaDUyQWpmOE5VRml1Ql9uSWsyTlU4WWFUdDFpZ1JXbDQtSWFGeGlyUzVoU09fdUpCUlo5VktLeHlIdFBEVjZZVzhYbw?oc=5",
+     "s": "Radio Times",
+     "p": "2026-12-05T08:12:24+00:00"
+    }
+   ]
+  },
+  "marvel": {
+   "today": 38,
+   "last_2h": 2,
+   "top": [
+    {
+     "t": "EA's Marvel's Iron Man finally takes flight, heading to consoles and PC in 2027",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3AtRkxjdzBDRjFfYXpKSTFqZDlOb0RmMkhZZk9QWkhhaFVYMHl3NUJrZnM4dTB5akZZUklDWDI2aDdablZnbTVNQV9KMDlBT28wdmNENkhza1o5dWtlUlloTGhJc21yQVNSR2VCTVdOSmdldTN0bjlCRUJXclpsblB3ZGlaQmlqTHFwZE91NVowSG1sLWtXQ1lUdm1SUUM2a3pWblQ2c1YtR0FFX2lzdF83NUt4TEt4bHRjOHhhVEttTVE?oc=5",
+     "s": "TweakTown",
+     "p": "2026-12-05T09:42:16+00:00"
+    },
+    {
+     "t": "Marvel’s Wolverine adds permadeath, so watch that ledge",
+     "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1leDVNUWtMel9MdExBb2NZNmRFMXBqbl9NMFhKUUpBVGxCalNCNVlldkgwZ3h4MFkzM3J0Y3JweENBUWNSYU9F?oc=5",
+     "s": "Digg",
+     "p": "2026-12-05T08:29:12+00:00"
+    },
+    {
+     "t": "'Hulk War: Infernal Rage' Unleashes the Full Fury of Infernal Hulk on the Marvel Universe",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX05acVBnY0gzWXk1X1p3VklqNmF0SHhvVFhXLVVtNXhEVGdfU09ObzRQRU5KYVl6azlKYUpDTmpuT3c5VGJQZy1JT1VpWm5GdTYwWkh5N1lraXpBVkEydVlmTnF4NERHLUFhR29PazNPTDVQeVdYYnpCd2FrQVZZWFRTVk00MEFNaHlYMWI0VEhsdw?oc=5",
+     "s": "Marvel.com",
+     "p": "2026-12-05T07:46:52+00:00"
+    }
+   ]
+  },
+  "michael jackson": {
+   "today": 38,
+   "last_2h": 8,
+   "top": [
+    {
+     "t": "A $1 million win, a $600 million demand: Paris Jackson’s fight over her father Michael Jackson’s fortune",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdlZ4RnF1YWpSUmR4TjlCcDFON1dtRWt3MV9jT19IdEdNTUZiQWsxV3N5TlFOMFR6MzdPbHptdWh5Q2xhRDZMOGxoSEtBekJRZlZ5N19pUHdyY1ZNZ25VdjhRUGRzRDJlajZEdDB6U1UyeTNUWGdDUUQyNDM1ZFdxeExYNXU1WDZ4elluS3BXTG1DZHREUGhxOHVvT1BvSk1SaWM1WDExYkV1NWdsMEpPTlQwMS1JWU16VUdzUm9WVHk4Q2RFOE5IZktTbFNsSm9MRGdqNHB1MA?oc=5",
+     "s": "Open Magazine",
+     "p": "2026-12-05T09:15:20+00:00"
+    },
+    {
+     "t": "Is Michael Jackson Paris Jackson's real father? Question resurfaces after daughter wins legal battle",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZTk3WlZ4bkE0WEgyclQ4ZndkemtfT3VGVjBVdmRIbXJockNPNE1SQjZFQVBDWmxQYW01VnBza1dMS3ZyWnF2enh2U2xTTzl2Y2g4Wkt2VzRnNzE4Umd1VkFsY2NaTDhpbWtCUTlEWE1kLU5SRkdIS05wWm9rU0o4a0ROd2I1djFHemdmNDVmTkpKS1hGQnBYYXJOaDMyTkc2VTczMXY4cmF5ZlR6Z0FQc2Rjd09pQXVmZF9JeWJKRm91eml6N0lYTm5jSzhab0pyelcyY3dJaF94MTlvWlAzdjF1M0lKUnJNdGRGMmhQSWdWZ2PSAYACQVVfeXFMTkRBbUJINTJHeW9fcTNXSW5lc24xMmpaT3czT1FJX3Z1cXhlYncxbEFPM01XV2lQd01GNGZpdGlBRW1qeWJucWhRYzhubFczdUF6dUlqa3pMNF80bjJlZlhfQjR1RllFVmdoSU1fVGM4ZWowbDdxWkxyTjFtUkcxMTlLN1RfSDg1ZFFkMmdENkJkRTVNamx0OTBuRzYwZndkXzBXdGhqOV81SDV4bG1jWllCT2YwNEJPdG05WFdQQkR3dWQyS1pjdlFwaGhaMU0tRXB0RElBa1U2WnNJQi1HQThKelBRWVJsUFItWlh4LVRJLXZmZlN1RXpFdV9UajRJMA?oc=5",
+     "s": "IndulgExpress",
+     "p": "2026-12-05T09:15:11+00:00"
+    },
+    {
+     "t": "QUICK TAKE | What Is Behind Paris Jackson’s $1 Million Legal Win? Seven Things to Know",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0oyRW96eTk1MndmbGZrV1ZKcGRpQUZUQ3MweTVGcE9JTUEtbUxyY2tIQ0pLWk5xeWFGTUY5V19obl9ZSkRwWVNQai1sWnVPb2UzYTRGem84bHJyakptYzBUeVh3a1NudTJNa2Y5QTV0eFF3S1QyVVVHQ0s3NnRPWXd0ME1qSFFRSm9UN2ZDNkt3bU9IbkpreGowY0xXU0RfdzBhZXNqaHp6SjRxUGw3R2xXWGZ4V0JHVXJxdFk4aXk?oc=5",
+     "s": "Open Magazine",
+     "p": "2026-12-05T09:12:10+00:00"
+    }
+   ]
+  },
+  "murphy's law": {
+   "today": 4,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "Eric DeCosta Looks to Ravens History for Hope Amid Disappointing Season",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0doVGU5Vjl3YzBFS0FzVmJmZHBrUGZXTzVMS1JXVmpKZ1czdzJPUHlHdmNvUE5KcVVtQlZTbzdKd2p6OTA0Qmo1X0lGb1BQN0Y1N3Z5akpOcW53SkpnelJKTnJDSG5MWVFyT25HekliLVJjUnZ6d1N2eWFuc2pVUVFpMWJLbzRVaUZBZEtibDdaVkdzWHA3NHI4ZXRiQVRpZkVNWk0zaEhJWVBXTDRSQndrcjN6bzdj?oc=5",
+     "s": "Athlon Sports",
+     "p": "2026-12-04T20:45:37+00:00"
+    },
+    {
+     "t": "Committee to Hear a Pair of Files Aimed at Timely Transportation Issues",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMktvZUI1WU5hTG8wSjZvWFZBSGhTTGFmMzYycUt0UVktRkZTaXNiNFMtUXczZkJNaXA4cGNseVZ0a1ktLVFqRjN3dVI4QmdWdU1UN2FBUlctNS1nOWhpTzhoblpzWF9FWU52akRvNjNVcUxSYWo1UHRmZ195eXgzOG1uZTFWMlE5U2NtZTRyazd3azBVZVdRaHRBenFPZVV5TVZnck9SYWo2MXJielJEX0dR?oc=5",
+     "s": "Urban Milwaukee",
+     "p": "2026-12-04T16:33:00+00:00"
+    },
+    {
+     "t": "UCLA Falls to USC, Reach Big 10 Title Game",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EcHZCTnVwdF9UakEzOVVUaTZRLS1mQzRycDlleXJzZlU3ZWJFUUJKN3I1TlVGMkppaFZFS3ZiM2J4QmVmYUFsSDZtUXR4TkM5bjE3ZXBQSnZRY0lPbEN2QjVyamtZZTU5M3RxOS0yaGxNanBxN1FZWA?oc=5",
+     "s": "Los Angeles Sentinel",
+     "p": "2026-12-04T15:11:42+00:00"
+    }
+   ]
+  },
+  "gta 6": {
+   "today": 39,
+   "last_2h": 2,
+   "top": [
+    {
+     "t": "GTA 6: How to unlock the secret alien mission",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVIyanFPOG1sa0tjYjBkcUN1azlSdVJVU0FnOXRDV3pIRFhHZGFva2xOQ2hMVFBXZS1NN1F1UWFBejh5SE5xQkFuaEtWSkE3SVY4LVdJMGdHSVhOaUY2bDhoelBjNU1nYWRHd3lqQnNCX1BiUVZ5SDJ2MUJTU0JhZEV4MGs1Z2lDTUFaZ2NGRklQNjQ?oc=5",
+     "s": "Notebookcheck",
+     "p": "2026-12-05T09:00:00+00:00"
+    },
+    {
+     "t": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
+     "s": "PCMag",
+     "p": "2026-12-05T08:20:17+00:00"
+    },
+    {
+     "t": "All Illegal Operations Locations & Key Valuables In GTA 6",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeG5EbWxNWmswZ1ZxalZDbzJ4b2NBRGZUNFVIbnZDOEhQbFQwV2ROcHlKc3YwT3ZvMmpVZXB2SGpfN0NvMVFKU1pYWndtQVN2bWdRbXpVUEJUR0tNbFZoUHVhXzZ6VjlLYnREcDEzTWJYa1Q3NGNZTFRjNkQzRzJBMU5hNlh4R2tPNmpv?oc=5",
+     "s": "Insider Gaming",
+     "p": "2026-12-05T07:47:24+00:00"
+    }
+   ]
+  },
+  "gta vi": {
+   "today": 40,
+   "last_2h": 1,
+   "top": [
+    {
+     "t": "GTA VI has nothing on the kind of insanity you can get for free in public these days. 😂 Writer: Mhedi",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Sm5waDR2NGl1Ylg3RHNkeFgwZTdXb2dnZmFoU0N1ODhqYng2b011NUdSakJmT2Z6Z1h6LXpsbEZETDZhSzYzMUZkdDNmRm1pcF8yX2tzc29fai1QVGpXWV9abDZxV3dGYVRyaw?oc=5",
+     "s": "X",
+     "p": "2026-12-05T08:30:01+00:00"
+    },
+    {
+     "t": "RAYE, Ella Langley and GTA VI Lead November’s Biggest Music Moments",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGpUQm5mNk55T25qeHQzRUN6V3dlRV9ndzdVZXF1TFJUOWtzRnZyUl9FYThXYWNiT0FDOWhwd2FaTTgycUNqSFJQWDU2QTlsMl9MN29icXNFZjExX1FFMGdYUVhOWmhSeW9kN29Iakd6SHhlWFJwMi1EaWlOM3dVWFBCNHo5UDhaczJiYVlDaUxkTUtmQmNNZkFLeEw3WTQ?oc=5",
+     "s": "WGLR",
+     "p": "2026-12-05T07:25:15+00:00"
+    },
+    {
+     "t": "Carly Rae Jepsen, GTA VI and Run Away With Me's Revival",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd29NaTEybjNubGxlUTlMRGZhYkZJOXBncTRKbzhUTFR3SHV0SUw1THFia2dzdDlZRlBxZ1RKd01NU0lxcXhreXBucHU3d0FzQXJ1VEVlVGpDQUh1VjNaREFjQS1wTGZiWElub0ZOQlVNUmxtc0UxczlCb0xXeWFBdzdfMkFqSmV0YkZac200WTd0c2U5XzYtRnFRZkoyMHdicVZwdElkaU9CRGNOdDdUQkszeXVJSFU?oc=5",
+     "s": "KarloBag.eu",
+     "p": "2026-12-05T06:21:55+00:00"
+    }
+   ]
+  },
+  "dune": {
+   "today": 37,
+   "last_2h": 1,
+   "top": [
+    {
+     "t": "Second Sunday of Advent: Reclaiming our humanity",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQWVLZ2hsRFR2WXpzUkpncVRBVGk2MHpnaGZUWEFEd2pzOHpKbzdCbXB2SGlLME5qcU9HZDBUTXB5VGVUM3VVNTlESUV6S1FuYXcwQ2tLV2MzWWZkNThIYkJUaHYzWDlOTGdFVl9hTVRydmJiaEx3OTh2SC1CSmhDeEk3aGk1X3RCVENsdkEwbDlkcWJVUUg3eEZ6QkMtTEJ1RE13OVlLV0lzNDFH?oc=5",
+     "s": "Global Sisters Report",
+     "p": "2026-12-05T09:04:58+00:00"
+    },
+    {
+     "t": "Listen to the ‘Dune: Part Three’ Cast Event With Timothée Chalamet and Zendaya",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FbnJZX0FoRWctcEY3MjhYckJCZjdVZ0hYNzQ1ckhRUFg0M2Z4TWg3N21wczl6cDFBRFZBU1ZkSmRYS3JfdlFUcF9vZ3h1VFA0T2FkczVCSk5KdnBSdmM5cmhyUGxLVC1kSXZJNg?oc=5",
+     "s": "SiriusXM",
+     "p": "2026-12-05T05:17:17+00:00"
+    },
+    {
+     "t": "'Avengers: Doomsday' Projected for $300M+ Opening Weekend; 'Dune: Part Three' and 'Jumanji: Open World' Will Fortify Holiday Box Office",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1NESVFVWUE5aWk4NHFndHFocFVQaTZfQUdBdlBvN1h4ZkxkeUh2QnhNUl9HMnRQWFhRbEVDNlNlQWZWXzFRN29WX24zWkg0V0RtVHRWNzJqNS03UjNEcUF4R2ZXWXpKRndGSjNWYzFoX1dyekE5dTNhU0pCR2VLV083cWk3WmtQWlAtSjVkNFp1X21oYV83QXBsVFJRMGp4aXpBWi0wZ1VOMWZsYkxlOXhpTjJZdw?oc=5",
+     "s": "Murphy's Multiverse",
+     "p": "2026-12-05T03:58:10+00:00"
+    }
+   ]
+  },
+  "tesla": {
+   "today": 37,
+   "last_2h": 2,
+   "top": [
+    {
+     "t": "California Judge Likely to Rule Against Tesla in Racism Case",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVhzUDJ2bWNlYzBCU25sVEc3M0xlY3FFV091Z0c0dzZ5SGx0M1plbzhQVDNkNUg2Y21zRURLSnVSRDBFTzlqRV93QkFNUFdXVUpoTVlBNkFCWEJsTzVORkthVVF2aVNQTnlHcUYxQUhVejNNQ3hTeHlxWkNGREc3UFhCUlhVYjA?oc=5",
+     "s": "The New York Times",
+     "p": "2026-12-05T09:00:47+00:00"
+    },
+    {
+     "t": "Tesla Model Y L Price Rises $2,000 to $63,990, New Orders Due in Spring",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSmhaYW42TGl1OFhNell0OFFYYjhqN2ZqNUlCSVE2VTJDRFZfRjFnVzVfbm9iS3FFeU9FSFc2MmUxb3k2dEg1eDM0ajJPNzY4R0c2QzBXa2JtS0Fud3UxYVpOODQxYjdyYUFaS2tmQmN3VGhpcEdwX3V6VnpjNjI1QkJkSEZhdGFxS0swcGo3c1NheUc3SzNHSXptZkVISVg5UzFZQQ?oc=5",
+     "s": "Electric Vehicles",
+     "p": "2026-12-05T08:51:00+00:00"
+    },
+    {
+     "t": "Tesla’s U.S. Sales Tanked In Q1. It Still Gained Market Share",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qaUZ1ZVpCRTAxRkZCZ3BiNG1pRFN3UFAwOGhPZEh1N1M3d1R2U21FRlpfemlHazFsMzJUQUlIODMwblhWT3h6RDRNbFlabkc5S25iTGxReGhxRXdmVjlBNUE3b1QxenJwZFpmUg?oc=5",
+     "s": "InsideEVs",
+     "p": "2026-12-05T06:38:20+00:00"
+    }
+   ]
+  },
+  "elon musk": {
+   "today": 40,
+   "last_2h": 4,
+   "top": [
+    {
+     "t": "Elon Musk hits back at Lewis Hamilton's criticism of the world's richest people",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVV5X25UYkhtbGFJTGVzUnVjZGV0SHRVZlZpWWdGQUIxa2VXRTFMR2xpTEpHMzdHcTA4SjQwOHFXZ294RUlIMENrVV9mSEo2ci1JSmFiZG8xUWU2Z3BTZUNPT0RPZER2Qm1paWktaTk1cGlMdTRmaXprZ2tmTmt4U1lGbm5Nak1ja195aGVrUEhqNnFDbmpLY25sdFVpdWlnSWxoam5KTEl1RlliNm1BWVJ1RHJzWkMyTlN2V3pVMA?oc=5",
+     "s": "Motorsport.com",
+     "p": "2026-12-05T09:31:44+00:00"
+    },
+    {
+     "t": "Reddit, Elon Musk’s X Received Social Security Numbers, Other Sensitive Applicant Data From US Banks: Rep",
+     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXJ5Q2c0OHp5MHhXT1ByS2s1cTJEaDZRZGVDMGp1MWU4TDJpN2ZuenBGRy1SaUNsVWwwTlBJY2E4RmdHM3lRWXRfNE9CTnZuX3FNS1M5NzI3N1Nwd3JwUnEwWHJPNzU4LVBZWWdZbG80c3dMc0M4RVVVbkZQVVFfWXA3QWotQ1lITEJnVFF6c1JGcWV5bVBjUmlnZFlWLXZpMjlMWVdhMENnampNUENkVG5GRUlKN1ZHY2NpZkRjYmFTYmRMeDdtM1g2SDk0aDVkQ1BUa1ZnRVdmNEhpbFhxNVdDdDZwQnp2YmlXY2NB?oc=5",
+     "s": "Benzinga",
+     "p": "2026-12-05T09:20:00+00:00"
+    },
+    {
+     "t": "Elon Musk who has since years warned about population decline; tells companies to support employees with",
+     "u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQNEZ1OXhPc1djeVFHWUFPa3JoVDNPclVMSUZHNEhhREJBMHFSZGVDcVFibUY4YUVxTXdlejFGTU13M1p5WjU5R3F0MDRsWUlyd1VUSDNUeGx3RGtqdHczNUtPQUJOeXo0a2FkUzhxVmR5OUdwaWQ0eEUwN0o2S05UMGxVVWVtWEpVd1diODgtZ1NrdWFOcnJVTEtzUmprYVR5N2lvSjZWVnhGWWlrZDB4b19iQTIySzZ2bC15TWpxNHJZOFNpQTFZSG04SkFzenVCMUtHdGE3bjdrdUlTT184Q1RvYkhadm9xNk52bnpKZktTb19rTFZSMlA3M0p2VGF4RWtRbkcxcVZHcTQ1c0ZTN0xvT0RDM08wcGNOVDBsaTdySXo1eVplV0swUnBuaUZL0gG2AkFVX3lxTE9hQkNSVTVHbDBwVFJVWnpfM01odFg0SkdTWk9NMzM3TUIwZm0zMW1GNkY1ai1fQlgtMjdqbHlBNnBqSkFPUzltaHdLQThNLUtkbkpzZF82OElDc0hIdDRiVG1oNjJDWVBNMDBHQUxWbnhReXYwTzNQbWNXUEE4Zk9YWTRVTmNuRXVha0dhdDB5R0tMY3p2bXEwV01ma2FzUnhKcXU1N1gyMWRMWHZJeGdHR1hUNzRIQUpsc1ZCUjNfN1VhYmhBMFh5VXg0bmlEOF9aNmZaNWF2VFdsZWxmMWNOM3BXRWl5N3ExNHBTMzE5UkRVcGJHempGUXZiTDNSYlhvaHlIWnFWU3BZTnhuX2s1ZkFXeURER0x2ZjJpd3U1dmJKMGtxbDdPSjRLaEN3LXFqMEkwNHc?oc=5",
+     "s": "The Times of India",
+     "p": "2026-12-05T08:52:00+00:00"
+    }
+   ]
+  },
+  "spacex": {
+   "today": 36,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQekRWRDk0bnlLNmVDQlBkS25HZVVkTm9iTW5fLWxmM1hNNEwzV1FBaGpQak5GYUxpdXBDQ1pwWVlHa3FsbnlFaEx4Rkg3enJ5UEdOalRMQ0Flc0RZTjVOaG5nZksyWG1tUWxETFBWSmlZUmZ2WGxteUNuS0xFcGpjc2V3b2dXTnF1MTJMREo2bk5veE1PMTByalduM2JWTi0xOVE?oc=5",
+     "s": "The Motley Fool",
+     "p": "2026-12-05T07:30:02+00:00"
+    },
+    {
+     "t": "SpaceX Goes All of November Without a Falcon 9 Starlink Launch",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDFUVV8zOXF6bk1pbmN5MGRmX2pnNmRtbndmbi1DR1hxX1dyU24xUXgzRThzY3pxMHJoWUd4R2JoUjJiUnIzMWJnWk1tYVhBNkdHM2EwS1FYaFRvY2FPcFZRLVF6bUg2ZE9JNmNTWWkzWXk4V21KcVZfalo2WVYtS1VHU1dfa2ZYWUZGU0lJdnkwZ19xSHc?oc=5",
+     "s": "Technology Org",
+     "p": "2026-12-05T07:07:00+00:00"
+    },
+    {
+     "t": "‘SpaceX is a gatekeeper’: Europe’s access to space at risk",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbURxZGNuMlh2NlFrVkg2ZmtMbC16eHBnYnA2d2dEaHBVamhqYXlyaUdDVDV4eXk5cWNxSU5CZU9pcG1CUDBrbEhuTlVXTXdoS0ZOTDJoV1hDV3UxNTFVeVFaNThVSUd3OVFEUURuVm5MQm1fWnIyOV8wYU9pM0R1Y0twZnQ5c3pJNE9lZ3J3ZlVjU2ZqT1c4YnQzbFo5eEV5dVl1a1gtNEhXVHJuNS1ZQmQ3WGRRcEoyVE0zSEtlNHNwTzlV?oc=5",
+     "s": "Euronews.com",
+     "p": "2026-12-05T07:00:02+00:00"
+    }
+   ]
+  },
+  "apple": {
+   "today": 40,
+   "last_2h": 3,
+   "top": [
+    {
+     "t": "Grok Bot now has access to your Apple Health data",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeFVKT1dTUWY5WDN5VzR1OFpYb1F5T2Y0dWh1bUVtOFZHa2FQUTBQSjdrOXMtZ3pkcldKX1cwMFdCNlF2d1hWUWdKWTF0UDVuZjhfTEd2ZWs3ZE1kTU9xX0J0N08wZ29vd2NEWVRwRXM1UjZ5ZEpFbGdiR2lRUFlzNl9rVQ?oc=5",
+     "s": "Gadgets & Wearables",
+     "p": "2026-12-05T08:10:43+00:00"
+    },
+    {
+     "t": "I turned my old Apple Watch into an ‘iPod’ — and suddenly it feels like 2001 all over again",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUFmd3NMNlVkMnVrdnpkN0Fta1d1ZGVvTS0zRzk5VWc3S0hCblNpUGYzZlNsb3VJdlpwYVRGZC1fclI5dDM2X2lmdDR1WnJTZGt4OU5kT3Mwdl9yWDEtZFdTU281WEFPdFNZQ1pKRUZpOVNOSjlGNDlFMXRJSWhJejEyY1JYcWhLXzQyXzIxcEZWT19TTGlSS0hmSXdfWXNid04tdXBtZ1gxSnhkeWF6YTlfSjlsSFhDODJSS3Jhajl6QndjT1ZXdFhFX25GQ2ZY?oc=5",
+     "s": "Tom's Guide",
+     "p": "2026-12-05T08:00:00+00:00"
+    },
+    {
+     "t": "Is the iPhone Duo better than a Pro for music and movies? I spent 6 weeks finding out",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TZkdKZi0tZnI5R2xoR0JHT1lhME16S0FoZjItR3RQamh6SUF0Ml9SaWdET3ZzMXIxbWQzdXhBZ2hweFh0eWlGNHRTVFVZaFVPNHFTMjIxWEl1VDYwR09Wb2RjTER3bDBlbFo2UVRR?oc=5",
+     "s": "What Hi-Fi?",
+     "p": "2026-12-05T08:00:00+00:00"
+    }
+   ]
+  },
+  "iphone": {
+   "today": 40,
+   "last_2h": 3,
+   "top": [
+    {
+     "t": "T-Mobile Cyber Week Deal: How to get the Apple iPhone Duo for free",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EaWRCTjEzUUFUTF9aN0tsczVzYU1YU2haa0xjN0dKME5lTmlsQnpCQVhfbjBHNmN0OE1hVXV4azdfMmNVRk9La2dBLTJWVmYzVE51S1RRMGhtS1VoY3Y2WnNWZUxBVkdQdUlQd1A0dmRfTXVQU0ZV?oc=5",
+     "s": "Mashable",
+     "p": "2026-12-05T08:32:12+00:00"
+    },
+    {
+     "t": "Stop using your iPhone on autopilot — 11 incredibly useful features you need to try now",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmJRcGtMWGZtN2RUQzhWcm5KbndXYWJBVzh1VklhdldxT3k3dTFVbHFoVHpzbF93a0w5T2xEd0NUSkVGZGhxbnF1YU41QkozcmtVVUREN2Y0c2FKOXpMT1JKWDFuZVFqTDJuUjFyek0tc2pZcDFFX2NmR1JGSVY5NjJwNlNTcUtMQ3UzUWZNdldRQmVyT2J2NENrWldBOFlNNXJhTW9TVWd0V2RlM3k4a1diRmMxMWdDd2tpWk9kTkR4ZUdINTUwZ0hDU3o?oc=5",
+     "s": "Tom's Guide",
+     "p": "2026-12-05T08:15:00+00:00"
+    },
+    {
+     "t": "Is the iPhone Duo better than a Pro for music and movies? I spent 6 weeks finding out",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TZkdKZi0tZnI5R2xoR0JHT1lhME16S0FoZjItR3RQamh6SUF0Ml9SaWdET3ZzMXIxbWQzdXhBZ2hweFh0eWlGNHRTVFVZaFVPNHFTMjIxWEl1VDYwR09Wb2RjTER3bDBlbFo2UVRR?oc=5",
+     "s": "What Hi-Fi?",
+     "p": "2026-12-05T08:00:00+00:00"
+    }
+   ]
+  },
+  "super bowl": {
+   "today": 40,
+   "last_2h": 4,
+   "top": [
+    {
+     "t": "How to watch D-1 Super Bowl between St. John's Prep and St. John's (Shrewsbury)",
+     "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdGJxd1FINndUeXZabXgzRlgwaV9PQ193dEtWNjhIQ0ZHLV9Tckt0RzF1WThpQjhDbmI1bjZfUDVIcDJueVJIemN2dEZGUjJsOG5SYVZDdGJJRTdGM1lvQ2VkQWVqMnlscnk5eHloXzVSRkVpQ0pVd3hPa0JjLTJHMVN2V2JKV01BaldqcEFJT2VkTWNSektUZFNNX0xRa2hvQnNYeUNFNjR4YnlPcEJTU0tCUU5IQ0xIUm9OMUFwV19PUkRTUUFjZ2hDd0lsSEhZdmRaQzU3c3l0QnBnaExjbHdWTzUtS2Jhd3FNTEctZlNmR2hJVXAtMm9yaWRfTHpEN0pF?oc=5",
+     "s": "The Patriot Ledger",
+     "p": "2026-12-05T09:00:00+00:00"
+    },
+    {
+     "t": "How to watch Abington vs Norwell high school football MIAA Super Bowl",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeE9BQnZfWWZPb1p3MTBHLVkwN0tyMkk4UGpqU05BU3RfT1prTHdMNTNIQWRtbjM4aU9CTk92eXlhcVc5RU55bmVFcTlMWVZ2Z0VTRnZpcU1sZGlqZ21CQk5uWGtueE5odk5xVF9pNGNZallDVHQwejJ1MkgzTWViRmxvWGVmWkRab09tS01QaWpjYVVXM3Bxd0pOTlU1Z2FZVlppUm9nVHRxSkdFWVgtLXBZTXlTRGxHOXhMT2NUZjJWdnM1dnMyRHJpel92ellUZ2RaLTBoLUFuVllBYTZOVVJmYVB3ZWRud2FlMDY2RHRYdw?oc=5",
+     "s": "The Patriot Ledger",
+     "p": "2026-12-05T09:00:00+00:00"
+    },
+    {
+     "t": "Super Bowl futures for 2026 NFL season: How and where to bet on Super Bowl 61 odds",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHpHd3FjeTlwZEJJZVR1UmNNYUVwUDJfZE5ZdWNLbncxVzJVV25HQ3JEdlRuaGpQakpkSmlHNVZJVUsxcWp5cU9KQTFFSExnTV9VclNQa2pVdDhQTjJvWEJ3ZGwybDk4OFdXdlFNYk5JQS1qMUV0VVNHZlpUdGZWNWxHUVp6U2YtcHVvbXFyR3JFSHM4aVV4UEJPM3JzMzFCQ3l3ajN1NFJPUnVfWVBndkZRb0h5QQ?oc=5",
+     "s": "CBS Sports",
+     "p": "2026-12-05T08:23:41+00:00"
+    }
+   ]
+  },
+  "taylor swift": {
+   "today": 38,
+   "last_2h": 2,
+   "top": [
+    {
+     "t": "Taylor Swift is her own creative director, and that’s something we can all learn from",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXVSLWlIOWFtalc3M2RyenlDQUh6clNtdWhBclBQZjAySVVzQS00bDFuU3VvUWxleDctWjJhc3VwREpNUWsxZHRuaGFsODdTYWtsUDRsMmZIcDU5MF9nZmNkZVRvcjBWUGdUdV9RSlZabGliUU5HQ004TGh5RzlodlQyVkowQmJyQ0VBOU1LMTd4akhoaXdodEEyX3NTM3ItdHBGcmhnTXRKYnBBMEVIVi00U3hScUh4?oc=5",
+     "s": "Creative Bloq",
+     "p": "2026-12-05T09:00:00+00:00"
+    },
+    {
+     "t": "Taylor Swift and Travis Kelce Sang a Duet at Their Wedding, Julian Edelman Reveals",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEV4cnN1TXJCa1E4dEZqQ0FkYlNRbHNnX3NMYjVucFkyenBTX3pPTDZXYTA5X0dIdjlzYnlFRWplSXNOQXR6VmRUVGtneHJzdVlZazYzRzFmWDRWMS1TM2d1YzZFV0xYbUFmdnp6QjZUT25aU2lockdHUklhcjFmYklMRW45NFZDNi1lMTR2NVhjRFZqeC13RklEUmNuczVTRlc4WXlNSDVPbWpEazRrbjQ0YUFFSVhWcGc?oc=5",
+     "s": "Power 106",
+     "p": "2026-12-05T07:55:45+00:00"
+    },
+    {
+     "t": "Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEZ0NEE5T3FnYkY5aUlxYlp4U2FVcEVaaW42dzJSMkZBT2xkYnBMOUhubEM1QVg0aU9aamNJQlN4YW5fRndiZVZsQ2NiTWdsUkF1YklxTmVZZWlSWmtKYWY5dUplVjR0S18wQWM3aDFza1p6U0lvMTItMDgtNXRycTNpZTNsdGt2cWZhWjQ3TERFcWwyTVRVeXpRSmdfa2ZrNVlJY0h5XzVxYktQVnc?oc=5",
+     "s": "Billboard",
+     "p": "2026-12-05T06:31:52+00:00"
+    }
+   ]
+  },
+  "netflix": {
+   "today": 40,
+   "last_2h": 4,
+   "top": [
+    {
+     "t": "Jon Bernthal’s 100-Minute Taylor Sheridan Western Officially Says Goodbye to Netflix",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1lwdWdnQXI3eVZsQ2tjb0cwR2FGR2V4aVFKdmxkR0tWTFVZbmxnQVh5Z1dnU3VGLWQ0cERpYkJhRlNGMG83d3hxd0UxUEUtR1lsLUpWT1VKNmQ2by1VUjRkS3M1cGVfMjRBOERDQWFsZzNJQm1aOFdJY3lkWEFnZElBUnY0SjZzbUhfdlItYkJaVTR2d0FtOG4zZXFycG9LeEg2aDVB?oc=5",
+     "s": "Collider",
+     "p": "2026-12-05T09:40:12+00:00"
+    },
+    {
+     "t": "Steel Ball Run Gallops Onto Netflix on June 25, 2027",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0pSd2hVaFdQRDFjTHhtMTE0S1dxVGhidFh0bDl6WlhWZUR2NU80SmRFMWw1NVU2bS12VXA0V3FRXzNSSDAzanYtY1hyeVhVZ1Q2NGgxaVlUelhOTTJRSHFadWNHN2lYVkxBcWJIVmNUMjl4WEx1N3QwUmxYOHBvNVBEcXRtdw?oc=5",
+     "s": "Character Media",
+     "p": "2026-12-05T09:31:54+00:00"
+    },
+    {
+     "t": "What to Watch Next on Netflix - Show & Movie Recommendations",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8td2tYQ3JxUVdYTGdPc1ozXzBHWDlpM0FpVE9xR0VPa3lGWklGanhvSEVOSUtnRUZXU01oemlGWEE1TVhCREFfSlRPbkJjZw?oc=5",
+     "s": "IMDb",
+     "p": "2026-12-05T09:08:30+00:00"
+    }
+   ]
+  },
+  "openai": {
+   "today": 39,
+   "last_2h": 3,
+   "top": [
+    {
+     "t": "AWS, Anthropic & OpenAI: This Week's Top Five Stories in AI",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw?oc=5",
+     "s": "AI Magazine",
+     "p": "2026-12-05T09:30:00+00:00"
+    },
+    {
+     "t": "Steve Eisman Warns OpenAI Growth Stalling Could Trigger A $2 Trillion Reckoning For The AI Trade",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUh5SmxkdHA3TnAyUEVST01QV1JSaHBXRnQwd2NYUUpYNGZCUzhQam44U0FzS1VZbTN4WEF0T0RXOEdfUkMtU3lxSllKdXNuQ1FydlBtSFJNbl92VzBBU0x5TW42NzRuUFpUTF9GOVJyVkdVX192WjM0Z1Q1RlFVUENvekY5aUR6ZDVjenVjelNaM0lTWlZPRFM2YkY?oc=5",
+     "s": "Yahoo Finance",
+     "p": "2026-12-05T08:53:48+00:00"
+    },
+    {
+     "t": "OpenAI Revenue Miss Sparks Global AI Stock Selloff: Report",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0FQNzg5V2NCQ3RMWTV1UFNnNEtVcmJFZGRZRlIxZEVNSVJ5NWlOY0RkaXA2VnZqWV9QSVBBT2h3Qnp4dm1ZUkptRS1BWWpfZ2txYWE3UzF5cFIxRHN2THlBNWNENVk0Ukx0YWY4dDdEWXlCR0gtX0VkWnFxN1pxanRRUkFzRDlnb0hyZzZnd2VlUlJZa3lZcFVjQ05leHp4OGYyZnNGNW9teEFCTUtmTy1jaVo?oc=5",
+     "s": "TradingView",
+     "p": "2026-12-05T08:31:21+00:00"
+    }
+   ]
+  },
+  "seedance": {
+   "today": 9,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "OpenArt AI Review (2026): Features, Benefits & Pricing Plans Explained",
+     "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBER1JtRHRRRFRyNUtYbmlsVnpGT1Z0MEFtV0hjc2ZOcFU2TjgzX28yUHlXaHFISkw3dDNVTGJYNTZjZw?oc=5",
+     "s": "YouTube",
+     "p": "2026-12-05T04:32:01+00:00"
+    },
+    {
+     "t": "Caught my smile? 😊",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYTVWMUtkOU44MXBQaXRIX3FvbnFyU1FsdjhVSmtOUGdxeGh0VFhBWVZDOVpjM25obWhQNFNja2hGLTBvME5pRmY4NlVqT1VSOTktZFVfQTk2VWpqZ1hvYXgzUU9rTUc4amU2M3VLOElKR2xWSjlBaXNQVjN3M09IdGhOUF82Q0pIR2c?oc=5",
+     "s": "NewsBreak: Local News & Alerts",
+     "p": "2026-12-04T15:37:15+00:00"
+    },
+    {
+     "t": "They said I got game… 😏🏀 I say I'm just getting started. 🔥",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmhzaXJPREdWNzdIMXhBVWQtcHJnTzRLVXdySXVOdmk2UUlMcHRkTjB6YUZlOWNYWnRqc2N5NTFjN0hGbjlneXNzMGRmeTZubU0ydGl1T2tNcXQ1aGxRbDZ1cmVKem5GY3ZpREVBakVfZzIwWTVuQUJrUmRGZ0hUaWp1SWR2VlFKamV4a040b2tlTjdPVFczMG5VbGNFN3B3NXJoQ1Jad25GeVJ4Qi02c3puaXdaZHlPUWc?oc=5",
+     "s": "NewsBreak: Local News & Alerts",
+     "p": "2026-12-04T14:35:14+00:00"
+    }
+   ]
+  },
+  "kling": {
+   "today": 9,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "OpenArt AI Review (2026): Features, Benefits & Pricing Plans Explained",
+     "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBER1JtRHRRRFRyNUtYbmlsVnpGT1Z0MEFtV0hjc2ZOcFU2TjgzX28yUHlXaHFISkw3dDNVTGJYNTZjZw?oc=5",
+     "s": "YouTube",
+     "p": "2026-12-05T04:32:01+00:00"
+    },
+    {
+     "t": "No. 10 Memorial girls run rampant over crosstown rival North",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTWF6dk1ZeExnbzlIb0JyQ0FwZFNoRF9iTnR0dlVXOFVzbGtEUEZ2YkFyUmZKaUtDQi1tRHBMVkhYWmN3T2dmYm12cXBlQ1A3Y01kdGZvZ2pFSVMxTi1CbHd0SGt1VTNYT2tFYTAwZjRMTmlZbTM0aTBqaVI1cG81NEZvVDBlMWRySDdJS2Q4djVYdi13UTBXTjR1T1VsX185cWNiejYzNWVzaEhOUWljMDBCMkl3NzVrR1lISWNCOTR5blRyeV9iczc0dEprU0lqZGd1MkJKTWV3Tm1DUmoxVg?oc=5",
+     "s": "Leader-Telegram",
+     "p": "2026-12-05T04:00:00+00:00"
+    },
+    {
+     "t": "🏟️🇶🇦 WORLD CUP 2026 The cutest supporters in the stadium. ❤️ Kling ai & 2026",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNU0xZEZlakkyUmFsX1hvd0d6OXRwN0tRZUduRU9DZ3hpbnlhcDFnekJuNlFEMkoyNFNoT1ZiVW9kSGFSRjdKUU9UVEFkX083MU5JSnV2TS1uMnkydzlKMnd3NUZoN1N1c3dCMnFQdjNwenA0Uk9IVHlSR3FmaUdtWnoxMlh1R2JPaHk2VC1QaVBuOGQzYWhMd1oxLTAwa2w1OGpzVkdPTThrZWRsY1gzcGNrUTJUYnhpcTZsUllib0lXTE0?oc=5",
+     "s": "NewsBreak: Local News & Alerts",
+     "p": "2026-12-04T23:29:10+00:00"
+    }
+   ]
+  },
+  "veo": {
+   "today": 10,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "YouTube Bars Fully AI-Generated Music From Premium Revenue",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3pxRlN4dExKV2ZoZGdoZ2dkUFBveGV4Uk0xQUpGX0tLYVhyZVdxeXJpTExnby1Jd0RBU3ZqLXlRZmJidHRtWDJ1UmpUeklzSlYwZ0IwZ2pjVGt1NGlSaGdVSjI1ZFNfTndWYkJQTmlNdzU4WEg0RThBZHNtYnBvZGs5Xzk5cEtCV3V1WkZQamxFb3JhSnc?oc=5",
+     "s": "Tempo.co English",
+     "p": "2026-12-05T06:25:26+00:00"
+    },
+    {
+     "t": "OpenArt AI Review (2026): Features, Benefits & Pricing Plans Explained",
+     "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBER1JtRHRRRFRyNUtYbmlsVnpGT1Z0MEFtV0hjc2ZOcFU2TjgzX28yUHlXaHFISkw3dDNVTGJYNTZjZw?oc=5",
+     "s": "YouTube",
+     "p": "2026-12-05T04:32:01+00:00"
+    },
+    {
+     "t": "Microsoft voluntary exit offer for 60,000 employees: What is the deadline, who is eligible and why is it offering buyouts?",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObi1QWVFOby1DZkstdUQ0cDlLZzQxQVJqc2RpXzhNOEoxQTRwTl92NWUydXpwS0pzYUtLakRLRTlkWE9Xb1d5WURDUzV2WFM3LVBaQ1JHUE1YREQ2M2xOeDk1WVUxZE53Q3U4RHFzM19mOHVla01ZTFp3U05ZMlRfYnhTLXNIN0VmNDRpQ3pQTjRkUVMzUjNsSGd4bmplQ01aeXZTSGtnc2RJOEdTZVJNeURaQmpnSnZKc3ZpZ2VtaV_SAcABQVVfeXFMTm4tUFlRTm8tQ2ZLLXVENHA5S2c0MUFSanNkaV84TThKMUE0cE5fdjVlMnV6cEtKc2FLS2pES0U5ZFhPV29XeVlEQ1M1dlhTNy1QWkNSR1BNWERENjNsTng5NVlVMWROd0N1OERxczNfZjh1ZWtNWUxad1NOWTJUX2J4Uy1zSDdFZjQ0aUN6UE40ZFFTM1IzbEhneG5qZUNNWnl2U0hrZ3NkSThHU2VSTXlEWkJqZ0p2SnN2aWdlbWlf?oc=5",
+     "s": "Mathrubhumi English",
+     "p": "2026-12-05T03:48:14+00:00"
+    }
+   ]
+  },
+  "hailuo": {
+   "today": 0,
+   "last_2h": 0,
+   "top": []
+  },
+  "runway ai": {
+   "today": 0,
+   "last_2h": 0,
+   "top": []
+  },
+  "pika": {
+   "today": 9,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "Ralph Torres returning as CNMI governor; Jack Torres wins AG race by 59 votes",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM2lxOGVFeWRja18wSU12UHRsSDN2QVRXdjFZMHVqU3RpeFdUcFNhR1o2elU3ZUhVLURsUk9EVXdCd0I3VVlKR1BFLTFSb2hwdVdvZkY1cGJhMHNYOEJqN3pWTVFUSWpVWHBkNUItYWprdEtQOXZaLTRVejVUQmVSRlRPTXJKWXh4YzlvMjZ4Y3BIQ0dWUlFPQl8wRHV3bkptRV9JNDA2dnBoNW5VNGJzLTE4QkFPTWxrNDBYbXVndUJ5akZTMW4tbzBRUnJoSjc3eXU5eUswVGlCSUh2SXlIbUdyY0NQX09KbmNF?oc=5",
+     "s": "guampdn.com",
+     "p": "2026-12-04T23:00:00+00:00"
+    },
+    {
+     "t": "Simulia Tragedy Toll Hits 31 as CM Majhi Convenes High-Level Review",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVDctQzN2Z0hqZU15ckNmZDFpNXpsSUN0ZFQxdDgwMkFBU2NHSXNya0VPaDRjWk1rUFFOZktqYTY4ODBQQkh0VUp0c3p6NHJsMTFhRW5SWHZjYzI2akZxRzNhQzhwV0pONkhrbkxaREwtcHFlWWptMGY4SXpQOFVfMmRyNEJqWGdCM3FPQTZISXJCNzBycDhZ?oc=5",
+     "s": "Pragativadi",
+     "p": "2026-12-04T22:08:10+00:00"
+    },
+    {
+     "t": "Pokémon Officially Announces Ash's Return In The Last Way Fans Want",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdlh2QXRwRHRSUGpkbktFYTBSRDZfYS1ZRXRaSVlGcGhLLTlCTG5ieGlpQ1hiT2o5cGJ1dUFZM2RwcWdVd0p2ZnBVa3FOSUE3aDJDd196TUJsaGd6WWpwLTBRSlVtZw?oc=5",
+     "s": "ScreenRant",
+     "p": "2026-12-04T15:07:55+00:00"
+    }
+   ]
+  },
+  "luma ai": {
+   "today": 1,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "Bernt Øivind Børnich",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RREVoVE9hZU1vc1I3R0FJS25JSUZCcHpIdW1FeWVXSnFlU0o0cXFSVmp4UnlxQVJ2ckRDTE81emJ4T3l6WFZZeQ?oc=5",
+     "s": "yespress.io",
+     "p": "2026-12-04T16:32:23+00:00"
+    }
+   ]
+  },
+  "midjourney": {
+   "today": 5,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "Is AI stealing our souls? The ethical questions behind Gulf’s AI boom | Gulf Times",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2lQMnFKY1pXb0lpOUxRVGhYUG0zbHY0VGZvVDBxc0VLZnQxUVJESnJlcGJXUjR3dV9FbmVfZTZ6VU55TkR5alBsRVpfQmlaZ3NGRGdBUWN3SE5zYk1FWlMxR0hKVG12Vjh4UU9DTWtucU1SalJSZFJLQ3k0SGRmQ3dxU2VxcTFKb0x3U1BMQXRxbnN2dDZ0TjJsOFVqc1VYaG5YNHFXYVZUcUQ5Sk1BbWdCWE04WFBR0gG-AUFVX3lxTE5kVUJrdkUzeUpybXdWT3ozc3QySlVnZW9CY2tTYmtudGVtanFLQmVrVS12bHp0a05EZDkyZjZFbWxQclBnN2RrcDRTOTVPMGdQcUxsLTFuaC1mM0dZNnNkOGxTRG1YTHdlR0U4d1ZpazFneEJxd0l3T2JETmFjYVpLSlBHX2NKdms2NXRhT0lxc25zdlJSRjM0RGR6UVJGT1VQanFqend2NnJLUExSdTNqSjhPUXU3RmVxTDQ4YWc?oc=5",
+     "s": "Gulf Times",
+     "p": "2026-12-04T17:16:00+00:00"
+    },
+    {
+     "t": "Executive Functions Roundup",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBib2N4WllaTTdxaUtpQ2xjUC1HRlhSNHVjc2hyWW4wUkFpV0JzVTBHVVg1MXJqbHc1QWFUUnFwSjQ0QUJkcUtnUl90aXZERTJnT2dVOGtNWVozWl9lNFRVUkpOS1czQmxaYTNwb2dJWG8?oc=5",
+     "s": "Executive Functions | Jack Goldsmith",
+     "p": "2026-12-04T16:54:22+00:00"
+    },
+    {
+     "t": "ISHR Academy module on the African Commission is now available in French!",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUE5FdS1fYWhxSEc2d2ZLcmVxWWxsZkQyOVp3THp3QzNhRElNYzN2NllBTC1hX2xmNzNsU1E3b01aM3FTc3FBMjJQY05kaXotOGJzbWhQb1AxNnZjYUJuVXhCUHVLaGgxQWtBS2tLTUhneTlldi13eWlQcFcxQjNPS3V4X3dackRVeEdoVFVDRUdMSkJwSXAwRnlrYmQ3OXhfWldNa0dOVQ?oc=5",
+     "s": "International Service for Human Rights",
+     "p": "2026-12-04T15:29:03+00:00"
+    }
+   ]
+  },
+  "nano banana": {
+   "today": 8,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "WhatsApp Introduces SIM Binding Rule in India",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjRzBpZW5zSE5VTVZFZjFIM1hwTnRSaHBjODRjR1ZBN2dZVHBNX2tKVGR3RWhTcXBLVU5INkxQNWdyaWZSbXpMdGxyMWtlMmtRSnltZGo0YUhSWjdjX2RHS1ZvRHF3V2JSVEYxWTFpOGQyazNCVVBjSzlHRQ?oc=5",
+     "s": "Udaipur Kiran",
+     "p": "2026-12-05T06:43:02+00:00"
+    },
+    {
+     "t": "Acer Launches Premium Googlebook 14 Laptop",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KX1ZFRzRYcmp5empQcEJ0OGMwTENuM2JGaHd1bnBGZkcta0xrdll4MlMtTkV0WEJ4NDVPLWY1bHU5cE55RjBtVUx6UXBXeGg2S21lWWwtT3JXUURsVElJMkRrLVhqOGtudkFteWZjckNwUGFSRW0w?oc=5",
+     "s": "Udaipur Kiran",
+     "p": "2026-12-05T06:42:33+00:00"
+    },
+    {
+     "t": "Winter Webiland",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92bzltU0ltLU9EX1lfajE5dHVWbXpOcXBLZzBaRVBXSC1WVGE5alA5Rmh3bWI5TjFROHBpSG85c3RKdGpaY3VFeGkzbEN3WTg?oc=5",
+     "s": "Vocal",
+     "p": "2026-12-05T05:14:42+00:00"
+    }
+   ]
+  },
+  "seedream": {
+   "today": 2,
+   "last_2h": 1,
+   "top": [
+    {
+     "t": "Seedream-5.io Publishes Technical Breakdown of Seedream 5.5 Production Capabilities",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVlXMGw1dVNjS1B4ZUtSNm01VGVpQVFQN0ZXWWpSSVY1a0JUVmJsc25Da0ZCTDVVRmVkUExDM0Q4UmpnVTlsNk0ySWdodjROeVV1VWRPMmJabWRLWkVkOFZWTHlBdTJPQXJZMC1EZTFnV3VZSlRTS2IzR3BqS3p3TmgzYklmbGZlNktsamRrNlZJbERDdlBha0VWRQ?oc=5",
+     "s": "openPR.com",
+     "p": "2026-12-05T08:13:32+00:00"
+    },
+    {
+     "t": "AIM-T2I: Text-to-Image Model Leaderboard",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2bEhaNFVHcmZYOEVQeEFlS091cFZZRmp2X2ZGQnp2RFVRTjVIbVBVdjdXT0pzVUZyZjV2eF9xVEtGNk1VZEwwMWRDRnBuNi12Ul8xbHF3?oc=5",
+     "s": "AIMultiple",
+     "p": "2026-12-04T11:04:46+00:00"
+    }
+   ]
+  },
+  "flux ai": {
+   "today": 0,
+   "last_2h": 0,
+   "top": []
+  },
+  "ltx video": {
+   "today": 0,
+   "last_2h": 0,
+   "top": []
+  },
+  "wan 2": {
+   "today": 1,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "ทางด่วนฟรี วันพ่อแห่งชาติ 5 ธค.69 Motor Expo 2026",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZlR5M2ZPVHlULUh6ZG1RQlhYMmg5Rm5lRUZxSjVUVjJsX2x5ampGM3UyV0JfOEp1R19HYmJuWFdRTExKbDN0amp0SjhlZ3dTWWc?oc=5",
+     "s": "motorexpo.co.th",
+     "p": "2026-12-05T05:29:50+00:00"
+    }
+   ]
+  },
+  "hunyuanvideo": {
+   "today": 0,
+   "last_2h": 0,
+   "top": []
+  },
+  "comfyui": {
+   "today": 2,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "An Emergency Offline AI Kit Runs Your Chatbots Without Internet",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XbnFUVkV6S3Y0eE9XWUNTdEpfQXV2OGdaR2Zkd01KUWFhRjVVQmFWdDRWMmdBd2xWVEpiY1RyVmZyZGdlTlRXcmVXSnN4dmx6aUhTYUJkQ2JUQnl3dTlOSkN2TmxJT1Js?oc=5",
+     "s": "Geeky Gadgets",
+     "p": "2026-12-05T07:03:46+00:00"
+    },
+    {
+     "t": "Visual Finisher v2.05 simplifies working with ROCm and PyTorch for local image generation",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZGNkRWxvbVZmcVVPbDBXYnFYR2JSSHE2Y0FBYk02RUxYMDdORXpWVTRmU0JJaUV2dkRHWGVySlJNWUhKMmZ6Z1JwTkp5LTRZaXhvNEFSYzBZTkFIWUx2b1VNdkpicGtfZmZHM1k3bWVMZFNkZFVEYWQxM3NldmY3Zzc1RlZQWUdOYVJWUnRWeHhIYm5Pdjg5Z2h2THJBYkZrQXpYRnFoWVAtSEFra1JjNjVLck14WXI5MHFDT3dqa3h1SjMxQnBQQWd3?oc=5",
+     "s": "GameGPU",
+     "p": "2026-12-04T10:17:05+00:00"
+    }
+   ]
+  },
+  "higgsfield": {
+   "today": 10,
+   "last_2h": 0,
+   "top": [
+    {
+     "t": "Black Falcon Tops Higgsfield Arena Video Rankings",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3BzMmtRWWdRQWZBRFgtWUh0cm43SnpDTEhNdzhRMEhKZzllYkNjTDFzSEN1UEdmSkY4U1dJdzE1UFR2ZW1mSmRZa0lpRTA1U1hQSEhCQ0VHOV9jX2NueHZ3Z0NveEdaZGtnVlN2QzAwVEUwbkdWLXd0YWpPVVNWaFFxdDZkN1E2ejllbUZXaTRsUQ?oc=5",
+     "s": "Wisevoter",
+     "p": "2026-12-05T00:30:00+00:00"
+    },
+    {
+     "t": "Alibaba’s HappyWan Scheduled for Dec. 5 Release",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wVkg2Ml9SSXpEb2hsQ3l3Qlh2TllDNWZDNGhTRmdQNTd4bHo1Nzkxd0VYS1NReTlHOUtpUjllcm14VjE2Nl9JdUt5bTFzdV94eHBtNXhCbzI3SHc?oc=5",
+     "s": "www.tokenpost.com",
+     "p": "2026-12-05T00:06:00+00:00"
+    },
+    {
+     "t": "Alibaba’s Wan 4.0 reportedly tops Higgsfield Arena under ‘Black Falcon’ codename",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rQXFxNFRYOXljb2ZFV25la1RNc1lJZ2pkc2dPcTdxeW0xVDZlemh3bE9PTXpaalhPQ3c4b0dkZWpzeTY4bFBRMWx6aW8zbnltdDlFWl9QQVBhZ2RvSVA1ZmVCQ1NCaXRxSlNFeFJoSU51RGxDZGUwQUlTSQ?oc=5",
+     "s": "Crypto Briefing",
+     "p": "2026-12-04T23:59:18+00:00"
+    }
+   ]
+  },
+  "ai video generator": {
+   "today": 10,
+   "last_2h": 1,
+   "top": [
+    {
+     "t": "Pixazo Launches on the ChatGPT Plugin Store, Bringing Image, Video, Audio and 3D Generation into ChatGPT",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTFDZ3ZjbGJFLTR2X0pVZlVncHJuSGp4NTE0WFRkcXZ4Qm9md0V4bVl4M1k3NTFWb3RYbko0T2VNdFpGX3R5YlRWUHRmdU0xN1g5TzNyRHI0cTROT1ZVVzJjdXNYWDd6bFhtdEtVMnoxUElkcUF3S0NqZk9sSHh4eXY5aTNlWkd4amdmcjJWdXgtY0ZTWFk5SVlR?oc=5",
+     "s": "openPR.com",
+     "p": "2026-12-05T08:56:02+00:00"
+    },
+    {
+     "t": "11 Best Music Video Generator Tools in 2026",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHQ4X3dpSWZXTnhYUkp4OTRwa1AzYmk2cG5RME5LcDV2SGhlNVdpTlJTYnE2SXk1UGVIYmF1NGhNRzV1cm1FQkhMMlNPcWtpdHRHb0hjVGVWX05aMGNmcG9wQ0RKajRKa19aM0FnUENpdXNCRWFKMDdVT2RZd1pod2FIVVZWLWl2TGp6VjkzN3M4UHJMazBwUg?oc=5",
+     "s": "www.techguide.com.au",
+     "p": "2026-12-05T01:24:05+00:00"
+    },
+    {
+     "t": "Opinly – AI SEO Platform, Competitor Research & Automated Content Publishing",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXZPUjNpOEhxZFZsRjZ5emVzSXExNEtpY1FnbmpwU1dodVZBRVh0OUxuNVJvN1llQXYwRkM1eWpIT2tsTUgzeEt1bGFGQXpoemNXRnlnOEV4azY1RHNoZkRLemhGQk5OVUNtYzZta202NWpwVUd3YVBFOG1BNl9EM1ZVTkFldXZwOWM4M1hEVndhU0x5X28tcWVB?oc=5",
+     "s": "quasa.io",
+     "p": "2026-12-04T21:59:07+00:00"
+    }
+   ]
+  },
+  "open source video model": {
+   "today": 0,
+   "last_2h": 0,
+   "top": []
+  },
+  "elevenlabs": {
+   "today": 5,
+   "last_2h": 1,
+   "top": [
+    {
+     "t": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHc5TGI0YWl0X3dHcDR0bDJrVF9pMnVtWllfSTZCVmdHaU1LUmRYV05kNE40TEV3TDR4VHpual9FdG10VnladXBhb2kweWs0WkJka3g2SHkxQ0hXaUppSGgtRllRdWdnM3Q1Znhjd2ZqSTJDakM1TXl4S1ZhdHI1WDFnbWdqUnlPUURhUEVLWnlqNm9LQXRqQlVYWmhTNXlMN01idjVwVFExREt3Um1mN3luOFFzemtxcU5iOW9lckpHdHE1VThNR25ub2NNanlJVkZF?oc=5",
+     "s": "Superpower Daily",
+     "p": "2026-12-05T08:32:02+00:00"
+    },
+    {
+     "t": "Trojan hoarse: ‘The Odyssey’ with AI Michael Caine",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmJGYlpYRVBOUFNUTmw5cFhjQ29YaGZ3MWVDWkpKMTB5WkFvajh5aHBnZEk5d0g5eER1WWlYMWh2dFgzWi1haGt2RGVENTNQcm9MVklQbm1pNmdvNDllWGE3MW9oTkdHZjFJRWp5NDI4MVEzQ09DWVY1dWQ1UllOaTdSZ0hYM050LUczakNDTkhoY0ZnU1kyTnFFcWE4bVBYZVh1ajREZTBwY1RRRHlYaU5n?oc=5",
+     "s": "The Monthly",
+     "p": "2026-12-04T19:59:48+00:00"
+    },
+    {
+     "t": "After losing their nest egg, downsizing saved John and Gail's retirement",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVS1QU2psNVdHSG9EaFVYSmdKN3QyQTQ3MV8tTmFIQmRXOUYxQzVzUnJudmh3VUlLeDhpYTdRZzBPemJMV2E3MGJoS1AydWZqQVEwUHpST2FIRDA4ZVFmMER2ZVM5VDRaRFRsYTg2aU5XY3R0VWJJVFdxOEhHdG1nU3lLbVR5dDkyR0dOMVBlOUVLNlhBS18weWRaR1VXdW95OFJlMHluS0xRb2tQ?oc=5",
+     "s": "The Senior",
+     "p": "2026-12-04T19:08:16+00:00"
+    }
+   ]
+  },
+  "suno ai": {
+   "today": 4,
+   "last_2h": 1,
+   "top": [
+    {
+     "t": "YouTube excludes fully AI-generated music from subscription royalty pool, Activewurld_ says",
+     "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB4VnZPNDlmcUJnaW1oczZfRzd1Qjd5QTM1UThLeVlqZExGSzRma29fdXdZbWtFX2VrTDNQeXZGRl9KZw?oc=5",
+     "s": "Digg",
+     "p": "2026-12-05T07:51:21+00:00"
+    },
+    {
+     "t": "11 Best Music Video Generator Tools in 2026",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHQ4X3dpSWZXTnhYUkp4OTRwa1AzYmk2cG5RME5LcDV2SGhlNVdpTlJTYnE2SXk1UGVIYmF1NGhNRzV1cm1FQkhMMlNPcWtpdHRHb0hjVGVWX05aMGNmcG9wQ0RKajRKa19aM0FnUENpdXNCRWFKMDdVT2RZd1pod2FIVVZWLWl2TGp6VjkzN3M4UHJMazBwUg?oc=5",
+     "s": "www.techguide.com.au",
+     "p": "2026-12-05T01:24:05+00:00"
+    },
+    {
+     "t": "A New Podcast Explores the Growing Crisis of AI Music in Movies",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVVcySEpQQy1JQVY2bWxoaUxBNlliNXVBeEEzd1JQRVZBV2NZcEJfSmFUejh3ZEdxWmM3THl0MExhQlBpOW9jLXZjcnRfQmpaN0ZVLXg4YzFUcmU5TExfUHhFUlZyTlpWa3VWa1FKbzZpRnlxaDI3Wk0wWTM2bEVsZC02Y3FwWjF4ZUd3TQ?oc=5",
+     "s": "IndieWire",
+     "p": "2026-12-04T16:36:55+00:00"
+    }
+   ]
+  }
+ },
+ "big_games": [
+  {
+   "league": "Premier League",
+   "c": "GB",
+   "name": "Liverpool at Chelsea",
+   "txt": "Chelsea vs Liverpool",
+   "date": "2026-12-05T12:30Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea"
+  },
+  {
+   "league": "Bundesliga",
+   "c": "DE",
+   "name": "Borussia Mönchengladbach at Bayer Leverkusen",
+   "txt": "Bayer Leverkusen vs Borussia Mönchengladbach",
+   "date": "2026-12-05T14:30Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401884716/borussia-monchengladbach-bayer-leverkusen"
+  },
+  {
+   "league": "Premier League",
+   "c": "GB",
+   "name": "Coventry City at Manchester United",
+   "txt": "Manchester United vs Coventry City",
+   "date": "2026-12-05T15:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united"
+  },
+  {
+   "league": "College Football",
+   "c": "US",
+   "name": "Wake Forest Demon Deacons at Miami Hurricanes",
+   "txt": "Wake Forest Demon Deacons vs Miami Hurricanes",
+   "date": "2026-12-05T17:00Z",
+   "state": "pre",
+   "detail": "12/5 - 12:00 PM EST",
+   "notes": [
+    "ACC Championship"
+   ],
+   "big": "special",
+   "u": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami"
+  },
+  {
+   "league": "Serie A",
+   "c": "IT",
+   "name": "Internazionale at Frosinone",
+   "txt": "Frosinone vs Internazionale",
+   "date": "2026-12-05T17:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401875023/internazionale-frosinone"
+  },
+  {
+   "league": "Serie A",
+   "c": "IT",
+   "name": "Lecce at Napoli",
+   "txt": "Napoli vs Lecce",
+   "date": "2026-12-05T19:45Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401874788/lecce-napoli"
+  },
+  {
+   "league": "LaLiga",
+   "c": "ES",
+   "name": "Celta Vigo at Barcelona",
+   "txt": "Barcelona vs Celta Vigo",
+   "date": "2026-12-05T20:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401882783/celta-vigo-barcelona"
+  },
+  {
+   "league": "Premier League",
+   "c": "GB",
+   "name": "Manchester City at Brentford",
+   "txt": "Brentford vs Manchester City",
+   "date": "2026-12-05T20:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401879214/manchester-city-brentford"
+  },
+  {
+   "league": "College Football",
+   "c": "US",
+   "name": "Texas Longhorns at Georgia Bulldogs",
+   "txt": "Texas Longhorns vs Georgia Bulldogs",
+   "date": "2026-12-05T21:00Z",
+   "state": "pre",
+   "detail": "12/5 - 4:00 PM EST",
+   "notes": [
+    "SEC Championship"
+   ],
+   "big": "special",
+   "u": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia"
+  },
+  {
+   "league": "College Football",
+   "c": "US",
+   "name": "UCLA Bruins at Indiana Hoosiers",
+   "txt": "UCLA Bruins vs Indiana Hoosiers",
+   "date": "2026-12-06T01:00Z",
+   "state": "pre",
+   "detail": "12/5 - 8:00 PM EST",
+   "notes": [
+    "Big Ten Championship"
+   ],
+   "big": "special",
+   "u": "https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indiana"
+  },
+  {
+   "league": "NFL",
+   "c": "US",
+   "name": "Philadelphia Eagles at Arizona Cardinals",
+   "txt": "Philadelphia Eagles vs Arizona Cardinals",
+   "date": "2026-12-06T21:05Z",
+   "state": "pre",
+   "detail": "12/6 - 4:05 PM EST",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals"
+  },
+  {
+   "league": "NFL",
+   "c": "US",
+   "name": "Dallas Cowboys at Seattle Seahawks",
+   "txt": "Dallas Cowboys vs Seattle Seahawks",
+   "date": "2026-12-08T01:15Z",
+   "state": "pre",
+   "detail": "12/7 - 8:15 PM EST",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks"
+  },
+  {
+   "league": "Champions League",
+   "c": "EU",
+   "name": "Paris Saint-Germain at Aston Villa",
+   "txt": "Aston Villa vs Paris Saint-Germain",
+   "date": "2026-12-08T20:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germain-aston-villa"
+  },
+  {
+   "league": "Champions League",
+   "c": "EU",
+   "name": "Manchester City at Barcelona",
+   "txt": "Barcelona vs Manchester City",
+   "date": "2026-12-08T20:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona"
+  },
+  {
+   "league": "Champions League",
+   "c": "EU",
+   "name": "Slavia Prague at Bayern Munich",
+   "txt": "Bayern Munich vs Slavia Prague",
+   "date": "2026-12-08T20:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich"
+  },
+  {
+   "league": "Champions League",
+   "c": "EU",
+   "name": "RB Leipzig at Manchester United",
+   "txt": "Manchester United vs RB Leipzig",
+   "date": "2026-12-08T20:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manchester-united"
+  },
+  {
+   "league": "Champions League",
+   "c": "EU",
+   "name": "Club Brugge at Napoli",
+   "txt": "Napoli vs Club Brugge",
+   "date": "2026-12-08T20:00Z",
+   "state": "pre",
+   "detail": "Scheduled",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401915287/club-brugge-napoli"
+  },
+  {
+   "league": "Bundesliga",
+   "c": "DE",
+   "name": "SC Paderborn 07 at Bayern Munich",
+   "txt": "Bayern Munich 1 - 0 SC Paderborn 07",
+   "date": "2026-12-04T19:30Z",
+   "state": "post",
+   "detail": "FT",
+   "notes": [],
+   "big": "team",
+   "u": "https://www.espn.com/soccer/match/_/gameId/401884718/sc-paderborn-07-bayern-munich"
+  },
+  {
+   "league": "College Football",
+   "c": "US",
+   "name": "Texas Tech Red Raiders at Utah Utes",
+   "txt": "Utah Utes 34 - 33 Texas Tech Red Raiders",
+   "date": "2026-12-05T01:00Z",
+   "state": "post",
+   "detail": "Final",
+   "notes": [
+    "Edward Jones Big 12 Championship"
+   ],
+   "big": "special",
+   "u": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah"
+  },
+  {
+   "league": "College Football",
+   "c": "US",
+   "name": "Jacksonville State Gamecocks at Liberty Flames",
+   "txt": "Liberty Flames 17 - 20 Jacksonville State Gamecocks",
+   "date": "2026-12-04T23:00Z",
+   "state": "post",
+   "detail": "Final",
+   "notes": [
+    "Conference USA Championship"
+   ],
+   "big": "special",
+   "u": "https://www.espn.com/college-football/game/_/gameId/401869535/jax-state-liberty"
+  }
+ ],
+ "events_next_14_days": [
+  {
+   "date": "2026-12-06",
+   "title": "Nikolaus",
+   "region": "DE",
+   "category": "Culture"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "TIME Person of the Year",
+   "region": "US",
+   "category": "Culture",
+   "approx": true
+  },
+  {
+   "date": "2026-12-10",
+   "title": "The Game Awards 2026 (Los Angeles)",
+   "region": "Global",
+   "category": "Gaming",
+   "note": "Night of 10-11 Dec in Europe. Trailers & surprise reveals.",
+   "url": "https://thegameawards.com/"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Jumanji 3 (cinemas)",
+   "region": "Global",
+   "category": "Movies",
+   "approx": true
+  },
+  {
+   "date": "2026-12-18",
+   "title": "AVENGERS: DOOMSDAY + DUNE: PART THREE ('Dunesday')",
+   "region": "Global",
+   "category": "Movies",
+   "note": "Rumour: Marvel may move Doomsday 1 week earlier - watch the news."
+  }
+ ],
+ "video_top": [
+  {
+   "id": "20c64ccf7325",
+   "name": "Bitcoin",
+   "query": "Bitcoin",
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT",
+    "CH"
+   ],
+   "phase": "peak",
+   "vscore": 52.7,
+   "has_yt": false
+  },
+  {
+   "id": "0146992f9f8c",
+   "name": "Michael Caine",
+   "query": "Michael Caine",
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "phase": "rising",
+   "vscore": 51.0,
+   "has_yt": false
+  },
+  {
+   "id": "2926a2050d23",
+   "name": "John Bolton",
+   "query": "John Bolton",
+   "countries": [
+    "US",
+    "GB",
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 42.9,
+   "has_yt": false
+  },
+  {
+   "id": "caf832033d67",
+   "name": "Noël",
+   "query": "Noël",
+   "countries": [
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 33.0,
+   "has_yt": false
+  },
+  {
+   "id": "8d800ce3ec95",
+   "name": "Vannes",
+   "query": "Vannes",
+   "countries": [
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 29.2,
+   "has_yt": false
+  },
+  {
+   "id": "187bda847b70",
+   "name": "Justice",
+   "query": "Justice",
+   "countries": [
+    "DE",
+    "GB",
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 28.8,
+   "has_yt": false
+  },
+  {
+   "id": "3216c7be00df",
+   "name": "Warren Buffett",
+   "query": "Warren Buffett",
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "phase": "rising",
+   "vscore": 25.2,
+   "has_yt": false
+  },
+  {
+   "id": "e8bd754b8429",
+   "name": "Helene Fischer",
+   "query": "Helene Fischer",
+   "countries": [
+    "DE",
+    "AT",
+    "CH"
+   ],
+   "phase": "rising",
+   "vscore": 22.3,
+   "has_yt": false
+  },
+  {
+   "id": "748c516291ac",
+   "name": "Nvidia",
+   "query": "Nvidia",
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "ES",
+    "FR",
+    "IT",
+    "EU"
+   ],
+   "phase": "rising",
+   "vscore": 21.7,
+   "has_yt": false
+  },
+  {
+   "id": "3437f7187fe3",
+   "name": "Raphaël Arnault",
+   "query": "Raphaël Arnault",
+   "countries": [
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 21.5,
+   "has_yt": false
+  },
+  {
+   "id": "0117b95f5edc",
+   "name": "Fantasy Football Scout",
+   "query": "Fantasy Football Scout",
+   "countries": [
+    "GB",
+    "ES",
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 21.0,
+   "has_yt": false
+  },
+  {
+   "id": "c4bb5792610f",
+   "name": "Atreju",
+   "query": "Atreju",
+   "countries": [
+    "IT"
+   ],
+   "phase": "rising",
+   "vscore": 20.2,
+   "has_yt": false
+  },
+  {
+   "id": "594e51247bb9",
+   "name": "Umfrage",
+   "query": "Umfrage",
+   "countries": [
+    "DE"
+   ],
+   "phase": "rising",
+   "vscore": 20.1,
+   "has_yt": false
+  },
+  {
+   "id": "de7f2003dffd",
+   "name": "Cristiano Ronaldo Jr",
+   "query": "Cristiano Ronaldo Jr",
+   "countries": [
+    "IT",
+    "AT"
+   ],
+   "phase": "rising",
+   "vscore": 19.3,
+   "has_yt": false
+  },
+  {
+   "id": "f3bebcb210aa",
+   "name": "You Can See Everything",
+   "query": "You Can See Everything",
+   "countries": [
+    "DE",
+    "US",
+    "GB"
+   ],
+   "phase": "peak",
+   "vscore": 19.0,
+   "has_yt": false
+  },
+  {
+   "id": "f297bb65144e",
+   "name": "The BBC",
+   "query": "The BBC",
+   "countries": [
+    "GB"
+   ],
+   "phase": "rising",
+   "vscore": 18.9,
+   "has_yt": false
+  },
+  {
+   "id": "f2142fc2ec5b",
+   "name": "F-16",
+   "query": "F-16",
+   "countries": [
+    "DE",
+    "US",
+    "GB",
+    "FR",
+    "IT",
+    "CH",
+    "EU"
+   ],
+   "phase": "rising",
+   "vscore": 18.7,
+   "has_yt": false
+  },
+  {
+   "id": "8159c4215592",
+   "name": "Santa Bárbara",
+   "query": "Santa Bárbara",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "phase": "rising",
+   "vscore": 17.9,
+   "has_yt": false
+  },
+  {
+   "id": "8b6d9babded6",
+   "name": "Schweröl",
+   "query": "Schweröl",
+   "countries": [
+    "DE"
+   ],
+   "phase": "rising",
+   "vscore": 17.9,
+   "has_yt": false
+  },
+  {
+   "id": "fc1cf25ef3ad",
+   "name": "Schlagzeilen",
+   "query": "schlagzeilen",
+   "countries": [
+    "DE"
+   ],
+   "phase": "rising",
+   "vscore": 17.5,
+   "has_yt": false
+  },
+  {
+   "id": "931961b74011",
+   "name": "Siegmund",
+   "query": "Siegmund",
+   "countries": [
+    "DE"
+   ],
+   "phase": "rising",
+   "vscore": 17.0,
+   "has_yt": false
+  },
+  {
+   "id": "07cd0bea16d1",
+   "name": "Scene",
+   "query": "Scene",
+   "countries": [
+    "US",
+    "IT",
+    "EU"
+   ],
+   "phase": "rising",
+   "vscore": 15.6,
+   "has_yt": false
+  },
+  {
+   "id": "f003a62d10d9",
+   "name": "Andreas Malm",
+   "query": "Andreas Malm",
+   "countries": [
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 15.4,
+   "has_yt": false
+  },
+  {
+   "id": "24381f558fa2",
+   "name": "5 December",
+   "query": "5 December",
+   "countries": [
+    "US",
+    "GB",
+    "NL"
+   ],
+   "phase": "rising",
+   "vscore": 15.4,
+   "has_yt": false
+  },
+  {
+   "id": "a92c4cde8603",
+   "name": "The Hunger Games: Sunrise On The Reaping",
+   "query": "The Hunger Games: Sunrise On The Reaping",
+   "countries": [
+    "DE",
+    "NL"
+   ],
+   "phase": "rising",
+   "vscore": 15.2,
+   "has_yt": false
+  },
+  {
+   "id": "ad63e1f7b7d8",
+   "name": "Téléthon 2026",
+   "query": "Téléthon 2026",
+   "countries": [
+    "FR"
+   ],
+   "phase": "rising",
+   "vscore": 14.9,
+   "has_yt": false
+  },
+  {
+   "id": "b9cbc1194398",
+   "name": "Utah",
+   "query": "Utah",
+   "countries": [
+    "US"
+   ],
+   "phase": "peak",
+   "vscore": 14.6,
+   "has_yt": false
+  },
+  {
+   "id": "31612139643d",
+   "name": "Ione",
+   "query": "Ione",
+   "countries": [
+    "ES"
+   ],
+   "phase": "rising",
+   "vscore": 14.4,
+   "has_yt": false
+  },
+  {
+   "id": "e6df1bdd9fa9",
+   "name": "Ralph Siegel",
+   "query": "Ralph Siegel",
+   "countries": [
+    "DE"
+   ],
+   "phase": "rising",
+   "vscore": 14.1,
+   "has_yt": false
+  },
+  {
+   "id": "cc9c16f68b4b",
+   "name": "Sergio",
+   "query": "Sergio",
+   "countries": [
+    "ES",
+    "IT"
+   ],
+   "phase": "rising",
+   "vscore": 14.0,
+   "has_yt": false
+  }
+ ]
+}
