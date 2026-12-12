@@ -1,0 +1,5 @@
+2026-12-12 04:12:54 PC was off or asleep for 17.2h -> 'while you were away' summary
+2026-12-12 04:13:29 season epiphany failed: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-12 04:13:44 season chinesenewyear failed: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-12 04:13:59 season groundhog failed: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-12 04:14:02 check done in 105.9s: 5142 signals, 399 topics, 251/252 sources ok, 0 notifications
