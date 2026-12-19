@@ -1,0 +1,3 @@
+2026-12-19 19:20:41 PC was off or asleep for 3.6h -> 'while you were away' summary
+2026-12-19 19:20:58 notified 4: 📥 While you were away (4h): top trends | 🏆 Results while you were away (4) | ⭐ Watchlist while you were away | ✈️ NOT IN GERMANY YET: Marvel
+2026-12-19 19:20:58 check done in 26.7s: 5213 signals, 489 topics, 223/224 sources ok, 4 notifications
