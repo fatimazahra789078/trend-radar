@@ -1,0 +1,26 @@
+2026-12-26 19:01:42 source failed: Google News US Technology: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:42 source failed: Google News US Business: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:42 source failed: Google News GB: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:42 source failed: Google News FR Sports: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:43 source failed: Google News FR Business: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:43 source failed: Google News IT Entertainment: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:43 source failed: Google News ES: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:43 source failed: Google News ES Sports: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:44 source failed: Google News ES Technology: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:44 source failed: Google News ES Business: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:48 source failed: Politico Europe: HTTPError: HTTP Error 403: Forbidden
+2026-12-26 19:01:48 source failed: Wikipedia it: HTTPError: HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If y
+2026-12-26 19:01:48 source failed: Watch US: michael jackson: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:48 source failed: Watch US: murphy's law: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:48 source failed: Watch US: gta 6: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: netflix: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: veo: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: hailuo: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: runway ai: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: pika: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: luma ai: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: ltx video: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:01:49 source failed: Watch US: higgsfield: HTTPError: HTTP Error 429: Too Many Requests
+2026-12-26 19:02:11 PC was off or asleep for 4.6h -> 'while you were away' summary
+2026-12-26 19:02:35 notified 5: 📥 While you were away (5h): top trends | ⭐ Watchlist while you were away | 🎵 New #1 in France: Dedans | ✈️ NOT IN FRANCE YET: Apple Iphone 18 | 🏆 TODAY'S TOP 3 VIDEOS
+2026-12-26 19:02:35 check done in 54.2s: 5011 signals, 389 topics, 200/224 sources ok, 5 notifications
